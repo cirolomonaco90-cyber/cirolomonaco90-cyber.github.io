@@ -1,0 +1,6 @@
+versione_app=0.9.264
+commit=305b161
+modifiche_non_salvate=no
+regole=0.9.264+305b161
+java_costruzione=openjdk version 21.0.13 2026-10-20 LTS
+java_minimo=17
