@@ -1,0 +1,745 @@
+{
+ "v": 1,
+ "nota": "Lingue ed edizioni dei set Yu-Gi-Oh! che la cache di Yugipedia non abbina da sola, controllate a mano sulle pagine di Yugipedia (campo 'prove'). Chiave = id dell'espansione CardTrader. Vale solo dove la cache non ha già le lingue.",
+ "s": {
+  "1019": {
+   "codice": "hl1",
+   "nome": "Hobby League 1",
+   "l": [
+    "en"
+   ],
+   "ed": {
+    "en": "u"
+   },
+   "prove": [
+    "Hobby League 1 participation cards A",
+    "…B",
+    "…C (TCG-EN-UE)"
+   ]
+  },
+  "1021": {
+   "codice": "sp1",
+   "nome": "Sneak Preview 1",
+   "l": [
+    "en"
+   ],
+   "ed": {
+    "en": "l"
+   },
+   "prove": [
+    "Flaming Eternity / The Lost Millennium / Cybernetic Revolution / Elemental Energy Sneak Peek Participation Card e Shonen Jump Vol.3 promotional card (TCG-EN-LE, codici SP1-EN001..004; nessun altra regione col prefisso SP1)"
+   ]
+  },
+  "1022": {
+   "codice": "sp2",
+   "nome": "Sneak Preview 2",
+   "l": [
+    "en"
+   ],
+   "ed": {
+    "en": "l"
+   },
+   "prove": [
+    "Shadow of Infinity / Enemy of Justice Sneak Peek Participation Card e Shonen Jump Vol.4 promotional card (TCG-EN-LE, codici SP2-EN001..)"
+   ]
+  },
+  "1023": {
+   "codice": "jump",
+   "nome": "Shonen Jump Magazine",
+   "l": [
+    "en"
+   ],
+   "ed": {
+    "en": "l"
+   },
+   "prove": [
+    "Shonen Jump Vol. 5-9 promotional card, Weekly Shonen Jump membership promotional card, WSJ Jump Pack Fall 2017 (TCG-EN-LE, codici JUMP-EN0xx e JMPS-EN)"
+   ]
+  },
+  "1024": {
+   "codice": "hl04",
+   "nome": "Hobby League 4",
+   "l": [
+    "en"
+   ],
+   "ed": {
+    "en": "u"
+   },
+   "prove": [
+    "Hobby League 4 participation card A-F (TCG-EN-UE)"
+   ]
+  },
+  "1026": {
+   "codice": "hl03",
+   "nome": "Hobby League 3",
+   "l": [
+    "en"
+   ],
+   "ed": {
+    "en": "u"
+   },
+   "prove": [
+    "Hobby League 3 participation card A-G (TCG-EN-UE)"
+   ]
+  },
+  "1027": {
+   "codice": "hl05",
+   "nome": "Hobby League 5",
+   "l": [
+    "en"
+   ],
+   "ed": {
+    "en": "u"
+   },
+   "prove": [
+    "Hobby League 5 participation card A-F (TCG-EN-UE)"
+   ]
+  },
+  "1028": {
+   "codice": "hl2",
+   "nome": "Hobby League 2",
+   "l": [
+    "en"
+   ],
+   "ed": {
+    "en": "u"
+   },
+   "prove": [
+    "Hobby League 2 participation card A-F (TCG-EN-UE)"
+   ]
+  },
+  "1029": {
+   "codice": "gbi",
+   "nome": "Gameboy Worldwide Edition Promos",
+   "l": [
+    "en"
+   ],
+   "ed": {
+    "en": "u"
+   },
+   "prove": [
+    "Yu-Gi-Oh! Duel Monsters International: Worldwide Edition promotional cards (OCG-AE-UE: inglese asiatico, conta come inglese)"
+   ]
+  },
+  "1034": {
+   "codice": "tp1",
+   "nome": "Tournament Pack 1",
+   "l": [
+    "en",
+    "it",
+    "fr",
+    "de",
+    "es"
+   ],
+   "ed": {
+    "en": "u",
+    "it": "u",
+    "fr": "u",
+    "de": "u",
+    "es": "u"
+   },
+   "prove": [
+    "Tournament Pack: 1st Season (TCG-NA/EU/DE/FR/IT/SP-UE; OCG-KR non conta)"
+   ]
+  },
+  "1038": {
+   "codice": "bpt",
+   "nome": "Booster Pack Tin",
+   "l": [
+    "en"
+   ],
+   "ed": {
+    "en": "ul"
+   },
+   "prove": [
+    "Booster Pack Collectors Tins 2002 (TCG-NA-LE)",
+    "Collectible Tins 2003 (TCG-NA-UE)"
+   ]
+  },
+  "1039": {
+   "codice": "eds",
+   "nome": "Eternal Duelist's Soul",
+   "l": [
+    "en"
+   ],
+   "ed": {
+    "en": "u"
+   },
+   "prove": [
+    "Yu-Gi-Oh! The Eternal Duelist Soul promotional cards (TCG-NA-UE)"
+   ]
+  },
+  "1041": {
+   "codice": "fmr",
+   "nome": "Forbidden Memories",
+   "l": [
+    "en"
+   ],
+   "ed": {
+    "en": "u"
+   },
+   "prove": [
+    "Yu-Gi-Oh! Forbidden Memories Premium Edition promotional cards (TCG-NA-UE)"
+   ]
+  },
+  "1042": {
+   "codice": "mp1",
+   "nome": "McDonald's Promo Pack 1",
+   "l": [
+    "en"
+   ],
+   "ed": {
+    "en": "u"
+   },
+   "prove": [
+    "McDonald's Promotional Cards (TCG-NA-UE)"
+   ]
+  },
+  "1044": {
+   "codice": "tp3",
+   "nome": "Tournament Pack 3",
+   "l": [
+    "en"
+   ],
+   "ed": {
+    "en": "u"
+   },
+   "prove": [
+    "Tournament Pack: 3rd Season (TCG-NA-UE; OCG-KR non conta)"
+   ]
+  },
+  "1047": {
+   "codice": "sdd",
+   "nome": "Stairway to the Destined Duel",
+   "l": [
+    "en"
+   ],
+   "ed": {
+    "en": "u"
+   },
+   "prove": [
+    "Yu-Gi-Oh! Worldwide Edition: Stairway to the Destined Duel promotional cards (TCG-EU-UE, TCG-NA-UE)"
+   ]
+  },
+  "1051": {
+   "codice": "dor",
+   "nome": "Duelist of the Roses",
+   "l": [
+    "en",
+    "it",
+    "fr",
+    "de",
+    "es"
+   ],
+   "ed": {
+    "en": "u",
+    "it": "u",
+    "fr": "u",
+    "de": "u",
+    "es": "u"
+   },
+   "prove": [
+    "Yu-Gi-Oh! The Duelists of the Roses promotional cards (TCG-NA/EU/DE/FR/IT/SP-UE)"
+   ]
+  },
+  "1062": {
+   "codice": "wc4",
+   "nome": "World Championship 2004",
+   "l": [
+    "en",
+    "it",
+    "fr",
+    "de",
+    "es"
+   ],
+   "ed": {
+    "en": "u",
+    "it": "u",
+    "fr": "u",
+    "de": "u",
+    "es": "u"
+   },
+   "prove": [
+    "Yu-Gi-Oh! World Championship Tournament 2004 promotional cards (TCG-NA/EU/DE/FR/IT/SP-UE)"
+   ]
+  },
+  "1065": {
+   "codice": "em1",
+   "nome": "King of Cities Tour Promos",
+   "l": [
+    "en"
+   ],
+   "ed": {
+    "en": "u"
+   },
+   "prove": [
+    "Yu-Gi-Oh! Trading Card Game Tour 2004 promotional card (TCG-EU-UE)"
+   ]
+  },
+  "1067": {
+   "codice": "mov",
+   "nome": "Yu-Gi-Oh! The Movie",
+   "l": [
+    "en",
+    "it",
+    "fr",
+    "de",
+    "es",
+    "pt"
+   ],
+   "ed": {
+    "en": "l",
+    "it": "l",
+    "fr": "l",
+    "de": "l",
+    "es": "l",
+    "pt": "l"
+   },
+   "prove": [
+    "Movie Pack (TCG-EN/DE/FR/IT/PT/SP-LE; stesse carte MOV-EN001..004 e MOV-DE001)",
+    "Yu-Gi-Oh! the Movie VHS and DVD promotional cards (TCG-EN)"
+   ]
+  },
+  "1072": {
+   "codice": "dod",
+   "nome": "Dawn of Destiny",
+   "l": [
+    "en",
+    "it",
+    "fr",
+    "de",
+    "es"
+   ],
+   "ed": {
+    "en": "u",
+    "it": "u",
+    "fr": "u",
+    "de": "u",
+    "es": "u"
+   },
+   "prove": [
+    "Yu-Gi-Oh! The Dawn of Destiny promotional cards (TCG-NA/EU/DE/FR/IT/SP-UE)"
+   ]
+  },
+  "1077": {
+   "codice": "sjcs",
+   "nome": "Shonen Jump Championship Series",
+   "l": [
+    "en"
+   ],
+   "ed": {
+    "en": "l"
+   },
+   "prove": [
+    "Shonen Jump Championship 2007 A/B, 2008, 2009 Prize Card (TCG-EN-LE)"
+   ]
+  },
+  "1082": {
+   "codice": "wc5",
+   "nome": "World Championship 2005",
+   "l": [
+    "en",
+    "it",
+    "fr",
+    "de",
+    "es"
+   ],
+   "ed": {
+    "en": "u",
+    "it": "u",
+    "fr": "u",
+    "de": "u",
+    "es": "u"
+   },
+   "prove": [
+    "Yu-Gi-Oh! 7 Trials to Glory: World Championship Tournament 2005 promotional cards (TCG-EN/DE/FR/IT/SP-UE)"
+   ]
+  },
+  "1083": {
+   "codice": "cmc",
+   "nome": "Kapselmonster Kolosseum",
+   "l": [
+    "en",
+    "it",
+    "fr",
+    "de",
+    "es"
+   ],
+   "ed": {
+    "en": "u",
+    "it": "u",
+    "fr": "u",
+    "de": "u",
+    "es": "u"
+   },
+   "prove": [
+    "Yu-Gi-Oh! Capsule Monster Coliseum promotional cards (TCG-EN/DE/FR/IT/SP-UE; OCG-JP non conta)"
+   ]
+  },
+  "1107": {
+   "codice": "wc6",
+   "nome": "World Championship 2006",
+   "l": [
+    "en",
+    "it",
+    "fr",
+    "de",
+    "es"
+   ],
+   "ed": {
+    "en": "u",
+    "it": "u",
+    "fr": "u",
+    "de": "u",
+    "es": "u"
+   },
+   "prove": [
+    "Yu-Gi-Oh! Ultimate Masters: World Championship Tournament 2006 promotional cards (TCG-EN/DE/FR/IT/SP-UE; OCG-JP non conta)"
+   ]
+  },
+  "1108": {
+   "codice": "ysd",
+   "nome": "Starter Deck: GX 2006",
+   "l": [
+    "en",
+    "it",
+    "fr",
+    "de",
+    "es"
+   ],
+   "ed": {
+    "en": "1u",
+    "it": "1u",
+    "fr": "1u",
+    "de": "1u",
+    "es": "1"
+   },
+   "prove": [
+    "Starter Deck 2006 (TCG-EN/DE/FR/IT-1E+UE, TCG-SP-1E; codici YSD-xx)"
+   ]
+  },
+  "1114": {
+   "codice": "ubp1",
+   "nome": "GX Ultimate Beginner's Pack 1",
+   "l": [
+    "en"
+   ],
+   "ed": {
+    "en": "u"
+   },
+   "prove": [
+    "Yu-Gi-Oh! GX Ultimate Beginner's Pack (TCG-EN-UE)"
+   ]
+  },
+  "1124": {
+   "codice": "mdp2",
+   "nome": "McDonald's Promo Pack 2",
+   "l": [
+    "en",
+    "fr"
+   ],
+   "ed": {
+    "en": "l",
+    "fr": "l"
+   },
+   "prove": [
+    "McDonald's Promotional Cards 2 (TCG-EN-LE, TCG-FR-LE)"
+   ]
+  },
+  "1131": {
+   "codice": "gx02",
+   "nome": "GX Tag Force (PSP)",
+   "l": [
+    "en",
+    "it",
+    "fr",
+    "de",
+    "es"
+   ],
+   "ed": {
+    "en": "u",
+    "it": "u",
+    "fr": "u",
+    "de": "u",
+    "es": "u"
+   },
+   "prove": [
+    "Yu-Gi-Oh! GX Tag Force promotional cards (TCG-EN/DE/FR/IT/SP-UE; OCG-JP non conta)"
+   ]
+  },
+  "1133": {
+   "codice": "dpk",
+   "nome": "Duelist Pack 1&2 Special Edition",
+   "l": [
+    "en",
+    "it",
+    "fr",
+    "de",
+    "es"
+   ],
+   "ed": {
+    "en": "l",
+    "it": "l",
+    "fr": "l",
+    "de": "l",
+    "es": "l"
+   },
+   "prove": [
+    "Duelist Pack: Special Edition (TCG-EN/DE/FR/IT/SP-LE)"
+   ]
+  },
+  "1152": {
+   "codice": "gx05",
+   "nome": "GX Tag Force Evolution (PS2)",
+   "l": [
+    "en",
+    "it",
+    "fr",
+    "de",
+    "es"
+   ],
+   "ed": {
+    "en": "u",
+    "it": "u",
+    "fr": "u",
+    "de": "u",
+    "es": "u"
+   },
+   "prove": [
+    "Yu-Gi-Oh! GX Tag Force Evolution promotional cards (TCG-EN/DE/FR/IT/SP-UE; OCG-JP non conta)"
+   ]
+  },
+  "1153": {
+   "codice": "hl06",
+   "nome": "Hobby League 6",
+   "l": [
+    "en",
+    "it",
+    "fr",
+    "de",
+    "es"
+   ],
+   "ed": {
+    "en": "u",
+    "it": "u",
+    "fr": "u",
+    "de": "u",
+    "es": "u"
+   },
+   "prove": [
+    "Hobby League 6 participation card A-F (TCG-EN/FR/DE/IT/SP-UE)"
+   ]
+  },
+  "1159": {
+   "codice": "ysd3",
+   "nome": "Starter Deck: 2008",
+   "l": [
+    "jp"
+   ],
+   "prove": [
+    "Starter Deck 2008 (OCG-JP, OCG-KR; codici YSD3-JP0xx)"
+   ]
+  },
+  "1165": {
+   "codice": "hl07",
+   "nome": "Hobby League 7",
+   "l": [
+    "en",
+    "it",
+    "fr",
+    "de",
+    "es"
+   ],
+   "ed": {
+    "en": "u",
+    "it": "u",
+    "fr": "u",
+    "de": "u",
+    "es": "u"
+   },
+   "prove": [
+    "Hobby League 7 participation card A-F (A-D in EN/FR/DE/IT/SP, E-F solo EN; tutte UE)"
+   ]
+  },
+  "1170": {
+   "codice": "dtp1",
+   "nome": "Duel Terminal Preview",
+   "l": [
+    "en"
+   ],
+   "prove": [
+    "Duel Terminal - Preview Wave 1",
+    "Duel Terminal - Preview Wave 2 (TCG-EN-DT)"
+   ],
+   "ed": {
+    "en": "l"
+   }
+  },
+  "1198": {
+   "codice": "ddy1",
+   "nome": "Duel Disk - Yusei Version Promotional Cards",
+   "l": [
+    "en"
+   ],
+   "ed": {
+    "en": "l"
+   },
+   "prove": [
+    "Duel Disk - Yusei Version (TCG-EN-LE; OCG-JP non conta)"
+   ]
+  },
+  "1240": {
+   "codice": "wq11",
+   "nome": "World Championship Qualifier 2011 Promos",
+   "l": [
+    "en"
+   ],
+   "ed": {
+    "en": "l"
+   },
+   "prove": [
+    "Yu-Gi-Oh! World Championship Qualifier National Championships 2011 prize cards (TCG-EN-LE)"
+   ]
+  },
+  "1409": {
+   "codice": "lart",
+   "nome": "Lost Art Promos",
+   "l": [
+    "en",
+    "it",
+    "fr",
+    "de",
+    "es",
+    "pt"
+   ],
+   "ed": {
+    "en": "l",
+    "it": "l",
+    "fr": "l",
+    "de": "l",
+    "es": "l",
+    "pt": "l"
+   },
+   "prove": [
+    "The Lost Art Promotion (+ series, 2019, 2020-2024 A-…): TCG-EN/DE/FR/IT/PT/SP-LE; Vol.1-4 coreane non contano"
+   ]
+  },
+  "1624": {
+   "codice": "yuprpr",
+   "nome": "Yu-Gi-Oh! Promo Products",
+   "l": [
+    "jp"
+   ],
+   "prove": [
+    "Duel Set World Championship 2026 (OCG-JP; codici 2026-JPD01/02)"
+   ]
+  },
+  "2090": {
+   "codice": "optp",
+   "nome": "Trials of the Pharaoh Promos",
+   "l": [
+    "en",
+    "it",
+    "fr",
+    "de",
+    "es",
+    "pt"
+   ],
+   "ed": {
+    "en": "l",
+    "it": "l",
+    "fr": "l",
+    "de": "l",
+    "es": "l",
+    "pt": "l"
+   },
+   "prove": [
+    "Trials of the Pharaoh - … promotional card (cinque pagine: TCG-EN/EU/DE/FR/IT/PT/SP-LE)"
+   ]
+  },
+  "4258": {
+   "codice": "25yc",
+   "nome": "Championship Prize Cards 2025",
+   "l": [
+    "en",
+    "jp"
+   ],
+   "ed": {
+    "en": "l"
+   },
+   "prove": [
+    "Yu-Gi-Oh! Championship Series 2025 prize cards (TCG-EN-LE, codici 25YC-EN)",
+    "Japan Championship 2025 Finals prize card (OCG-JP, codici 25YC-JP)"
+   ]
+  },
+  "4650": {
+   "codice": "losp",
+   "nome": "Limit Over Special Pack",
+   "l": [
+    "jp"
+   ],
+   "prove": [
+    "Limit Over Special Pack Vol.1, Vol.2 (OCG-JP, OCG-KR, OCG-SC; codici LOSP-JP001)"
+   ]
+  },
+  "4887": {
+   "codice": "26yc",
+   "nome": "Championship Prize Cards 2026",
+   "l": [
+    "en",
+    "jp"
+   ],
+   "prove": [
+    "Yu-Gi-Oh! Championship Series 2026 prize cards (TCG-EN, codici 26YC-EN)",
+    "Japan Championship 2026 Finals prize card (OCG-JP, codici 26YC-JP)"
+   ]
+  }
+ },
+ "notaX": "Sezione x: lingue che la pagina del set non elenca ma che le pagine delle carte di Yugipedia danno (codice di stampa nella lingua, stesso prefisso del set); si aggiungono alle lingue del set, mai tolte. Senza ed = edizioni non dette (si offrono tutte e due).",
+ "x": {
+  "1118": {
+   "codice": "pt02",
+   "nome": "Pharaoh Tour 2006",
+   "l": [
+    "it",
+    "fr",
+    "de"
+   ],
+   "ed": {
+    "it": "l",
+    "fr": "l",
+    "de": "l"
+   },
+   "prove": [
+    "Toon Dark Magician Girl: PT02-IT002, PT02-FR002, PT02-DE002 (Pharaoh Tour 2006 Stop participation card, galleria della carta LE)",
+    "Set Card Galleries:Pharaoh Tour 2006 Final prize card (TCG-IT-LE), (TCG-FR-LE), (TCG-DE-LE): PT02-IT001, PT02-FR001, PT02-DE001"
+   ]
+  },
+  "1399": {
+   "codice": "yucb",
+   "nome": "Yugi's Collector Box",
+   "l": [
+    "it",
+    "fr",
+    "de"
+   ],
+   "prove": [
+    "Dark Magician: YUCB-IT001, YUCB-FR001, YUCB-DE001 (Yugi & Kaiba Collector Box, l'edizione europea con gli stessi codici)",
+    "Set Card Lists:Yugi & Kaiba Collector Box (TCG-IT), (TCG-FR), (TCG-DE); edizioni discordi (gallerie del set LE, galleria della carta 1E): non scritte"
+   ]
+  },
+  "1404": {
+   "codice": "kacb",
+   "nome": "Kaiba's Collector Box",
+   "l": [
+    "it",
+    "fr",
+    "de"
+   ],
+   "prove": [
+    "Blue-Eyes White Dragon: KACB-IT001, KACB-FR001, KACB-DE001 (Yugi & Kaiba Collector Box)",
+    "Set Card Lists:Yugi & Kaiba Collector Box (TCG-IT), (TCG-FR), (TCG-DE)"
+   ]
+  }
+ }
+}

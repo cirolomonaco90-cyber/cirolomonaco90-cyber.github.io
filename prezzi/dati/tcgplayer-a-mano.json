@@ -1,0 +1,63 @@
+{
+  "nota": "Collegamenti TCGplayer di TCGdex sbagliati, corretti a mano (decisione dell'utente del 17 dicembre 2026, «Tutto»; regola «meglio nessun prezzo TCGplayer che quello di un'altra carta»). Le usa cm-prezzi.js (manualLinks), accanto alle sottoserie con le lettere (galleryLinks). «carte» = id TCGdex -> correzioni: «da» = prodotto TCGplayer che TCGdex dà oggi alla carta (in qualunque sua variante), «a» = prodotto giusto, null = nessun prodotto giusto su TCGplayer (collegamento e prezzi tolti); «bloccoCarta»: «resta» = il prodotto «da» è giusto per un'altra versione della carta (quella senza prodotto, di solito la normale), quindi il blocco dei prezzi della carta, che è suo, non si tocca anche se tutte le versioni col prodotto cambiano, e le versioni semplici senza prodotto lo ricevono scritto (prima lo prendevano dalla versione spostata: np-17). Prove del 18 dicembre 2026 (decisione dell'utente) lette su tcgcsv.com lo stesso giorno. Una correzione vale solo finché TCGdex dà ancora il prodotto «da»: quando TCGdex lo corregge, il registro lo dice e la riga si può togliere. Prove lette sul catalogo TCGplayer (tcgcsv.com, gruppi e prezzi per versione) il 17 dicembre 2026. Verificati e lasciati come sono, perché giusti: ecard1-66 Tyranitar, versione gigante reverse -> 210846 «Tyranitar - 3/12» (Jumbo Cards: è il Box Topper di Expedition, stessa illustrazione e stessi attacchi della 66/165, foto confrontate); svp-177 Bloodmoon Ursaluna ex, gigante -> 595474 «Bloodmoon Ursaluna ex - 177» (Jumbo Cards, la foto è la promo SVP 177: il numero «141/167» del catalogo TCGplayer è un loro errore); tk-sm-r-3 Lightning Energy -> 152852 «Lightning Energy (#3)» (il numero «2/30» del catalogo TCGplayer è un loro errore, il nome dice #3; l'errore della coppia è tk-sm-r-2, qui sotto).",
+  "carte": {
+    "sm3-28": [
+      { "da": 178762, "a": 173088, "prova": "Alolan Ninetales cracked ice dei Deck Exclusives: TCGdex la collega a 178762 «Lycanroc - 76/147 (Cracked Ice Holo)»; la sua è 173088 «Alolan Ninetales - 28/147 (Cracked Ice Holo)», gruppo 1840 Deck Exclusives, solo Holofoil." }
+    ],
+    "sm3-76": [
+      { "da": 173088, "a": 178762, "prova": "Lycanroc cracked ice dei Deck Exclusives: TCGdex la collega a 173088 «Alolan Ninetales - 28/147 (Cracked Ice Holo)»; la sua è 178762 «Lycanroc - 76/147 (Cracked Ice Holo)», gruppo 1840, solo Holofoil (scambiate con sm3-28)." }
+    ],
+    "ru1-5": [
+      { "da": 87775, "a": 89537, "prova": "Starmie di Pokémon Rumble: TCGdex la collega a 87775 «Ninetales» numero 3 (e ne copia i prezzi, 374 $); la sua è 89537 «Starmie» numero 5, gruppo 1433 Rumble, Normal 169,99 $." }
+    ],
+    "ru1-6": [
+      { "da": 87775, "a": 85996, "prova": "Gyarados di Pokémon Rumble: TCGdex la collega a 87775 «Ninetales» numero 3 (e ne copia i prezzi, 374 $); la sua è 85996 «Gyarados» numero 6, gruppo 1433 Rumble, Normal 324,98 $." }
+    ],
+    "pop7-9": [
+      { "da": 86467, "a": null, "prova": "Stantler 9/17 di POP Series 7, versione holo cosmos: TCGdex la collega a 86467 «Kirlia» 008/017 (e ne copia i prezzi, holofoil 19,99 $). Su TCGplayer Stantler è solo 89505 «Stantler» 009/017 con la sola versione Normal: nessun prodotto della holo, collegamento e prezzi tolti." }
+    ],
+    "ex1-107": [
+      { "da": 176636, "a": 176637, "prova": "Psychic Energy di Ruby & Sapphire col timbro Professor Program: TCGdex la collega a 176636 «Water Energy (2004-2005)» 106/109; la sua è 176637 «Psychic Energy (2004-2005)» 107/109, gruppo 2332 Professor Program Promos." }
+    ],
+    "2021swsh-5": [
+      { "da": 232319, "a": 232320, "prova": "Snivy 5/25 McDonald's 2021: TCGdex la collega a 232319 «Turtwig - 4/25»; la sua è 232320 «Snivy - 5/25», gruppo 2782 McDonald's 25th Anniversary Promos (Normal e Holofoil)." }
+    ],
+    "2021swsh-16": [
+      { "da": 232341, "a": 232330, "prova": "Scorbunny 16/25 McDonald's 2021: TCGdex la collega a 232341 «Litten - 15/25»; la sua è 232330 «Scorbunny - 16/25», gruppo 2782 (Normal e Holofoil)." }
+    ],
+    "hgss4-5": [
+      { "da": 125072, "a": 125069, "prova": "Mamoswine 5/102 di Triumphant, versione normale dei Deck Exclusives: TCGdex la collega a 125072 «Nidoking - 6/102»; la sua è 125069 «Mamoswine - 5/102», gruppo 1840 Deck Exclusives, Normal." }
+    ],
+    "tk-sm-r-2": [
+      { "da": 152852, "a": 152851, "prova": "Lightning Energy 2 del mezzo mazzo Alolan Raichu del Trainer Kit Sole e Luna: TCGdex la collega a 152852 «Lightning Energy (#3)», lo stesso prodotto di tk-sm-r-3; la sua è 152851 «Lightning Energy (#2)», gruppo 2069 SM Trainer Kit: Lycanroc & Alolan Raichu (tutte e due col numero «2/30» sul catalogo TCGplayer, il nome dice quale)." }
+    ],
+    "np-16": [
+      { "da": 153317, "a": 90035, "prova": "Treecko 016 di Nintendo Black Star Promos, versione holo cosmos: TCGdex la collega a 153317 «Torchic - 017 (Target Promo)» (e alla carta ne dà i prezzi, Normal 40,28 $); la sua è 90035 «Treecko - 016 (EX Deck Tin)», gruppo 1423 Nintendo Promos, solo Holofoil (48,99 $ su tcgcsv il 18 dicembre; il job usa il prezzo in euro del catalogo TCGplayer della notte: 51,37 € = 55,24 $ al cambio 1,0754 del 17 dicembre). Il blocco dei prezzi della carta era di Torchic: si sostituisce. Esiste anche 153316 «Treecko - 016 (Target Promo)», Normal 84,36 $, che TCGdex non collega alla normale (non toccata)." }
+    ],
+    "np-17": [
+      { "da": 153317, "a": 89953, "bloccoCarta": "resta", "prova": "Torchic 017 di Nintendo Black Star Promos, versione holo cosmos: TCGdex la collega a 153317 «Torchic - 017 (Target Promo)», che è la normale della stessa carta (Normal 40,28 $); la sua è 89953 «Torchic - 017 (EX Deck Tin)», gruppo 1423, solo Holofoil (77,75 $). Il blocco dei prezzi della carta (quello di 153317) è giusto per la normale e resta, e la normale riceve 153317 scritto (prima lo prendeva dalla holo cosmos)." }
+    ],
+    "sv03-066": [
+      { "da": 538743, "a": 538744, "prova": "Tyranitar ex 066/197 di Obsidian Flames col timbro Player Rewards: TCGdex la collega a 538743 «Toedscruel ex - 022/197»; la sua è 538744 «Tyranitar ex - 066/197», gruppo 22880 Prize Pack Series Cards (Holofoil 11,78 $)." }
+    ],
+    "hgss2-21": [
+      { "da": 220667, "a": 231418, "prova": "Poliwrath 21/95 di HS—Unleashed, reverse foil League: TCGdex la collega a 220667 «Politoed - 7/95 (League Promo)»; la sua è 231418 «Poliwrath - 21/95 (League Promo)», gruppo 1539 League & Championship Cards (Reverse Holofoil 34,66 $)." },
+      { "da": 220668, "a": 231419, "prova": "Poliwrath 21/95, reverse foil League col timbro Staff: TCGdex la collega a 220668 «Politoed - 7/95 (League Promo) [Staff]»; la sua è 231419 «Poliwrath - 21/95 (League Promo) [Staff]», gruppo 1539 (senza prezzo su tcgcsv)." }
+    ],
+    "mfb-9": [
+      { "da": 523985, "a": 524084, "prova": "Charmander di My First Battle, versione col bordo blu: TCGdex la collega a 523985 «Bulbasaur»; la sua è 524084 «Charmander (Blue Border)», gruppo 23330 My First Battle (Normal 17,16 $)." }
+    ],
+    "tk-sm-l-19": [
+      { "da": 152842, "a": 152840, "prova": "Hau 19 del mezzo mazzo Lycanroc del Trainer Kit Sole e Luna: TCGdex la collega a 152842 «Hau (#19) (Alolan Raichu Half-Deck)»; la sua è 152840 «Hau (#19) (Lycanroc Half-Deck)», gruppo 2069 SM Trainer Kit: Lycanroc & Alolan Raichu (Normal 0,10 $)." }
+    ],
+    "tk-sm-l-23": [
+      { "da": 152843, "a": 152841, "prova": "Hau 23 del mezzo mazzo Lycanroc: TCGdex la collega a 152843 «Hau (#23) (Alolan Raichu Half-Deck)»; la sua è 152841 «Hau (#23) (Lycanroc Half-Deck)», gruppo 2069 (Normal 0,07 $)." }
+    ],
+    "tk-sm-r-21": [
+      { "da": 152846, "a": 152844, "prova": "Great Ball 21 del mezzo mazzo Alolan Raichu: TCGdex la collega a 152846 «Great Ball (#21) (Lycanroc Half-Deck)»; la sua è 152844 «Great Ball (#21) (Alolan Raichu Half-Deck)», gruppo 2069 (Normal 0,08 $)." }
+    ],
+    "tk-sm-r-25": [
+      { "da": 152847, "a": 152845, "prova": "Great Ball 25 del mezzo mazzo Alolan Raichu: TCGdex la collega a 152847 «Great Ball (#25) (Lycanroc Half-Deck)»; la sua è 152845 «Great Ball (#25) (Alolan Raichu Half-Deck)», gruppo 2069 (Normal 0,31 $)." }
+    ]
+  }
+}
