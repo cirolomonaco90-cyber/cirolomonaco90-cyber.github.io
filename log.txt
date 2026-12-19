@@ -1,0 +1,112 @@
+Espansioni Pokémon su CardTrader: 866
+Categorie dei blueprint (id: quantità): 69: 434, 59: 384, 60: 690, 68: 268, 61: 629, 62: 413, 63: 226, 64: 157, 65: 152, 86: 73, 66: 411, 118: 234, 78: 342, 190: 161, 73: 64776, 67: 321, 74: 52, 136: 12, 318: 26; carte singole = 73
+Espansioni con carte collegate a Cardmarket: 776, prodotti: 64810
+en: 25644 prodotti con offerte, 1ª edizione 4.447× la unlimited su 371 carte (10 set) (riferimento)
+it: 22593 prodotti con offerte, 1ª edizione 3.682× la unlimited su 245 carte (8 set), rapporto con l'inglese 70% su 14187 carte (almeno 15 offerte)
+fr: 9533 prodotti con offerte, 1ª edizione 1.581× la unlimited su 3 carte (0 set), rapporto con l'inglese 158% su 847 carte (almeno 5 offerte)
+de: 16054 prodotti con offerte, 1ª edizione 2.928× la unlimited su 22 carte (1 set), rapporto con l'inglese 127% su 908 carte (almeno 15 offerte)
+es: 12301 prodotti con offerte, 1ª edizione 2.515× la unlimited su 4 carte (0 set), rapporto con l'inglese 100% su 202 carte (almeno 15 offerte)
+pt: 952 prodotti con offerte, rapporto con l'inglese 174% su 50 carte (almeno 3 offerte)
+fr: rapporto con l'inglese preso dall'italiano, 70% su 14187 carte
+es: rapporto con l'inglese preso dall'italiano, 70% su 14187 carte
+pt: rapporto con l'inglese preso dall'italiano, 70% su 14187 carte
+de: rapporto con l'inglese preso dall'italiano, 70% su 14187 carte
+Sigillati su CardTrader: 4985 blueprint collegati a Cardmarket, 29 espansioni in più da leggere
+Lorcana: 30 espansioni con carte, 3842 carte
+Lorcana: 0 carte senza foto con quella di un'altra stampa (restano 1)
+Lorcana: 3092 carte normali e foil (stima della foil a parte), 750 in una sola finitura (tutte le offerte)
+Lorcana en: 3752 carte con offerte
+Lorcana fr: 2770 carte con offerte
+Lorcana de: 3153 carte con offerte
+Lorcana it: 3220 carte con offerte
+Lorcana es: 18 carte con offerte
+Lorcana jp: 1400 carte con offerte
+Lorcana: 3 stime scartate (una o due offerte oltre 10 volte le altre lingue o 20 volte le carte del set; tre o più offerte oltre 30 volte le altre lingue)
+Lorcana rapporto de/en: 166% su 82 carte
+Lorcana rapporto it/en: 76% su 263 carte
+Lorcana rapporto fr/en: quello dell'italiano
+Lorcana rapporto es/en: quello dell'italiano
+Lorcana rapporto de/en: quello dell'italiano
+Lorcana rapporto foil/normale: 2.636 su 2839 carte
+Lorcana gradate: 655 carte di valore lette, 30 con offerte gradate riconoscibili
+Lorcana Sealed su CardTrader: 363 blueprint collegati a Cardmarket
+lorcana: 27 carte senza prodotto TCGplayer perché lo stesso prodotto era di un'altra carta
+lorcana: 3475 carte col prezzo di mercato TCGplayer (2 prezzi di mercato scartati: sotto un terzo dell'inserzione più economica)
+lorcana: 3493 carte su 3842 con il prodotto TCGplayer (21 gruppi)
+Lorcana: 3656 carte con la tendenza Cardmarket
+Lorcana: lingue dei set dai siti ufficiali 0, dalla tabella 30, per regola 0
+Lorcana Sigillati solo su CardTrader: 0, 0 con la tendenza del listino Cardmarket
+Lorcana Tendenze Cardmarket non credibili (segnaposto o sotto 1 € col minimo dieci volte più su) scartate: 1
+Lorcana Foto CardTrader per nome (sigillati non collegati a Cardmarket: 39): 6
+Lorcana   di cui per somiglianza del nome: 13
+Lorcana Foto TCGplayer per i sigillati senza foto: 13 (restano senza 116)
+Lorcana Prodotto TCGplayer dei sigillati (per l'andamento): 141 su 304
+Lorcana Prezzo TCGplayer per i sigillati senza prezzo: 0 (restano senza 34)
+Lorcana Sigillati: 304 prodotti (26 asiatici), 267 con prezzo Cardmarket, 134 con offerte CardTrader, 188 con foto, 304 con il nome dell'espansione
+Dragon Ball: 172 espansioni con carte, 15003 carte
+Dragon Ball: 597 carte senza foto con quella di un'altra stampa (restano 9)
+Dragon Ball: 4290 carte normali e foil (stima della foil a parte), 10713 in una sola finitura (tutte le offerte)
+Dragon Ball en: 12287 carte con offerte
+Dragon Ball fr: 1428 carte con offerte (89 set in questa lingua nel catalogo)
+Dragon Ball it: 817 carte con offerte (20 set in questa lingua nel catalogo)
+Dragon Ball jp: 2099 carte con offerte
+Dragon Ball: 9 stime scartate (una o due offerte oltre 10 volte le altre lingue o 20 volte le carte del set; tre o più offerte oltre 30 volte le altre lingue)
+Dragon Ball rapporto jp/en: 101% su 200 carte
+Dragon Ball rapporto foil/normale: 4.333 su 1669 carte
+Dragon Ball gradate: 1912 carte di valore lette, 71 con offerte gradate riconoscibili
+Dragon Ball Sealed su CardTrader: 525 blueprint collegati a Cardmarket
+dragonball: 325 carte senza prodotto TCGplayer perché lo stesso prodotto era di un'altra carta
+dragonball: 8608 carte col prezzo di mercato TCGplayer (199 prezzi di mercato scartati: sotto un terzo dell'inserzione più economica)
+dragonball: 9172 carte su 15003 con il prodotto TCGplayer (163 gruppi)
+Dragon Ball: 11299 carte con la tendenza Cardmarket
+Dragon Ball: lingue dei set dai siti ufficiali 27, dalla tabella 145, per regola 0; 1066 carte in meno lingue del loro set (tabella, sezione "carte")
+Dragon Ball Sigillati solo su CardTrader: 0, 0 con la tendenza del listino Cardmarket
+Dragon Ball Tendenze Cardmarket non credibili (segnaposto o sotto 1 € col minimo dieci volte più su) scartate: 4
+Dragon Ball Foto CardTrader per nome (sigillati non collegati a Cardmarket: 168): 20
+Dragon Ball   di cui per somiglianza del nome: 28
+Dragon Ball   prodotti TCGplayer senza foto, lasciati alle altre fonti: 6
+Dragon Ball Foto TCGplayer per i sigillati senza foto: 60 (restano senza 99)
+Dragon Ball Prodotto TCGplayer dei sigillati (per l'andamento): 258 su 562
+Dragon Ball Prezzo TCGplayer per i sigillati senza prezzo: 0 (restano senza 42)
+Dragon Ball Sigillati: 562 prodotti (24 asiatici), 512 con prezzo Cardmarket, 203 con offerte CardTrader, 463 con foto, 558 con il nome dell'espansione
+One Piece: 98 espansioni con carte, 8214 carte
+One Piece: 77 carte senza foto con quella di un'altra stampa (restano 0)
+One Piece en: 7272 carte con offerte
+One Piece jp: 5147 carte con offerte
+One Piece: 2 prezzi "per non vendere" ripetuti su carte diverse (9240, 9998 €), 105 stime rifatte senza
+One Piece: 8 stime scartate (una o due offerte oltre 10 volte le altre lingue o 20 volte le carte del set; tre o più offerte oltre 30 volte le altre lingue)
+One Piece rapporto jp/en: 69% su 621 carte
+One Piece gradate: 1765 carte di valore lette, 528 con offerte gradate riconoscibili
+One Piece Sealed su CardTrader: 698 blueprint collegati a Cardmarket
+onepiece: 384 carte senza prodotto TCGplayer perché lo stesso prodotto era di un'altra carta
+onepiece: 2701 carte col prezzo di mercato TCGplayer (27 prezzi di mercato scartati: sotto un terzo dell'inserzione più economica)
+onepiece: 2743 carte su 8214 con il prodotto TCGplayer (92 gruppi)
+One Piece: 7647 carte con la tendenza Cardmarket
+One Piece: lingue dei set dai siti ufficiali 62, dalla tabella 36, per regola 0
+One Piece Sigillati solo su CardTrader: 0, 0 con la tendenza del listino Cardmarket
+One Piece Tendenze Cardmarket non credibili (segnaposto o sotto 1 € col minimo dieci volte più su) scartate: 4
+One Piece Foto CardTrader per nome (sigillati non collegati a Cardmarket: 254): 40
+One Piece   di cui per somiglianza del nome: 46
+One Piece   prodotti TCGplayer senza foto, lasciati alle altre fonti: 2
+One Piece Foto TCGplayer per i sigillati senza foto: 70 (restano senza 108)
+One Piece Prodotto TCGplayer dei sigillati: 3 tolti perché la confezione è diversa (vuota, mezzo box, carte per busta, cassa)
+One Piece Prodotto TCGplayer dei sigillati: 4 tolti perché lo stesso prodotto era di un altro sigillato
+One Piece Prodotto TCGplayer dei sigillati (per l'andamento): 310 su 655
+One Piece Prezzo TCGplayer per i sigillati senza prezzo: 0 (restano senza 23)
+One Piece Sigillati: 655 prodotti (162 asiatici), 624 con prezzo Cardmarket, 330 con offerte CardTrader, 547 con foto, 630 con il nome dell'espansione
+Set solo asiatici per la lingua dei sigillati: 235
+Sigillati Cardmarket col nome uguale nella stessa espansione, tenuti tutti (il catalogo non dice quale è il vero): 3 (Alolan Raichu Box: 300361, 311973; Battle Styles: Golisopod Stage 1 Blister: 585733, 585743; Shrouded Fable Booster Bundle Pokémon Center Version: 770955, 770956)
+Sigillati solo su CardTrader: 2206 (85 doppioni di prodotti Cardmarket scartati), 821 con la tendenza del listino Cardmarket
+Tendenze Cardmarket non credibili (segnaposto o sotto 1 € col minimo dieci volte più su) scartate: 18
+Tendenze tolte perché il box varrebbe meno di una sua busta: 15 (Dragons Exalted Booster Box; Dragons Exalted Booster; EX Delta Species Booster Box; EX Deoxys Booster Box; EX Deoxys Booster)
+Foto CardTrader per nome (sigillati non collegati a Cardmarket: 954): 105
+  di cui per somiglianza del nome: 504
+  prodotti TCGplayer senza foto, lasciati alle altre fonti: 11
+Foto TCGplayer per i sigillati senza foto: 636 (restano senza 1095)
+Prodotto TCGplayer dei sigillati: 386 tolti perché la confezione è diversa (vuota, mezzo box, carte per busta, cassa)
+Prodotto TCGplayer dei sigillati: 31 tolti perché lo stesso prodotto era di un altro sigillato
+Prodotto TCGplayer dei sigillati (per l'andamento): 2142 su 6734
+Prezzo TCGplayer per i sigillati senza prezzo: 15 (restano senza 1948)
+Rapporto sigillati lingua/inglese: it 74% (127 prodotti), fr 74% (127 prodotti), de 74% (127 prodotti), es 74% (127 prodotti), pt 74% (127 prodotti)
+Sigillati: 6734 prodotti (1572 asiatici), 4602 con prezzo Cardmarket, 1604 con offerte CardTrader, 5639 con foto, 6572 con il nome dell'espansione
+Fatto in 259 minuti, 11641 chiamate a CardTrader, tempo della notte finito: 5 letture di offerte prese dai giorni prima.
