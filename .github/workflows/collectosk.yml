@@ -1,0 +1,68 @@
+name: Collectosk
+# Titolo del giro: "(notte)" se lo avvia il Worker di Cloudflare collectorone-avvii (tra le 04:00 e le 05:15 ora tedesca: il
+# Worker conta solo quelli), "(prova)" se lanciato a mano, "(rifai)" se rifà il catalogo senza leggere il sito.
+run-name: Collectosk (${{ inputs.modo == 'rifai' && 'rifai' || inputs.avvio }})
+
+# Elenchi delle Topps di calcio e Formula 1 da https://www.collectosk.com, col permesso della rivista e alle sue condizioni:
+# poche richieste (una ogni 10 secondi, al massimo 150 a notte in tutto), solo tra le 04:00 e le 06:00 ora tedesca, robots.txt
+# rispettato, al primo errore ci si ferma fino alla notte dopo (scripts/collectosk-notte.sh, prezzi/src/collectosk.js).
+# Le pagine lette restano nello spazio privato di Cloudflare R2: mai qui, mai negli artefatti, mai nei registri (che sono
+# pubblici e dicono solo numeri). Esito: https://dati.collectorone.app/stato/collectosk.json
+# Nessun orario di GitHub: parte in ritardo di ore e finirebbe fuori dall'orario concordato. Dopo due notti fallite di fila il
+# giro va in errore e GitHub manda un'email.
+
+on:
+  workflow_dispatch:
+    inputs:
+      avvio:
+        description: "notte = giro intero (Worker di Cloudflare); prova = al massimo 5 richieste, stesso orario"
+        type: choice
+        options: [prova, notte]
+        default: prova
+      modo:
+        description: "notte = legge il sito; rifai = rifà il catalogo dalle pagine già salvate, senza richieste al sito"
+        type: choice
+        options: [notte, rifai]
+        default: notte
+
+permissions:
+  contents: read
+
+concurrency:
+  group: collectosk
+  cancel-in-progress: false
+
+jobs:
+  collectosk:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: 22
+      - name: Lettura e catalogo
+        id: lettura
+        run: bash scripts/collectosk-notte.sh "$MODO"
+        env:
+          MODO: ${{ inputs.modo == 'rifai' && 'rifai' || inputs.avvio }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BACKUP_ACCESS_KEY_ID: ${{ secrets.R2_BACKUP_ACCESS_KEY_ID }}
+          R2_BACKUP_SECRET_ACCESS_KEY: ${{ secrets.R2_BACKUP_SECRET_ACCESS_KEY }}
+      # Solo se ci sono copertine da convertire. Il passo che installa pacchetti da internet non vede i segreti.
+      - name: Pillow
+        if: steps.lettura.outputs.copertine != '' && steps.lettura.outputs.copertine != '0'
+        run: python3 -m venv "$RUNNER_TEMP/venv" && "$RUNNER_TEMP/venv/bin/pip" install --quiet "pillow>=11.3,<13"
+      - name: Copertine
+        if: steps.lettura.outputs.copertine != '' && steps.lettura.outputs.copertine != '0'
+        run: COLLECTOSK_PYTHON="$RUNNER_TEMP/venv/bin/python" bash scripts/collectosk-notte.sh copertine
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          R2_BACKUP_ACCESS_KEY_ID: ${{ secrets.R2_BACKUP_ACCESS_KEY_ID }}
+          R2_BACKUP_SECRET_ACCESS_KEY: ${{ secrets.R2_BACKUP_SECRET_ACCESS_KEY }}
