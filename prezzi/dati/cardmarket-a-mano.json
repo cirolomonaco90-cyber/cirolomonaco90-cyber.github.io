@@ -1,0 +1,63 @@
+{
+  "nota": "Prodotti Cardmarket delle carte TCGdex decisi a mano, dove nome, attacchi e numeri di CardTrader non bastano (28 dicembre 2026, controllo di tutte le carte dopo le Gold Star). Li usa cardmarket.js (loadManual); se questo file manca o è scritto male il job va avanti senza, con una riga «!» nel registro. «carte» = id TCGdex -> correzioni: «da» = prodotto che TCGdex dà oggi alla carta (0 = nessuno), «a» = prodotto giusto. Valgono solo finché TCGdex dà ancora il prodotto «da»: quando lo corregge, il registro lo dice e la riga si può togliere. «conferma» = id TCGdex -> prodotti giusti da non togliere, anche se il nome su Cardmarket è un altro. «varianti» = correzioni di una versione sola (le usa cm-prezzi.js, manualVariantProducts): «variante» = la versione («tipo|stamp:…|foil:…|size:…»), «da» = prodotto che TCGdex le dà, giusto per la carta normale, «a» = il suo, null = nessun prodotto Cardmarket (la versione ha il suo prodotto TCGplayer con un prezzo, e vale quello: decisione del 28 dicembre 2026, i prodotti Cardmarket delle timbrate hanno poche vendite e una tendenza che oscilla). Nomi letti nel catalogo ufficiale dei prodotti Cardmarket del 27 dicembre 2026.",
+  "carte": {
+    "xy4-95": [
+      { "da": 281901, "a": 281902, "prova": "Gengar Spirit Link 95/119 di Forze Spettrali: TCGdex la collega a 281901 «Gengar Spirit Link (2-pack)», una confezione da due carte (listino 18,42 €); la carta è 281902 «Gengar Spirit Link», stessa espansione 1521 (CardTrader 6,88 € su 16 offerte, TCGplayer 5,18 €). Senza attacchi la regola «stampa giusta» non può decidere." }
+    ],
+    "xy4-12": [
+      { "da": 281814, "a": 281815, "prova": "Pyroar 12/119 di Forze Spettrali: TCGdex la collega a 281814 «Pyroar (Theme Deck)», la versione del mazzo tematico; la carta è 281815 «Pyroar [Flare Command | Inferno Onrush]», stessa espansione 1521 e stessi attacchi (CardTrader 1,11 € su 28 offerte, TCGplayer 0,97 €). Il prodotto del mazzo non ha gli attacchi nel nome, quindi la regola «stampa giusta» non può decidere." }
+    ],
+    "smp-SM247": [
+      { "da": 397969, "a": 576719, "prova": "Reshiram & Charizard GX SM247: TCGdex la collega a 397969, che per CardTrader è la SM201 (giro del 28 dicembre 2026: il job lo toglie e non sa scegliere tra i due prodotti omonimi dei promo SM arrivati su Cardmarket il 1° ottobre 2021, 576719 e 576722). 576719 è la carta (listino 42,47 €, CardTrader 54,75 € su 29 offerte; TCGplayer «Reshiram & Charizard GX - SM247» 38,37 €), 576722 la versione gigante (listino 10,10 €, sconosciuta a CardTrader; TCGplayer Jumbo 10,08 €)." }
+    ],
+    "smp-SM248": [
+      { "da": 369468, "a": 576720, "prova": "Pikachu & Zekrom GX SM248: TCGdex la collega a 369468, che per CardTrader è la SM168 (listino 399 €). 576720 è la carta (listino 34,65 €, CardTrader 47,31 € su 29 offerte; TCGplayer «Pikachu & Zekrom GX - SM248» 32,81 €), 576721 la versione gigante (listino 10,47 €, sconosciuta a CardTrader; TCGplayer Jumbo 9,89 €)." }
+    ],
+    "xyp-XY123": [
+      { "da": 281319, "a": 291579, "prova": "Venusaur EX XY123 (Red & Blue Collection, 2016): TCGdex la collega a 281319, che per CardTrader è la XY28 del 2014 (listino 5,65 €; TCGplayer «Venusaur EX - XY28» 5,08 €). 291579, arrivato su Cardmarket il 2 agosto 2016 nei promo XY, è la carta (listino 51,75 €, media 83 €, CardTrader 211,67 € su 26 offerte; TCGplayer «Venusaur EX - XY123» 291,76 €); 363897, del 2018 e sconosciuto a CardTrader, è la versione gigante (listino 26,28 €; TCGplayer Jumbo 84,15 €). Senza questa riga la carta resta senza prezzo." }
+    ]
+  },
+  "conferma": {
+    "me06-101": [
+      { "prodotto": 918932, "prova": "«Tasty Rice Ball» su TCGdex, «Delicious Onigiri» su Cardmarket (espansione 6704): la stessa carta 101 di Dominio Delta con due traduzioni del nome. Prima il job la prendeva per una carta diversa e la lasciava senza prodotto." }
+    ]
+  },
+  "varianti": {
+    "ex7-37": [
+      { "variante": "normal|stamp:pre-release", "da": 276329, "a": null, "prova": "Dark Houndoom 37/109, prerelease: TCGdex le dà 276329, la carta normale. Il suo prodotto TCGplayer è 245913 «Dark Houndoom - 37/109 (Prerelease)», prezzo di mercato 322,62 $ il 28 dicembre 2026: vale quello. Su Cardmarket la sua è 881787 «Dark Houndoom [Fire Breath | Fire Payback]» (espansione 1545, l'unico prodotto che Cardmarket vi ha aggiunto ad aprile 2026), non usata perché ha poche vendite: tendenza 251,59 €, media a 30 giorni 219,75 €, minimo 450 €." }
+    ],
+    "ex9-29": [
+      { "variante": "normal|stamp:pre-release", "da": 276540, "a": null, "prova": "Grumpig 29/106, prerelease: TCGdex le dà 276540, la carta normale. Il suo prodotto TCGplayer è 220759 «Grumpig - 29/106 (Prerelease)», prezzo di mercato 40,84 $ il 28 dicembre 2026: vale quello. Su Cardmarket la sua è 882855 «Grumpig [Psyshock | Teleport Blast]» (espansione 1547, l'unico prodotto che Cardmarket vi ha aggiunto ad aprile 2026), non usata perché ha poche vendite: tendenza 237,6 €, media a 30 giorni 118,27 €, minimo 34,9 €." }
+    ],
+    "ex3-32": [
+      { "variante": "normal|stamp:pre-release", "da": 275909, "a": null, "prova": "Gyarados 32/97, prerelease: TCGdex le dà 275909, la carta normale. Il suo prodotto TCGplayer è 239090 «Gyarados - 32/97 (Prerelease)», prezzo di mercato 375,75 $ il 28 dicembre 2026: vale quello. Su Cardmarket la sua è 881760 «Gyarados [Dragon Crush | Aqua Sonic]» (espansione 1541, l'unico prodotto che Cardmarket vi ha aggiunto ad aprile 2026), non usata perché ha poche vendite: tendenza 250,03 €, media a 30 giorni 288,32 €, minimo 249,99 €." }
+    ],
+    "ex5-50": [
+      { "variante": "normal|stamp:pre-release", "da": 276124, "a": null, "prova": "Swalot 50/101, prerelease: TCGdex le dà 276124, la carta normale. Il suo prodotto TCGplayer è 220757 «Swalot - 50/101 (Prerelease)», prezzo di mercato 163,23 $ il 28 dicembre 2026: vale quello. Su Cardmarket la sua è 881785 «Swalot [Amnesia | Swallow Up]» (espansione 1543, l'unico prodotto che Cardmarket vi ha aggiunto ad aprile 2026), non usata perché ha poche vendite: tendenza 13 €, media a 30 giorni 51,5 €, minimo 2 €." }
+    ],
+    "gym1-9": [
+      { "variante": "holo|stamp:pre-release", "da": 274145, "a": null, "prova": "Misty's Seadra 9/132, prerelease: TCGdex le dà 274145, la carta normale. Il suo prodotto TCGplayer è 123445 «Misty's Seadra (Prerelease)», prezzo di mercato 21,3 $ il 28 dicembre 2026: vale quello. Su Cardmarket la sua è 275575 «Misty's Seadra [Tail Snap | Knockout Needle]» (espansione 1529), non usata perché ha poche vendite: tendenza 24,64 €, media a 30 giorni 23,05 €, minimo 15 €." },
+      { "variante": "holo", "da": 0, "a": 274145, "prova": "Misty's Seadra 9/132, versione semplice: TCGdex la lascia senza prodotto e dà 274145 solo alla 1ª edizione e alla timbrata, ma su Cardmarket è un prodotto solo per tutte e due le edizioni (l'altro è della timbrata). Senza questa riga, tolta la timbrata, la 1ª edizione prenderebbe la tendenza di tutte le edizioni come se fosse solo sua." }
+    ],
+    "gym1-54": [
+      { "variante": "normal|stamp:wotc", "da": 274190, "a": null, "prova": "Misty's Psyduck 54/132 col timbro W: TCGdex le dà 274190, la carta normale. Il suo prodotto TCGplayer è 166296 «Misty's Psyduck [W Stamped]», prezzo di mercato 163,72 $ il 28 dicembre 2026: vale quello. Su Cardmarket la sua è 275591 «Misty's Psyduck [Scratch | Call for Friend]» (espansione 1606), non usata perché ha poche vendite: tendenza 221,07 €, media a 30 giorni 125 €, minimo 169 €." },
+      { "variante": "normal", "da": 0, "a": 274190, "prova": "Misty's Psyduck 54/132, versione semplice: TCGdex la lascia senza prodotto e dà 274190 solo alla 1ª edizione e alla timbrata, ma su Cardmarket è un prodotto solo per tutte e due le edizioni (l'altro è della timbrata). Senza questa riga, tolta la timbrata, la 1ª edizione prenderebbe la tendenza di tutte le edizioni come se fosse solo sua." }
+    ],
+    "gym2-37": [
+      { "variante": "normal|stamp:wotc", "da": 274305, "a": null, "prova": "Brock's Vulpix 37/132 col timbro W: TCGdex le dà 274305, la carta normale. Il suo prodotto TCGplayer è 123632 «Brock's Vulpix [W Stamped]», prezzo di mercato 32,55 $ il 28 dicembre 2026: vale quello. Su Cardmarket la sua è 275589 «Brock's Vulpix [Hypnotic Gaze | Fire Ring]» (espansione 1606), non usata perché ha poche vendite: tendenza 69,43 €, media a 30 giorni 45,32 €, minimo 15 €." },
+      { "variante": "normal", "da": 0, "a": 274305, "prova": "Brock's Vulpix 37/132, versione semplice: TCGdex la lascia senza prodotto e dà 274305 solo alla 1ª edizione e alla timbrata, ma su Cardmarket è un prodotto solo per tutte e due le edizioni (l'altro è della timbrata). Senza questa riga, tolta la timbrata, la 1ª edizione prenderebbe la tendenza di tutte le edizioni come se fosse solo sua." }
+    ],
+    "ecard3-150": [
+      { "variante": "holo|foil:cracked-ice|size:jumbo", "da": 0, "a": 362908, "prova": "Kabutops 150/144 di Skyridge, versione gigante (Box Topper): TCGdex non le dà nessun prodotto e valeva come la carta normale. 362908 «Kabutops [Crystal Type | Draining Cut | Triple Cutter]», espansione 1538, aggiunto il 22 agosto 2018 subito dopo 362907, il Box Topper di Ho-oh che TCGdex collega già. Su TCGplayer il suo prodotto (210854 «Kabutops - 12/12 (Box Topper)») non ha un prezzo, quindi questo è l'unico: tendenza 340,41 €, media a 30 giorni 150,53 €, minimo 44,99 € il 28 dicembre 2026." }
+    ],
+    "sv03-196": [
+      { "variante": "holo|stamp:player-rewards-program", "da": 811161, "a": null, "prova": "Town Store 196/197, holo dei Prize Pack: TCGdex le dà 811161, che è «Pidgeot ex» (sv03-164). Il suo prodotto TCGplayer è 619172 «Town Store - 196/197 (Cosmos Holo)», prezzo di mercato 0,4 $ il 28 dicembre 2026 (tcgplayer-a-mano.json): vale quello. Su Cardmarket la sua è 811245 «Town Store», stessa espansione 6041, il numero che TCGdex scrive per errore nel campo TCGplayer." }
+    ],
+    "swsh10.5-052": [
+      { "variante": "holo|foil:cosmos", "da": 669498, "a": 669497, "prova": "Blissey 052/078 di Pokémon GO, holo cosmos: TCGdex le dà 669498, che è «Snorlax [Block | Collapse]». Il suo è il prodotto accanto, 669497 «Blissey [Enriching Egg | Zen Headbutt]», stessa espansione 5051 e stesso giorno (26 luglio 2022), stessi attacchi della carta." }
+    ],
+    "hgss1-28": [
+      { "variante": "holo|stamp:staff|stamp:pre-release", "da": 279000, "a": null, "prova": "Pichu 28/123 di HeartGold SoulSilver, prerelease Staff: TCGdex le dà 279000, la carta normale. Su Cardmarket della Staff non c'è un prodotto (882912 è la prerelease semplice, che TCGdex collega già alla sua) e su TCGplayer il suo, 213014, non ha un prezzo: il prodotto della normale si toglie." }
+    ]
+  }
+}

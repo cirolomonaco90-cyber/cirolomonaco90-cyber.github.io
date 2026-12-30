@@ -1,0 +1,918 @@
+{
+ "v": 1,
+ "nota": "Illustratori delle carte Lorcana scritti a mano (decisione dell'utente del 17 dicembre 2026, «Correggo a mano»): letti sul nome stampato sulla foto CardTrader della carta. Hanno la precedenza sugli abbinamenti automatici di prezzi/src/illustratori.js (Lorcast). Chiave di «carte» = id del blueprint CardTrader del catalogo lorcana.json. Solo carte da gioco e solo nomi letti con certezza: una carta col nome illeggibile resta senza. «unisci» = lo stesso illustratore scritto in più modi nelle fonti o sulle carte -> un nome solo, per esteso (vale per ogni carta Lorcana, anche per quelle di «carte»; maiuscole, spazi e accenti composti in modi diversi non contano).",
+ "carte": {
+  "291137": {
+   "illustratori": [
+    "Jonathan Livslyst"
+   ],
+   "carta": "Ursula's Stolen Trident",
+   "set": "Illumineer's Quest: Deep Trouble 031",
+   "prova": "letto sulla foto il 17/12/2026: «Jonathan Livslyst»"
+  },
+  "291138": {
+   "illustratori": [
+    "Luca Pisanu"
+   ],
+   "carta": "Ursula's Contract",
+   "set": "Illumineer's Quest: Deep Trouble 030",
+   "prova": "letto sulla foto il 17/12/2026: «Luca Pisanu»"
+  },
+  "291139": {
+   "illustratori": [
+    "Leonardo Giammichele"
+   ],
+   "carta": "Typhoon",
+   "set": "Illumineer's Quest: Deep Trouble 027",
+   "prova": "letto sulla foto il 17/12/2026: «Leonardo Giammichele»"
+  },
+  "291140": {
+   "illustratori": [
+    "Jenna Gray"
+   ],
+   "carta": "Triton's Daughters - Discordant Chorus",
+   "set": "Illumineer's Quest: Deep Trouble 016",
+   "prova": "letto sulla foto il 17/12/2026: «Jenna Gray»"
+  },
+  "291141": {
+   "illustratori": [
+    "Luigi Aimè"
+   ],
+   "carta": "Tsunami",
+   "set": "Illumineer's Quest: Deep Trouble 026",
+   "prova": "letto sulla foto il 17/12/2026: «Luigi Aimé»"
+  },
+  "291142": {
+   "illustratori": [
+    "Jared Nickerl"
+   ],
+   "carta": "Shark - Toothy Terror",
+   "set": "Illumineer's Quest: Deep Trouble 014",
+   "prova": "letto sulla foto il 17/12/2026: «Jared Nickerl»"
+  },
+  "291143": {
+   "illustratori": [
+    "Gonzalo Kenny"
+   ],
+   "carta": "Magica De Spell - Shadowy Sorceress",
+   "set": "Illumineer's Quest: Deep Trouble 011",
+   "prova": "letto sulla foto il 17/12/2026: «Gonzalo Kenny»"
+  },
+  "291144": {
+   "illustratori": [
+    "Veronica Di Lorenzo",
+    "Livio Cacciatore"
+   ],
+   "carta": "The Hexwell Crown",
+   "set": "Illumineer's Quest: Deep Trouble 029",
+   "prova": "letto sulla foto il 17/12/2026: «Veronica Di Lorenzo / Livio Cacciatore»"
+  },
+  "291145": {
+   "illustratori": [
+    "Jeanne Plounevez"
+   ],
+   "carta": "Jetsam - Wicked Whisperer",
+   "set": "Illumineer's Quest: Deep Trouble 009",
+   "prova": "letto sulla foto il 17/12/2026: «Jeanne Plounevez»"
+  },
+  "291146": {
+   "illustratori": [
+    "Luigi Aimè"
+   ],
+   "carta": "Tamatoa - Grabby Crab",
+   "set": "Illumineer's Quest: Deep Trouble 015",
+   "prova": "letto sulla foto il 17/12/2026: «Luigi Aimé»"
+  },
+  "291148": {
+   "illustratori": [
+    "Mario Oscar Gabriele"
+   ],
+   "carta": "Tentacle Swipe",
+   "set": "Illumineer's Quest: Deep Trouble 025",
+   "prova": "letto sulla foto il 17/12/2026: «Mario Oscar Gabriele»"
+  },
+  "291149": {
+   "illustratori": [
+    "Gonzalo Kenny"
+   ],
+   "carta": "Minnie Mouse - Wild-Eyed Diver",
+   "set": "Illumineer's Quest: Deep Trouble 012",
+   "prova": "letto sulla foto il 17/12/2026: «Gonzalo Kenny»"
+  },
+  "291150": {
+   "illustratori": [
+    "Ilaria Sposetti"
+   ],
+   "carta": "Jafar - Double-Crossing Vizier",
+   "set": "Illumineer's Quest: Deep Trouble 008",
+   "prova": "letto sulla foto il 17/12/2026: «Ilaria Sposetti»"
+  },
+  "291151": {
+   "illustratori": [
+    "Ilaria Sposetti"
+   ],
+   "carta": "Riptide",
+   "set": "Illumineer's Quest: Deep Trouble 024",
+   "prova": "letto sulla foto il 17/12/2026: «Ilaria Sposetti»"
+  },
+  "291152": {
+   "illustratori": [
+    "Jared Nickerl"
+   ],
+   "carta": "Prince Eric - Grim Groom",
+   "set": "Illumineer's Quest: Deep Trouble 013",
+   "prova": "letto sulla foto il 17/12/2026: «Jared Nickerl»"
+  },
+  "291153": {
+   "illustratori": [
+    "Luca Pisanu"
+   ],
+   "carta": "Crushing Wave",
+   "set": "Illumineer's Quest: Deep Trouble 019",
+   "prova": "letto sulla foto il 17/12/2026: «Luca Pisanu»"
+  },
+  "291154": {
+   "illustratori": [
+    "Luca Pisanu"
+   ],
+   "carta": "Entangling Magic",
+   "set": "Illumineer's Quest: Deep Trouble 020",
+   "prova": "letto sulla foto il 17/12/2026: «Luca Pisanu»"
+  },
+  "291155": {
+   "illustratori": [
+    "Jeanne Plounevez"
+   ],
+   "carta": "Flotsam - Wicked Defender",
+   "set": "Illumineer's Quest: Deep Trouble 004",
+   "prova": "letto sulla foto il 17/12/2026: «Jeanne Plounevez»"
+  },
+  "291156": {
+   "illustratori": [
+    "John Loren"
+   ],
+   "carta": "Mad Hatter - Sinister Host",
+   "set": "Illumineer's Quest: Deep Trouble 010",
+   "prova": "letto sulla foto il 17/12/2026: «John Loren»"
+  },
+  "291157": {
+   "illustratori": [
+    "Mario Oscar Gabriele"
+   ],
+   "carta": "Lightning Storm",
+   "set": "Illumineer's Quest: Deep Trouble 023",
+   "prova": "letto sulla foto il 17/12/2026: «Mario Oscar Gabriele»"
+  },
+  "291158": {
+   "illustratori": [
+    "Mario Oscar Gabriele"
+   ],
+   "carta": "Hercules - Manipulated Hero",
+   "set": "Illumineer's Quest: Deep Trouble 007",
+   "prova": "letto sulla foto il 17/12/2026: «Mario Oscar Gabriele»"
+  },
+  "291159": {
+   "illustratori": [
+    "Gonzalo Kenny"
+   ],
+   "carta": "Captain Hook - Devious Duelist",
+   "set": "Illumineer's Quest: Deep Trouble 003",
+   "prova": "letto sulla foto il 17/12/2026: «Gonzalo Kenny»"
+  },
+  "291160": {
+   "illustratori": [
+    "Luigi Aimè"
+   ],
+   "carta": "Lash Out",
+   "set": "Illumineer's Quest: Deep Trouble 022",
+   "prova": "letto sulla foto il 17/12/2026: «Luigi Aimé»"
+  },
+  "291161": {
+   "illustratori": [
+    "Veronica Di Lorenzo",
+    "Livio Cacciatore"
+   ],
+   "carta": "HeiHei - Peckish Pal",
+   "set": "Illumineer's Quest: Deep Trouble 006",
+   "prova": "letto sulla foto il 17/12/2026: «Veronica Di Lorenzo / Livio Cacciatore»"
+  },
+  "291162": {
+   "illustratori": [
+    "Leonardo Giammichele"
+   ],
+   "carta": "Gaston - Egotistical Bully",
+   "set": "Illumineer's Quest: Deep Trouble 005",
+   "prova": "letto sulla foto il 17/12/2026: «Leonardo Giammichele»"
+  },
+  "291163": {
+   "illustratori": [
+    "Luigi Aimè"
+   ],
+   "carta": "Fortunate Hit",
+   "set": "Illumineer's Quest: Deep Trouble 021",
+   "prova": "letto sulla foto il 17/12/2026: «Luigi Aimé»"
+  },
+  "291164": {
+   "illustratori": [
+    "Ilaria Sposetti"
+   ],
+   "carta": "Choppy Waters",
+   "set": "Illumineer's Quest: Deep Trouble 018",
+   "prova": "letto sulla foto il 17/12/2026: «Ilaria Sposetti»"
+  },
+  "291165": {
+   "illustratori": [
+    "Javier Salas"
+   ],
+   "carta": "Capsize",
+   "set": "Illumineer's Quest: Deep Trouble 017",
+   "prova": "letto sulla foto il 17/12/2026: «Javi Salas»"
+  },
+  "291166": {
+   "illustratori": [
+    "Dustin Panzino"
+   ],
+   "carta": "Anna - Ensnared Sister",
+   "set": "Illumineer's Quest: Deep Trouble 001",
+   "prova": "letto sulla foto il 17/12/2026: «Dustin Panzino»"
+  },
+  "291167": {
+   "illustratori": [
+    "Veronica Di Lorenzo",
+    "Livio Cacciatore"
+   ],
+   "carta": "Whirlpool",
+   "set": "Illumineer's Quest: Deep Trouble 028",
+   "prova": "letto sulla foto il 17/12/2026: «Veronica Di Lorenzo / Livio Cacciatore»"
+  },
+  "291168": {
+   "illustratori": [
+    "Brian Kesinger"
+   ],
+   "carta": "Bruno Madrigal - Unspeakable Seer",
+   "set": "Illumineer's Quest: Deep Trouble 002",
+   "prova": "letto sulla foto il 17/12/2026: «Brian Kesinger»"
+  },
+  "297443": {
+   "illustratori": [
+    "John Loren"
+   ],
+   "carta": "Ursula - Sea Witch Queen",
+   "set": "Illumineer's Quest: Deep Trouble (Oversized)",
+   "prova": "letto sulla foto il 17/12/2026: «John Loren»"
+  },
+  "304816": {
+   "illustratori": [
+    "Eri Welli",
+    "Katie Cuthbertson"
+   ],
+   "carta": "The Encounter // A Dark Realm",
+   "set": "Illumineer's Quest: Deep Trouble Q1",
+   "prova": "letto sulla foto il 17/12/2026: «Eri Welli / Katie Cuthbertson»"
+  },
+  "304817": {
+   "illustratori": [
+    "Sam Burley",
+    "Eri Welli"
+   ],
+   "carta": "The Lair // Infinite Wrath",
+   "set": "Illumineer's Quest: Deep Trouble Q1",
+   "prova": "letto sulla foto il 17/12/2026: «Sam Burley / Eri Welli»"
+  },
+  "333079": {
+   "illustratori": [
+    "Eva Widermann"
+   ],
+   "carta": "Iago - Crown Seeker",
+   "set": "Illumineer's Quest: Palace Heist 011",
+   "prova": "letto sulla foto il 17/12/2026: «Eva Widermann»"
+  },
+  "333080": {
+   "illustratori": [
+    "Sylvain Sarrailh"
+   ],
+   "carta": "Hall of Illusions - Mysterious Chamber",
+   "set": "Illumineer's Quest: Palace Heist 033",
+   "prova": "letto sulla foto il 17/12/2026: «Sylvain Sarrailh»"
+  },
+  "334342": {
+   "illustratori": [
+    "Jonathan Livslyst"
+   ],
+   "carta": "Sandblast",
+   "set": "Illumineer's Quest: Palace Heist 018",
+   "prova": "letto sulla foto il 17/12/2026: «Jonathan Livslyst»"
+  },
+  "334344": {
+   "illustratori": [
+    "Marc Perez"
+   ],
+   "carta": "Basil - Shadow Sleuth",
+   "set": "Illumineer's Quest: Palace Heist 017",
+   "prova": "letto sulla foto il 17/12/2026: «Marc Perez»"
+  },
+  "334346": {
+   "illustratori": [
+    "Malia Ewart"
+   ],
+   "carta": "Aladdin - Misleading Phantom",
+   "set": "Illumineer's Quest: Palace Heist 016",
+   "prova": "letto sulla foto il 17/12/2026: «Malia Ewart»"
+  },
+  "334348": {
+   "illustratori": [
+    "Shutianyi Li"
+   ],
+   "carta": "Abu - Cheeky Phantasm",
+   "set": "Illumineer's Quest: Palace Heist 015",
+   "prova": "letto sulla foto il 17/12/2026: «Shutianyi Li»"
+  },
+  "334350": {
+   "illustratori": [
+    "Diego Machuca"
+   ],
+   "carta": "Tiger Behemoth - Hulking Statue",
+   "set": "Illumineer's Quest: Palace Heist 014",
+   "prova": "letto sulla foto il 17/12/2026: «Diego Machuca»"
+  },
+  "334351": {
+   "illustratori": [
+    "Douglas De La Hoz"
+   ],
+   "carta": "Cataclysmic Cyclone",
+   "set": "Illumineer's Quest: Palace Heist 023",
+   "prova": "letto sulla foto il 17/12/2026: «Douglas De La Hoz»"
+  },
+  "334353": {
+   "illustratori": [
+    "French Carlomagno"
+   ],
+   "carta": "Arcane Quake",
+   "set": "Illumineer's Quest: Palace Heist 022",
+   "prova": "letto sulla foto il 17/12/2026: «French Carlomagno»"
+  },
+  "334355": {
+   "illustratori": [
+    "Gonzalo Kenny"
+   ],
+   "carta": "Sudden Power",
+   "set": "Illumineer's Quest: Palace Heist 021",
+   "prova": "letto sulla foto il 17/12/2026: «Gonzalo Kenny»"
+  },
+  "334357": {
+   "illustratori": [
+    "Pietro B. Zemelo",
+    "Theonidas"
+   ],
+   "carta": "Disastrous Sandstorm",
+   "set": "Illumineer's Quest: Palace Heist 020",
+   "prova": "letto sulla foto il 17/12/2026: «Pietro B. Zemelo / Theonidas»"
+  },
+  "334359": {
+   "illustratori": [
+    "Diogo Saito"
+   ],
+   "carta": "Destructive Misstep",
+   "set": "Illumineer's Quest: Palace Heist 019",
+   "prova": "letto sulla foto il 17/12/2026: «Diogo Saito»"
+  },
+  "334361": {
+   "illustratori": [
+    "Simone Tentoni"
+   ],
+   "carta": "Sand Wave",
+   "set": "Illumineer's Quest: Palace Heist 024",
+   "prova": "letto sulla foto il 17/12/2026: «Simone Tentoni»"
+  },
+  "334363": {
+   "illustratori": [
+    "Carlos Ruiz"
+   ],
+   "carta": "Mechanical Snake",
+   "set": "Illumineer's Quest: Palace Heist 025",
+   "prova": "letto sulla foto il 17/12/2026: «Carlos Ruiz»"
+  },
+  "334364": {
+   "illustratori": [
+    "Ilaria Sposetti",
+    "Rodney Bills"
+   ],
+   "carta": "Fiery Basin",
+   "set": "Illumineer's Quest: Palace Heist 026",
+   "prova": "letto sulla foto il 17/12/2026: «Ilaria Sposetti / Rodney Bills»"
+  },
+  "334365": {
+   "illustratori": [
+    "Veronica Di Lorenzo",
+    "Livio Cacciatore"
+   ],
+   "carta": "Giant Hourglass",
+   "set": "Illumineer's Quest: Palace Heist 027",
+   "prova": "letto sulla foto il 17/12/2026: «Veronica Di Lorenzo / Livio Cacciatore»"
+  },
+  "334367": {
+   "illustratori": [
+    "Carlos Ruiz"
+   ],
+   "carta": "Monumental Scarab - Skittering Statue",
+   "set": "Illumineer's Quest: Palace Heist 012",
+   "prova": "letto sulla foto il 17/12/2026: «Carlos Ruiz»"
+  },
+  "334371": {
+   "illustratori": [
+    "Grace Woo"
+   ],
+   "carta": "The Sultan - Spectral Ruler",
+   "set": "Illumineer's Quest: Palace Heist 008",
+   "prova": "letto sulla foto il 17/12/2026: «Grace Woo»"
+  },
+  "334375": {
+   "illustratori": [
+    "Carlos Ruiz"
+   ],
+   "carta": "Metal Scorpion - Deadly Statue",
+   "set": "Illumineer's Quest: Palace Heist 001",
+   "prova": "letto sulla foto il 17/12/2026: «Carlos Ruiz»"
+  },
+  "334385": {
+   "illustratori": [
+    "Diogo Saito"
+   ],
+   "carta": "Iago - Raucous Lookout",
+   "set": "Illumineer's Quest: Palace Heist 003",
+   "prova": "letto sulla foto il 17/12/2026: «Diogo Saito»"
+  },
+  "334388": {
+   "illustratori": [
+    "Anderson Mahanski"
+   ],
+   "carta": "Palace Guard - Crown Hunter",
+   "set": "Illumineer's Quest: Palace Heist 002",
+   "prova": "letto sulla foto il 17/12/2026: «Anderson Mahanski»"
+  },
+  "334390": {
+   "illustratori": [
+    "Gonzalo Kenny"
+   ],
+   "carta": "Genie - Towering Phantom",
+   "set": "Illumineer's Quest: Palace Heist 007",
+   "prova": "letto sulla foto il 17/12/2026: «Gonzalo Kenny»"
+  },
+  "334391": {
+   "illustratori": [
+    "Luigi Aimè"
+   ],
+   "carta": "Jafar - Spectral Sorcerer",
+   "set": "Illumineer's Quest: Palace Heist 006",
+   "prova": "letto sulla foto il 17/12/2026: «Luigi Aimè»"
+  },
+  "334392": {
+   "illustratori": [
+    "Stefano Zanchi"
+   ],
+   "carta": "Treasure Guardian - Illusionary Protector",
+   "set": "Illumineer's Quest: Palace Heist 005",
+   "prova": "letto sulla foto il 17/12/2026: «Stefano Zanchi»"
+  },
+  "334394": {
+   "illustratori": [
+    "Omar Lozano"
+   ],
+   "carta": "Razoul - Unyielding Guard",
+   "set": "Illumineer's Quest: Palace Heist 004",
+   "prova": "letto sulla foto il 17/12/2026: «Omar Lozano»"
+  },
+  "334396": {
+   "illustratori": [
+    "Ian MacDonald"
+   ],
+   "carta": "Jasmine - Ephemeral Princess",
+   "set": "Illumineer's Quest: Palace Heist 009",
+   "prova": "letto sulla foto il 17/12/2026: «Ian MacDonald»"
+  },
+  "334398": {
+   "illustratori": [
+    "James Rey Sanchez"
+   ],
+   "carta": "Gazeem - Ruthless Ruffian",
+   "set": "Illumineer's Quest: Palace Heist 010",
+   "prova": "letto sulla foto il 17/12/2026: «James Rey Sanchez»"
+  },
+  "334400": {
+   "illustratori": [
+    "Diego Machuca"
+   ],
+   "carta": "Gargantuan Cobra - Slithering Statue",
+   "set": "Illumineer's Quest: Palace Heist 013",
+   "prova": "letto sulla foto il 17/12/2026: «Diego Machuca»"
+  },
+  "335000": {
+   "illustratori": [
+    "Veronica Di Lorenzo"
+   ],
+   "carta": "Royal Armory - Heavily Guarded",
+   "set": "Illumineer's Quest: Palace Heist 030",
+   "prova": "letto sulla foto il 17/12/2026: «Veronica Di Lorenzo»"
+  },
+  "335001": {
+   "illustratori": [
+    "Elodie Mondoloni"
+   ],
+   "carta": "Crystal Gate - Unbreakable Boundary",
+   "set": "Illumineer's Quest: Palace Heist 031",
+   "prova": "letto sulla foto il 17/12/2026: «Elodie Mondoloni»"
+  },
+  "335002": {
+   "illustratori": [
+    "Giuseppe di Maio"
+   ],
+   "carta": "Deepwell Labyrinth",
+   "set": "Illumineer's Quest: Palace Heist 032",
+   "prova": "letto sulla foto il 17/12/2026: «Giuseppe di Maio»"
+  },
+  "335003": {
+   "illustratori": [
+    "Michela Cacciatore",
+    "Giulia Priori"
+   ],
+   "carta": "Clockwork Sawblades - Treacherous Trap",
+   "set": "Illumineer's Quest: Palace Heist 034",
+   "prova": "letto sulla foto il 17/12/2026: «Michela Cacciatore / Giulia Priori»"
+  },
+  "335004": {
+   "illustratori": [
+    "Douglas De La Hoz"
+   ],
+   "carta": "Endless Staircase - Perilous Ascent",
+   "set": "Illumineer's Quest: Palace Heist 029",
+   "prova": "letto sulla foto il 17/12/2026: «Douglas De La Hoz»"
+  },
+  "335005": {
+   "illustratori": [
+    "French Carlomagno"
+   ],
+   "carta": "Cobra Pit - Seething Serpents",
+   "set": "Illumineer's Quest: Palace Heist 028",
+   "prova": "letto sulla foto il 17/12/2026: «French Carlomagno»"
+  },
+  "335006": {
+   "illustratori": [
+    "Kaluba"
+   ],
+   "carta": "Ink Moat - First Line of Defense",
+   "set": "Illumineer's Quest: Palace Heist 035",
+   "prova": "letto sulla foto il 17/12/2026: «Kaluba»"
+  },
+  "354190": {
+   "illustratori": [
+    "Max Ulichney"
+   ],
+   "carta": "Jafar - Supreme Sorcerer of Lorcana",
+   "set": "Illumineer's Quest: Palace Heist (Oversized)",
+   "prova": "letto sulla foto il 17/12/2026: «Max Ulichney»"
+  },
+  "354191": {
+   "illustratori": [
+    "Sergio Mancinelli"
+   ],
+   "carta": "The Reforged Crown",
+   "set": "Illumineer's Quest: Palace Heist (Oversized)",
+   "prova": "letto sulla foto il 17/12/2026: «Sergio Mancinelli»"
+  },
+  "354192": {
+   "illustratori": [
+    "Gabe Ramos"
+   ],
+   "carta": "The Crown Chamber // Full Alert",
+   "set": "Illumineer's Quest: Palace Heist (Oversized)",
+   "prova": "letto sulla foto il 17/12/2026: «Gabe Ramos»"
+  },
+  "354193": {
+   "illustratori": [
+    "Avis Lee"
+   ],
+   "carta": "Jafar's Throne Room // Secret Passage",
+   "set": "Illumineer's Quest: Palace Heist (Oversized)",
+   "prova": "letto sulla foto il 17/12/2026: «Avis Lee»"
+  },
+  "405608": {
+   "illustratori": [
+    "Lisanne Koeteeuw"
+   ],
+   "carta": "Elsa - The Fifth Spirit",
+   "set": "Discover Promo (7/DIS | Magical Places Promo)",
+   "prova": "letto sulla foto il 17/12/2026: «Lisanne Koeteeuw»"
+  },
+  "406307": {
+   "illustratori": [
+    "Malia Ewart"
+   ],
+   "carta": "Mother Knows Best",
+   "set": "Lorcana Challenge Promos (13/C3 | Foil)",
+   "prova": "letto sulla foto il 17/12/2026: «Malia Ewart»"
+  },
+  "406308": {
+   "illustratori": [
+    "Malia Ewart"
+   ],
+   "carta": "Mother Knows Best",
+   "set": "Lorcana Challenge Promos (1/C3 | Non-Foil)",
+   "prova": "letto sulla foto il 17/12/2026: «Malia Ewart»"
+  },
+  "406637": {
+   "illustratori": [
+    "Daniel Rodriguez"
+   ],
+   "carta": "Pegasus - Searching High and Low",
+   "set": "Prerelease & Box Promos (15/PD1 | Quest of Wonder: an illumineer's Lorebook)",
+   "prova": "letto sulla foto il 17/12/2026: «Daniel Rodriguez»"
+  },
+  "412605": {
+   "illustratori": [
+    "Kendall Hale"
+   ],
+   "carta": "Maleficient - Biding Her Time",
+   "set": "Into the Inkdark (Illustrious | Serialized)",
+   "prova": "letto sulla foto il 17/12/2026: «Kendall Hale»"
+  },
+  "412606": {
+   "illustratori": [
+    "Cristian Romero"
+   ],
+   "carta": "Hades - Dark Usurper",
+   "set": "Lorcana Challenge Promos (29/C3 | World Championship | Serialized)",
+   "prova": "letto sulla foto il 17/12/2026: «Cristian Romero»"
+  },
+  "412607": {
+   "illustratori": [
+    "Marcin Karolewski"
+   ],
+   "carta": "Hades - Dark Usurper",
+   "set": "Lorcana Challenge Promos (28/C3 | Top 8 | Serialized)",
+   "prova": "letto sulla foto il 17/12/2026: «Marcin Karolewski»"
+  },
+  "412608": {
+   "illustratori": [
+    "Alberto Besi"
+   ],
+   "carta": "Hades - Dark Usurper",
+   "set": "Lorcana Challenge Promos (28/C3 | Championship | Serialized)",
+   "prova": "letto sulla foto il 17/12/2026: «Alberto Besi»"
+  },
+  "412618": {
+   "illustratori": [
+    "Ian MacDonald"
+   ],
+   "carta": "Gaston - Superior Archer",
+   "set": "Lorcana Challenge Promos (16/C3 | Foil)",
+   "prova": "letto sulla foto il 17/12/2026: «Ian MacDonald»"
+  },
+  "412621": {
+   "illustratori": [
+    "Ian MacDonald"
+   ],
+   "carta": "Ursula - Deceiver",
+   "set": "Lorcana Challenge Promos (14/C3 | Foil)",
+   "prova": "letto sulla foto il 17/12/2026: «Ian MacDonald»"
+  },
+  "412622": {
+   "illustratori": [
+    "Emily Abeydeera"
+   ],
+   "carta": "Be Prepared",
+   "set": "Lorcana Challenge Promos (15/C3 | Foil)",
+   "prova": "letto sulla foto il 17/12/2026: «Emily Abeydeera»"
+  },
+  "412632": {
+   "illustratori": [
+    "Eri Welli"
+   ],
+   "carta": "Syndrome - Out for Revenge",
+   "set": "Lorcana Challenge Promos (23/C3 | Top 64 | Foil)",
+   "prova": "letto sulla foto il 17/12/2026: «Eri Welli»"
+  },
+  "412633": {
+   "illustratori": [
+    "Eri Welli"
+   ],
+   "carta": "Syndrome - Out for Revenge",
+   "set": "Lorcana Challenge Promos (11/C3 | Participation | Non-Foil)",
+   "prova": "letto sulla foto il 17/12/2026: «Eri Welli»"
+  },
+  "412638": {
+   "illustratori": [
+    "LadyShalirin"
+   ],
+   "carta": "Beast - Tragic Hero",
+   "set": "Curator’s Collection: Beauty and the Beast Edition (6/CC2)",
+   "prova": "letto sulla foto il 17/12/2026: «LadyShalirin»"
+  },
+  "412639": {
+   "illustratori": [
+    "Emily Abeydeera"
+   ],
+   "carta": "Be Our Guest",
+   "set": "Curator’s Collection: Beauty and the Beast Edition (1/CC2)",
+   "prova": "letto sulla foto il 17/12/2026: «Emily Abeydeera»"
+  },
+  "412640": {
+   "illustratori": [
+    "Sebastian Lozano"
+   ],
+   "carta": "Mrs. Potts - Enchanted Teapot",
+   "set": "Curator’s Collection: Beauty and the Beast Edition (2/CC2)",
+   "prova": "letto sulla foto il 17/12/2026: «Sebastian Lozano»"
+  },
+  "412641": {
+   "illustratori": [
+    "LadyShalirin"
+   ],
+   "carta": "Belle - Hidden Archer",
+   "set": "Curator’s Collection: Beauty and the Beast Edition (3/CC2)",
+   "prova": "letto sulla foto il 17/12/2026: «LadyShalirin»"
+  },
+  "412642": {
+   "illustratori": [
+    "Ellie Horie"
+   ],
+   "carta": "Lumiere - Fiery Friend",
+   "set": "Curator’s Collection: Beauty and the Beast Edition (4/CC2)",
+   "prova": "letto sulla foto il 17/12/2026: «Ellie Horie»"
+  },
+  "412643": {
+   "illustratori": [
+    "Gaku Kumatori"
+   ],
+   "carta": "Gaston - Intellectual Powerhouse",
+   "set": "Curator’s Collection: Beauty and the Beast Edition (5/CC2)",
+   "prova": "letto sulla foto il 17/12/2026: «Gaku Kumatori»"
+  },
+  "412648": {
+   "illustratori": [
+    "Brian Weisz",
+    "Juan Diego León"
+   ],
+   "carta": "Creative Inspiration",
+   "set": "Discover Promo (19/DIS | Magical Places Promo)",
+   "prova": "letto sulla foto il 17/12/2026: «Brian Weisz / Juan Diego León»"
+  },
+  "414523": {
+   "illustratori": [
+    "Kenneth Anderson"
+   ],
+   "carta": "Madam Mim - Resourceful Trickster",
+   "set": "Lorcana Challenge Promos (17/C3 | Foil)",
+   "prova": "letto sulla foto il 17/12/2026: «Kenneth Anderson»"
+  },
+  "414628": {
+   "illustratori": [
+    "Emily Abeydeera"
+   ],
+   "carta": "Be Prepared",
+   "set": "Lorcana Challenge Promos (3/C3 | Non-Foil)",
+   "prova": "letto sulla foto il 17/12/2026: «Emily Abeydeera»"
+  },
+  "414629": {
+   "illustratori": [
+    "Ian MacDonald"
+   ],
+   "carta": "Gaston - Superior Archer",
+   "set": "Lorcana Challenge Promos (4/C3 | Non-Foil)",
+   "prova": "letto sulla foto il 17/12/2026: «Ian MacDonald»"
+  },
+  "414630": {
+   "illustratori": [
+    "Ian MacDonald"
+   ],
+   "carta": "Ursula - Deceiver",
+   "set": "Lorcana Challenge Promos (2/C3 | Non-Foil)",
+   "prova": "letto sulla foto il 17/12/2026: «Ian MacDonald»"
+  },
+  "414632": {
+   "illustratori": [
+    "Kenneth Anderson"
+   ],
+   "carta": "Madam Mim - Resourceful Trickster",
+   "set": "Lorcana Challenge Promos (5/C3 | Non-Foil)",
+   "prova": "letto sulla foto il 17/12/2026: «Kenneth Anderson»"
+  },
+  "414808": {
+   "illustratori": [
+    "Arch Apolar"
+   ],
+   "carta": "The Evil Queen - Commanding Presence",
+   "set": "Into the Inkdark (Illustrious | Serialized)",
+   "prova": "letto sulla foto il 17/12/2026: «Arch Apolar»"
+  },
+  "414814": {
+   "illustratori": [
+    "Max Ulichney"
+   ],
+   "carta": "Minnie Mouse - Amethyst Champion",
+   "set": "Lorcana Challenge Promos (20/C2 | Non-Foil)",
+   "prova": "letto sulla foto il 17/12/2026: «Max Ulichney»"
+  },
+  "425487": {
+   "illustratori": [
+    "Samanta Erdini",
+    "Juan Diego León"
+   ],
+   "carta": "Tiana - Diligent Waitress",
+   "set": "Discover Promo (23/DIS | Curator’s Collection)",
+   "prova": "letto sulla foto il 17/12/2026: «Samanta Erdini / Juan Diego León»"
+  },
+  "425488": {
+   "illustratori": [
+    "Nicola Saviori",
+    "Raquel Villanueva",
+    "Juan Diego León"
+   ],
+   "carta": "Alice - Tea Alchemist",
+   "set": "Discover Promo (16/DIS | Magical Places Promo)",
+   "prova": "letto sulla foto il 17/12/2026: «N. Saviori / R. Villanueva / J. D. León»"
+  },
+  "425489": {
+   "illustratori": [
+    "Erika Wiseman",
+    "Juan Diego León"
+   ],
+   "carta": "Minnie Mouse - Musical Artist",
+   "set": "Discover Promo (15/DIS | Magical Places Promo)",
+   "prova": "letto sulla foto il 17/12/2026: «Erika Wiseman / Juan Diego León»"
+  },
+  "425490": {
+   "illustratori": [
+    "Filipe Laurentino",
+    "Juan Diego León"
+   ],
+   "carta": "Mickey Mouse - Leader of the Band",
+   "set": "Discover Promo (18/DIS | Curator’s Collection)",
+   "prova": "letto sulla foto il 17/12/2026: «Filipe Laurentino / Juan Diego León»"
+  },
+  "425491": {
+   "illustratori": [
+    "John Loren",
+    "Juan Diego León"
+   ],
+   "carta": "Little John - Camp Cook",
+   "set": "Discover Promo (20/DIS | Curator’s Collection)",
+   "prova": "letto sulla foto il 17/12/2026: «John Loren / Juan Diego León»"
+  },
+  "425493": {
+   "illustratori": [
+    "Vanessa Morales",
+    "Juan Diego León"
+   ],
+   "carta": "Piglet - Cocoa Maker",
+   "set": "Discover Promo (22/DIS | Curator’s Collection)",
+   "prova": "letto sulla foto il 17/12/2026: «Vanessa Morales / Juan Diego León»"
+  },
+  "425494": {
+   "illustratori": [
+    "Maria Dresden",
+    "Juan Diego León"
+   ],
+   "carta": "Belle - Reflective Writer",
+   "set": "Discover Promo (17/DIS | Magical Places Promo)",
+   "prova": "letto sulla foto il 17/12/2026: «Maria Dresden / Juan Diego León»"
+  },
+  "426454": {
+   "illustratori": [
+    "Max Ulichney"
+   ],
+   "carta": "Minnie Mouse - Amethyst Champion",
+   "set": "Lorcana Challenge Promos (19/C2 | Foil)",
+   "prova": "letto sulla foto il 17/12/2026: «Max Ulichney»"
+  }
+ },
+ "unisci": {
+  "L. Giammichele": "Leonardo Giammichele",
+  "R. La Barbera": "Rosa la Barbera",
+  "Lady Shalirin": "LadyShalirin",
+  "Lady Shalivin": "LadyShalirin",
+  "Ladyschalin": "LadyShalirin",
+  "Mario O. Gabriele": "Mario Oscar Gabriele",
+  "Federico M. Cugliari": "Federico Maria Cugliari",
+  "M. Robert Davies": "Matthew Robert Davies",
+  "Briab Weisz": "Brian Weisz",
+  "Juan Diego Leon": "Juan Diego León",
+  "Cesar Vergara": "César Vergara",
+  "Joao Moura": "João Moura",
+  "Josep Sole": "Josep Solé",
+  "Juan Pablo Velaquez": "Juan Pablo Velázquez",
+  "Antoine Couttolenec": "Antoine Couttolenc",
+  "Andy Estra": "Andy Estrada",
+  "E. Meleranci": "E. Melaranci",
+  "nocr4une": "noc4urne",
+  "Taranek": "Taraneh",
+  "Phillip Kruse": "Philipp Kruse",
+  "Miss Tania Soler": "Tania Soler",
+  "Luigi Aimé": "Luigi Aimè",
+  "Javi Salas": "Javier Salas",
+  "Aris Zentelis": "Aristeidis Zentelis",
+  "Gregor Krysiński": "Grzegorz Krysiński",
+  "Angelina Ricardo": "Angelina \"Spikie\" Ricardo",
+  "Francesco D’ippolito": "Francesco D'ippolito",
+  "Angie Simpson": "Angela Simpson"
+ }
+}

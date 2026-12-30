@@ -1,0 +1,194 @@
+{
+  "nota": "Collegamenti TCGplayer di TCGdex sbagliati, corretti a mano (decisione dell'utente del 17 dicembre 2026, «Tutto»; regola «meglio nessun prezzo TCGplayer che quello di un'altra carta»). Le usa cm-prezzi.js (manualLinks), accanto alle sottoserie con le lettere (galleryLinks). «carte» = id TCGdex -> correzioni: «da» = prodotto TCGplayer che TCGdex dà oggi alla carta (in qualunque sua variante), «a» = prodotto giusto, null = nessun prodotto giusto su TCGplayer (collegamento e prezzi tolti); «bloccoCarta»: «resta» = il prodotto «da» è giusto per un'altra versione della carta (quella senza prodotto, di solito la normale), quindi il blocco dei prezzi della carta, che è suo, non si tocca anche se tutte le versioni col prodotto cambiano, e le versioni semplici senza prodotto lo ricevono scritto (prima lo prendevano dalla versione spostata: np-17). Prove del 18 dicembre 2026 (decisione dell'utente) lette su tcgcsv.com lo stesso giorno. «variante» = si corregge solo quella versione («tipo|stamp:…|foil:…», senza i prodotti: variantTag in cm-prezzi.js) e le altre versioni col prodotto «da» restano; le correzioni di una carta guardano tutte i prodotti di partenza, quindi due versioni si possono scambiare. Prove del 28 dicembre 2026 (verifica di tutti i collegamenti) lette sul catalogo TCGplayer pubblicato quel giorno; «da»: 0 = la versione timbrata («variante») non ha nessun prodotto su TCGdex e riceve il suo col prezzo del catalogo (missingLinks in cm-prezzi.js), e «semplici» = il prodotto della carta normale, scritto sulle versioni semplici che non ne hanno perché l'app non dia loro quello della timbrata; «prezzo»: «catalogo» = la versione prende il prezzo del catalogo anche se TCGdex non gliene dava uno; le versioni dei mazzi dei Mondiali non stanno qui, le corregge worldsLinks. Una correzione vale solo finché TCGdex dà ancora il prodotto «da»: quando TCGdex lo corregge, il registro lo dice e la riga si può togliere. Prove lette sul catalogo TCGplayer (tcgcsv.com, gruppi e prezzi per versione) il 17 dicembre 2026. Verificati e lasciati come sono, perché giusti: ecard1-66 Tyranitar, versione gigante reverse -> 210846 «Tyranitar - 3/12» (Jumbo Cards: è il Box Topper di Expedition, stessa illustrazione e stessi attacchi della 66/165, foto confrontate); svp-177 Bloodmoon Ursaluna ex, gigante -> 595474 «Bloodmoon Ursaluna ex - 177» (Jumbo Cards, la foto è la promo SVP 177: il numero «141/167» del catalogo TCGplayer è un loro errore); tk-sm-r-3 Lightning Energy -> 152852 «Lightning Energy (#3)» (il numero «2/30» del catalogo TCGplayer è un loro errore, il nome dice #3; l'errore della coppia è tk-sm-r-2, qui sotto).",
+  "carte": {
+    "sm3-28": [
+      { "da": 178762, "a": 173088, "prova": "Alolan Ninetales cracked ice dei Deck Exclusives: TCGdex la collega a 178762 «Lycanroc - 76/147 (Cracked Ice Holo)»; la sua è 173088 «Alolan Ninetales - 28/147 (Cracked Ice Holo)», gruppo 1840 Deck Exclusives, solo Holofoil." }
+    ],
+    "sm3-76": [
+      { "da": 173088, "a": 178762, "prova": "Lycanroc cracked ice dei Deck Exclusives: TCGdex la collega a 173088 «Alolan Ninetales - 28/147 (Cracked Ice Holo)»; la sua è 178762 «Lycanroc - 76/147 (Cracked Ice Holo)», gruppo 1840, solo Holofoil (scambiate con sm3-28)." }
+    ],
+    "ru1-5": [
+      { "da": 87775, "a": 89537, "prova": "Starmie di Pokémon Rumble: TCGdex la collega a 87775 «Ninetales» numero 3 (e ne copia i prezzi, 374 $); la sua è 89537 «Starmie» numero 5, gruppo 1433 Rumble, Normal 169,99 $." }
+    ],
+    "ru1-6": [
+      { "da": 87775, "a": 85996, "prova": "Gyarados di Pokémon Rumble: TCGdex la collega a 87775 «Ninetales» numero 3 (e ne copia i prezzi, 374 $); la sua è 85996 «Gyarados» numero 6, gruppo 1433 Rumble, Normal 324,98 $." }
+    ],
+    "pop7-9": [
+      { "da": 86467, "a": null, "prova": "Stantler 9/17 di POP Series 7, versione holo cosmos: TCGdex la collega a 86467 «Kirlia» 008/017 (e ne copia i prezzi, holofoil 19,99 $). Su TCGplayer Stantler è solo 89505 «Stantler» 009/017 con la sola versione Normal: nessun prodotto della holo, collegamento e prezzi tolti." }
+    ],
+    "ex1-107": [
+      { "da": 176636, "a": 176637, "prova": "Psychic Energy di Ruby & Sapphire col timbro Professor Program: TCGdex la collega a 176636 «Water Energy (2004-2005)» 106/109; la sua è 176637 «Psychic Energy (2004-2005)» 107/109, gruppo 2332 Professor Program Promos." }
+    ],
+    "2021swsh-5": [
+      { "da": 232319, "a": 232320, "prova": "Snivy 5/25 McDonald's 2021: TCGdex la collega a 232319 «Turtwig - 4/25»; la sua è 232320 «Snivy - 5/25», gruppo 2782 McDonald's 25th Anniversary Promos (Normal e Holofoil)." }
+    ],
+    "2021swsh-16": [
+      { "da": 232341, "a": 232330, "prova": "Scorbunny 16/25 McDonald's 2021: TCGdex la collega a 232341 «Litten - 15/25»; la sua è 232330 «Scorbunny - 16/25», gruppo 2782 (Normal e Holofoil)." }
+    ],
+    "hgss4-5": [
+      { "da": 125072, "a": 125069, "prova": "Mamoswine 5/102 di Triumphant, versione normale dei Deck Exclusives: TCGdex la collega a 125072 «Nidoking - 6/102»; la sua è 125069 «Mamoswine - 5/102», gruppo 1840 Deck Exclusives, Normal." }
+    ],
+    "tk-sm-r-2": [
+      { "da": 152852, "a": 152851, "prova": "Lightning Energy 2 del mezzo mazzo Alolan Raichu del Trainer Kit Sole e Luna: TCGdex la collega a 152852 «Lightning Energy (#3)», lo stesso prodotto di tk-sm-r-3; la sua è 152851 «Lightning Energy (#2)», gruppo 2069 SM Trainer Kit: Lycanroc & Alolan Raichu (tutte e due col numero «2/30» sul catalogo TCGplayer, il nome dice quale)." }
+    ],
+    "np-16": [
+      { "da": 153317, "a": 90035, "prova": "Treecko 016 di Nintendo Black Star Promos, versione holo cosmos: TCGdex la collega a 153317 «Torchic - 017 (Target Promo)» (e alla carta ne dà i prezzi, Normal 40,28 $); la sua è 90035 «Treecko - 016 (EX Deck Tin)», gruppo 1423 Nintendo Promos, solo Holofoil (48,99 $ su tcgcsv il 18 dicembre; il job usa il prezzo in euro del catalogo TCGplayer della notte: 51,37 € = 55,24 $ al cambio 1,0754 del 17 dicembre). Il blocco dei prezzi della carta era di Torchic: si sostituisce. Esiste anche 153316 «Treecko - 016 (Target Promo)», Normal 84,36 $, che TCGdex non collega alla normale (non toccata)." }
+    ],
+    "np-17": [
+      { "da": 153317, "a": 89953, "bloccoCarta": "resta", "prova": "Torchic 017 di Nintendo Black Star Promos, versione holo cosmos: TCGdex la collega a 153317 «Torchic - 017 (Target Promo)», che è la normale della stessa carta (Normal 40,28 $); la sua è 89953 «Torchic - 017 (EX Deck Tin)», gruppo 1423, solo Holofoil (77,75 $). Il blocco dei prezzi della carta (quello di 153317) è giusto per la normale e resta, e la normale riceve 153317 scritto (prima lo prendeva dalla holo cosmos)." }
+    ],
+    "sv03-066": [
+      { "da": 538743, "a": 538744, "prova": "Tyranitar ex 066/197 di Obsidian Flames col timbro Player Rewards: TCGdex la collega a 538743 «Toedscruel ex - 022/197»; la sua è 538744 «Tyranitar ex - 066/197», gruppo 22880 Prize Pack Series Cards (Holofoil 11,78 $)." }
+    ],
+    "hgss2-21": [
+      { "da": 220667, "a": 231418, "prova": "Poliwrath 21/95 di HS—Unleashed, reverse foil League: TCGdex la collega a 220667 «Politoed - 7/95 (League Promo)»; la sua è 231418 «Poliwrath - 21/95 (League Promo)», gruppo 1539 League & Championship Cards (Reverse Holofoil 34,66 $)." },
+      { "da": 220668, "a": 231419, "prova": "Poliwrath 21/95, reverse foil League col timbro Staff: TCGdex la collega a 220668 «Politoed - 7/95 (League Promo) [Staff]»; la sua è 231419 «Poliwrath - 21/95 (League Promo) [Staff]», gruppo 1539 (senza prezzo su tcgcsv)." }
+    ],
+    "mfb-9": [
+      { "da": 523985, "a": 524084, "prova": "Charmander di My First Battle, versione col bordo blu: TCGdex la collega a 523985 «Bulbasaur»; la sua è 524084 «Charmander (Blue Border)», gruppo 23330 My First Battle (Normal 17,16 $)." }
+    ],
+    "tk-sm-l-19": [
+      { "da": 152842, "a": 152840, "prova": "Hau 19 del mezzo mazzo Lycanroc del Trainer Kit Sole e Luna: TCGdex la collega a 152842 «Hau (#19) (Alolan Raichu Half-Deck)»; la sua è 152840 «Hau (#19) (Lycanroc Half-Deck)», gruppo 2069 SM Trainer Kit: Lycanroc & Alolan Raichu (Normal 0,10 $)." }
+    ],
+    "tk-sm-l-23": [
+      { "da": 152843, "a": 152841, "prova": "Hau 23 del mezzo mazzo Lycanroc: TCGdex la collega a 152843 «Hau (#23) (Alolan Raichu Half-Deck)»; la sua è 152841 «Hau (#23) (Lycanroc Half-Deck)», gruppo 2069 (Normal 0,07 $)." }
+    ],
+    "tk-sm-r-21": [
+      { "da": 152846, "a": 152844, "prova": "Great Ball 21 del mezzo mazzo Alolan Raichu: TCGdex la collega a 152846 «Great Ball (#21) (Lycanroc Half-Deck)»; la sua è 152844 «Great Ball (#21) (Alolan Raichu Half-Deck)», gruppo 2069 (Normal 0,08 $)." }
+    ],
+    "tk-sm-r-25": [
+      { "da": 152847, "a": 152845, "prova": "Great Ball 25 del mezzo mazzo Alolan Raichu: TCGdex la collega a 152847 «Great Ball (#25) (Lycanroc Half-Deck)»; la sua è 152845 «Great Ball (#25) (Alolan Raichu Half-Deck)», gruppo 2069 (Normal 0,31 $)." }
+    ],
+    "hgss3-4": [
+      { "da": 125042, "a": 234310, "prova": "Gliscor 4/90 di Undaunted, holo cracked ice: TCGdex la collega a 125042 «Espeon - 2/90 (HGSS Undaunted - Cracked Ice Holo)», gruppo 1840 Deck Exclusives. La sua è 234310 «Gliscor - 4/90 (Cracked Ice Holo)», gruppo 2289 Blister Exclusives." }
+    ],
+    "hgss3-10": [
+      { "da": 279263, "a": 125044, "prova": "Umbreon 10/90 di Undaunted, holo cracked ice: TCGdex scrive nel campo TCGplayer 279263, che è il prodotto Cardmarket della carta e su TCGplayer non esiste. La sua è 125044 «Umbreon - 10/90 (Cracked Ice Holo)», gruppo 1840 Deck Exclusives." }
+    ],
+    "swsh10.5-052": [
+      { "da": 279929, "a": 279928, "prova": "Blissey 052/078 di Pokémon GO, holo cosmos: TCGdex la collega a 279929 «Snorlax - 55/078 (Cosmos Holo)», gruppo 2374 Miscellaneous Cards & Products. La sua è 279928 «Blissey - 052/078 (Cosmos Holo)», gruppo 2374 Miscellaneous Cards & Products." }
+    ],
+    "ecard3-149": [
+      { "da": 210854, "a": 210853, "prova": "Ho-oh 149/144 di Skyridge, versione gigante (Box Topper): TCGdex la collega a 210854 «Kabutops - 12/12 (Box Topper)», gruppo 1528 Jumbo Cards. Scambiata con ecard3-150. La sua è 210853 «Ho-oh - 11/12 (Box Topper)», gruppo 1528 Jumbo Cards." }
+    ],
+    "ecard3-150": [
+      { "da": 210853, "a": 210854, "prova": "Kabutops 150/144 di Skyridge, versione gigante (Box Topper): TCGdex la collega a 210853 «Ho-oh - 11/12 (Box Topper)», gruppo 1528 Jumbo Cards. Scambiata con ecard3-149. La sua è 210854 «Kabutops - 12/12 (Box Topper)», gruppo 1528 Jumbo Cards." }
+    ],
+    "cel25cc-CC020": [
+      { "da": 250301, "a": 250337, "prova": "Reshiram della Collezione Classica di Celebrations (stampato 113/114): TCGdex la collega a 250301 «Reshiram», gruppo 2867 Celebrations. È il Reshiram 002/025 del set normale. La sua è 250337 «Reshiram», gruppo 2931 Celebrations: Classic Collection." }
+    ],
+    "cel25cc-CC021": [
+      { "da": 250308, "a": 250338, "prova": "Zekrom della Collezione Classica di Celebrations (stampato 114/114): TCGdex la collega a 250308 «Zekrom», gruppo 2867 Celebrations. È lo Zekrom 010/025 del set normale. La sua è 250338 «Zekrom», gruppo 2931 Celebrations: Classic Collection." }
+    ],
+    "mfb-34": [
+      { "da": 524028, "a": 524035, "prova": "Switch di My First Battle col timbro Pikachu: TCGdex la collega a 524028 «Potion (Pikachu)», gruppo 23330 My First Battle. La sua è 524035 «Switch (Pikachu)», gruppo 23330 My First Battle." },
+      { "da": 524026, "a": 524037, "prova": "Switch di My First Battle col timbro Bulbasaur: TCGdex la collega a 524026 «Potion (Bulbasaur)», gruppo 23330 My First Battle. La sua è 524037 «Switch (Bulbasaur)», gruppo 23330 My First Battle." }
+    ],
+    "mfb-32": [
+      { "da": 524041, "a": 532091, "variante": "normal|subtype:blue-border|stamp:squirtle|stamp:pokeball", "prova": "Water Energy di My First Battle, versione col bordo blu: TCGdex la collega a 524041 «Basic Water Energy», che è la versione normale della stessa carta. La sua è 532091 «Basic Water Energy (Blue Border)», gruppo 23330 My First Battle." }
+    ],
+    "sve-002": [
+      { "da": 651037, "a": 622936, "prova": "Fire Energy 002 delle energie Scarlatto e Violetto, cosmos dei Prize Pack: TCGdex la collega a 651037 «Basic Fire Energy - 010 (Cosmos Holo)», gruppo 22880 Prize Pack Series Cards. È l'energia 010, collegata anche a sve-010. La sua è 622936 «Basic Fire Energy - 002 (Cosmos Holo)», gruppo 22880 Prize Pack Series Cards." }
+    ],
+    "sv03-196": [
+      { "da": 811245, "a": 619172, "prezzo": "catalogo", "prova": "Town Store 196/197 di Obsidian Flames, holo cosmos dei Prize Pack: TCGdex scrive nel campo TCGplayer 811245, che è un prodotto Cardmarket («Town Store», vedi «varianti» in cardmarket-a-mano.json) e su TCGplayer non esiste. La sua è 619172 «Town Store - 196/197 (Cosmos Holo)», gruppo 22880 Prize Pack Series Cards." }
+    ],
+    "sv03-022": [
+      { "da": 213012, "a": null, "prova": "Toedscruel ex 022/197 di Obsidian Flames, normale col timbro Gym Challenge: TCGdex la collega a 213012 «Rayquaza - 22/107 (2004-2005 Gym Challenge)», gruppo 1539 League & Championship Cards. È il Rayquaza 22/107 di EX Deoxys; Toedscruel non ha una versione Gym Challenge (l'app l'ha già tolta): collegamento tolto." }
+    ],
+    "svp-173": [
+      { "da": 610757, "a": 610758, "variante": "holo", "prova": "Eevee SVP 173, versione semplice: TCGdex la collega a 610757 «Eevee - 173 (Pokemon Center Exclusive)», gruppo 22872 SV: Scarlet & Violet Promo Cards. Scambiata con quella del Pokémon Center. La sua è 610758 «Eevee - 173», gruppo 22872 SV: Scarlet & Violet Promo Cards." },
+      { "da": 610758, "a": 610757, "variante": "holo|stamp:pokemon-center", "prova": "Eevee SVP 173 col timbro Pokémon Center: TCGdex la collega a 610758 «Eevee - 173», gruppo 22872 SV: Scarlet & Violet Promo Cards. Scambiata con la semplice. La sua è 610757 «Eevee - 173 (Pokemon Center Exclusive)», gruppo 22872 SV: Scarlet & Violet Promo Cards." }
+    ],
+    "col1-33": [
+      { "da": 213021, "a": 228494, "variante": "normal|stamp:staff", "prova": "Snorlax 33/95 di Call of Legends, prerelease Staff: TCGdex la collega a 213021 «Snorlax - 33/95 (Prerelease)», gruppo 1423 Nintendo Promos. È la prerelease senza Staff. La sua è 228494 «Snorlax - 33/95 (Prerelease) [Staff]», gruppo 1423 Nintendo Promos." }
+    ],
+    "gym1-9": [
+      { "da": 87541, "a": 123445, "variante": "holo|stamp:pre-release", "prova": "Misty's Seadra 9/132 di Gym Heroes, prerelease: TCGdex la collega a 87541 «Misty's Seadra», gruppo 1441 Gym Heroes. È la carta normale. La sua è 123445 «Misty's Seadra (Prerelease)», gruppo 1418 WoTC Promo." }
+    ],
+    "ex9-29": [
+      { "da": 85966, "a": 220759, "variante": "normal|stamp:pre-release", "prova": "Grumpig 29/106 di EX Emerald, prerelease: TCGdex la collega a 85966 «Grumpig - 029/106», gruppo 1410 EX Emerald. È la carta normale. La sua è 220759 «Grumpig - 29/106 (Prerelease)», gruppo 1423 Nintendo Promos." }
+    ],
+    "ex7-37": [
+      { "da": 84612, "a": 245913, "variante": "normal|stamp:pre-release", "prova": "Dark Houndoom 37/109 di EX Team Rocket Returns, prerelease: TCGdex la collega a 84612 «Dark Houndoom - 037/109», gruppo 1428 EX Team Rocket Returns. È la carta normale. La sua è 245913 «Dark Houndoom - 37/109 (Prerelease)», gruppo 1423 Nintendo Promos." }
+    ],
+    "gym1-54": [
+      { "da": 87539, "a": 166296, "variante": "normal|stamp:wotc", "prova": "Misty's Psyduck 54/132 di Gym Heroes col timbro W: TCGdex la collega a 87539 «Misty's Psyduck», gruppo 1441 Gym Heroes. È la carta normale. La sua è 166296 «Misty's Psyduck [W Stamped]», gruppo 1418 WoTC Promo." }
+    ],
+    "gym2-37": [
+      { "da": 83986, "a": 123632, "variante": "normal|stamp:wotc", "prova": "Brock's Vulpix 37/132 di Gym Challenge col timbro W: TCGdex la collega a 83986 «Brock's Vulpix», gruppo 1440 Gym Challenge. È la carta normale. La sua è 123632 «Brock's Vulpix [W Stamped]», gruppo 1418 WoTC Promo." }
+    ],
+    "hgss1-101": [
+      { "da": 480613, "a": 123185, "variante": "reverse|foil:professor-program", "prova": "Professor Oak's New Theory 101/123, reverse Professor Program: TCGdex la collega a 480613 «Professor Oak's New Theory - 2012 (Igor Costa)», gruppo 2282 World Championship Decks. È il mazzo dei Mondiali di Igor Costa (che TCGdex collega invece alla promo). È l'unica promo di questa carta e su TCGplayer esiste solo Reverse Holofoil. La sua è 123185 «Professor Oak's New Theory - 101/123 (League Promo)», gruppo 1539 League & Championship Cards." }
+    ],
+    "np-36": [
+      { "da": 90052, "a": 90051, "variante": "normal|stamp:worlds-2010", "prova": "Tropical Tidal Wave 036 (promo dei Mondiali 2006), versione dei partecipanti: TCGdex la collega a 90052 «Tropical Tidal Wave - HGSS18 (Worlds 10) [Participation]», gruppo 1453 HGSS Promos. È la HGSS18 dei Mondiali 2010, un'altra carta (e per lo Staff TCGdex ne copia il prezzo, 1.400 $). La sua è 90051 «Tropical Tidal Wave - 036 (2006 World Championships) [Participation]», gruppo 1423 Nintendo Promos." },
+      { "da": 97703, "a": 224556, "variante": "normal|stamp:worlds-2010|stamp:staff", "prova": "Tropical Tidal Wave 036 (promo dei Mondiali 2006), versione Staff: TCGdex la collega a 97703 «Tropical Tidal Wave - HGSS18 (Worlds 10) [Staff]», gruppo 1453 HGSS Promos. È la HGSS18 dei Mondiali 2010, un'altra carta (e per lo Staff TCGdex ne copia il prezzo, 1.400 $). La sua è 224556 «Tropical Tidal Wave - 036 (2006 World Championships) [Staff]», gruppo 1423 Nintendo Promos." },
+      { "da": 97701, "a": 224553, "variante": "normal|stamp:worlds-2010|stamp:finalist", "prova": "Tropical Tidal Wave 036 (promo dei Mondiali 2006), versione Finalist: TCGdex la collega a 97701 «Tropical Tidal Wave - HGSS18 (Worlds 10) [Quarter-Finalist]», gruppo 1453 HGSS Promos. È la HGSS18 dei Mondiali 2010, un'altra carta (e per lo Staff TCGdex ne copia il prezzo, 1.400 $). La sua è 224553 «Tropical Tidal Wave - 036 (2006 World Championships) [Finalist]», gruppo 1423 Nintendo Promos." },
+      { "da": 97701, "a": 224554, "variante": "normal|stamp:worlds-2010|stamp:quarter-finalist", "prova": "Tropical Tidal Wave 036 (promo dei Mondiali 2006), versione Quarter-Finalist: TCGdex la collega a 97701 «Tropical Tidal Wave - HGSS18 (Worlds 10) [Quarter-Finalist]», gruppo 1453 HGSS Promos. È la HGSS18 dei Mondiali 2010, un'altra carta (e per lo Staff TCGdex ne copia il prezzo, 1.400 $). La sua è 224554 «Tropical Tidal Wave - 036 (2006 World Championships) [Quarter-Finalist]», gruppo 1423 Nintendo Promos." },
+      { "da": 97702, "a": 224555, "variante": "normal|stamp:worlds-2010|stamp:semi-finalist", "prova": "Tropical Tidal Wave 036 (promo dei Mondiali 2006), versione Semi-Finalist: TCGdex la collega a 97702 «Tropical Tidal Wave - HGSS18 (Worlds 10) [Semi-Finalist]», gruppo 1453 HGSS Promos. È la HGSS18 dei Mondiali 2010, un'altra carta (e per lo Staff TCGdex ne copia il prezzo, 1.400 $). La sua è 224555 «Tropical Tidal Wave - 036 (2006 World Championships) [Semi-Finalist]», gruppo 1423 Nintendo Promos." },
+      { "da": 97700, "a": 224557, "variante": "normal|stamp:worlds-2010|stamp:top-sixteen", "prova": "Tropical Tidal Wave 036 (promo dei Mondiali 2006), versione Top 16: TCGdex la collega a 97700 «Tropical Tidal Wave - HGSS18 (Worlds 10) [Top 16]», gruppo 1453 HGSS Promos. È la HGSS18 dei Mondiali 2010, un'altra carta (e per lo Staff TCGdex ne copia il prezzo, 1.400 $). La sua è 224557 «Tropical Tidal Wave - 036 (2006 World Championships) [Top 16]», gruppo 1423 Nintendo Promos." },
+      { "da": 97699, "a": 224558, "variante": "normal|stamp:worlds-2010|stamp:top-thirty-two", "prova": "Tropical Tidal Wave 036 (promo dei Mondiali 2006), versione Top 32: TCGdex la collega a 97699 «Tropical Tidal Wave - HGSS18 (Worlds 10) [Top 32]», gruppo 1453 HGSS Promos. È la HGSS18 dei Mondiali 2010, un'altra carta (e per lo Staff TCGdex ne copia il prezzo, 1.400 $). La sua è 224558 «Tropical Tidal Wave - 036 (2006 World Championships) [Top 32]», gruppo 1423 Nintendo Promos." }
+    ],
+    "ex15-28": [
+      { "da": 0, "a": 277680, "variante": "normal|stamp:pre-release", "semplici": 84907, "prova": "Dragonair δ 28/101 di EX Dragon Frontiers, prerelease: TCGdex non le dà nessun prodotto e valeva come la carta normale. La sua è 277680 «Dragonair (Delta Species) - 28/101 (Prerelease)», gruppo 1423 Nintendo Promos (prezzo di mercato 150,11 $ il 28 dicembre 2026). La carta normale è 84907 «Dragonair (Delta Species)», gruppo 1411 EX Dragon Frontiers." }
+    ],
+    "dp7-46": [
+      { "da": 0, "a": 213015, "variante": "normal|stamp:pre-release", "semplici": 88119, "prova": "Piloswine 46/100 di Tempesta (Stormfront), prerelease: TCGdex non le dà nessun prodotto e valeva come la carta normale. La sua è 213015 «Piloswine - 46/100 (Prerelease)», gruppo 1423 Nintendo Promos (prezzo di mercato 16,74 $ il 28 dicembre 2026). La carta normale è 88119 «Piloswine», gruppo 1369 Stormfront." },
+      { "da": 0, "a": 213016, "variante": "normal|stamp:pre-release|stamp:staff", "prova": "Piloswine 46/100 di Tempesta (Stormfront), prerelease Staff: come la prerelease. La sua è 213016 «Piloswine - 46/100 (Prerelease) [Staff]», gruppo 1423 Nintendo Promos (senza vendite, prezzo medio delle inserzioni 148,51 $)." }
+    ],
+    "ex14-35": [
+      { "da": 0, "a": 118882, "variante": "normal|stamp:pre-release", "semplici": 86301, "prova": "Ivysaur 35/100 di EX Crystal Guardians, prerelease: TCGdex non le dà nessun prodotto e valeva come la carta normale. La sua è 118882 «Ivysaur - 35/100 (Prerelease)», gruppo 1423 Nintendo Promos (prezzo di mercato 86,92 $ il 28 dicembre 2026). La carta normale è 86301 «Ivysaur - 035/100», gruppo 1395 EX Crystal Guardians." }
+    ],
+    "dp5-42": [
+      { "da": 0, "a": 232881, "variante": "normal|stamp:pre-release", "semplici": 87582, "prova": "Mothim 42/100 di Majestic Dawn, prerelease: TCGdex non le dà nessun prodotto e valeva come la carta normale. La sua è 232881 «Mothim - 42/100 (Prerelease)», gruppo 1421 Diamond and Pearl Promos (prezzo di mercato 16,37 $ il 28 dicembre 2026). La carta normale è 87582 «Mothim», gruppo 1390 Majestic Dawn." },
+      { "da": 0, "a": 532629, "variante": "normal|stamp:pre-release|stamp:staff", "prova": "Mothim 42/100 di Majestic Dawn, prerelease Staff: come la prerelease. La sua è 532629 «Mothim - 42/100 (Prerelease) [Staff]», gruppo 1421 Diamond and Pearl Promos (senza vendite, prezzo medio delle inserzioni 179,99 $)." }
+    ],
+    "ex11-49": [
+      { "da": 0, "a": 232882, "variante": "holo|stamp:pre-release", "semplici": 87384, "prova": "Metang δ 49/113 di EX Delta Species, prerelease: TCGdex non le dà nessun prodotto e valeva come la carta normale. La sua è 232882 «Metang (Delta Species) - 49/113 (Prerelease)», gruppo 1423 Nintendo Promos (prezzo di mercato 65,54 $ il 28 dicembre 2026). La carta normale è 87384 «Metang (Delta Species)», gruppo 1429 EX Delta Species." }
+    ],
+    "ex12-45": [
+      { "da": 0, "a": 186572, "variante": "normal|stamp:pre-release", "semplici": 89876, "prova": "Tentacruel 45/92 di EX Legend Maker, prerelease: TCGdex non le dà nessun prodotto e valeva come la carta normale. La sua è 186572 «Tentacruel - 45/92 (Prerelease)», gruppo 1423 Nintendo Promos (prezzo di mercato 36,42 $ il 28 dicembre 2026). La carta normale è 89876 «Tentacruel», gruppo 1378 EX Legend Maker." }
+    ],
+    "dp4-49": [
+      { "da": 0, "a": 232870, "variante": "normal|stamp:pre-release", "semplici": 88326, "prova": "Porygon2 49/106 di Great Encounters, prerelease: TCGdex non le dà nessun prodotto e valeva come la carta normale. La sua è 232870 «Porygon2 - 49/106 (Prerelease)», gruppo 1421 Diamond and Pearl Promos (prezzo di mercato 47,84 $ il 28 dicembre 2026). La carta normale è 88326 «Porygon2», gruppo 1405 Great Encounters." },
+      { "da": 0, "a": 232871, "variante": "normal|stamp:pre-release|stamp:staff", "prova": "Porygon2 49/106 di Great Encounters, prerelease Staff: come la prerelease. La sua è 232871 «Porygon2 - 49/106 (Prerelease) [Staff]», gruppo 1421 Diamond and Pearl Promos (prezzo di mercato 252,45 $)." }
+    ],
+    "dp3-53": [
+      { "da": 0, "a": 233308, "variante": "normal|stamp:pre-release", "semplici": 86466, "prova": "Kirlia 53/132 di Secret Wonders, prerelease: TCGdex non le dà nessun prodotto e valeva come la carta normale. La sua è 233308 «Kirlia - 53/132 (Prerelease)», gruppo 1421 Diamond and Pearl Promos (prezzo di mercato 47,49 $ il 28 dicembre 2026). La carta normale è 86466 «Kirlia», gruppo 1380 Secret Wonders." }
+    ],
+    "dp1-52": [
+      { "da": 0, "a": 220758, "variante": "normal|stamp:pre-release", "semplici": 86939, "prova": "Luxio 52/130 di Diamond & Pearl, prerelease: TCGdex non le dà nessun prodotto e valeva come la carta normale. La sua è 220758 «Luxio - 52/130 (Prerelease)», gruppo 1423 Nintendo Promos (prezzo di mercato 31,18 $ il 28 dicembre 2026). La carta normale è 86939 «Luxio», gruppo 1430 Diamond and Pearl." },
+      { "da": 0, "a": 242915, "variante": "normal|stamp:pre-release|stamp:staff", "prova": "Luxio 52/130 di Diamond & Pearl, prerelease Staff: come la prerelease. La sua è 242915 «Luxio - 52/130 (Prerelease) [Staff]», gruppo 1423 Nintendo Promos (prezzo di mercato 143,33 $)." },
+      { "da": 0, "a": 239498, "variante": "normal|stamp:state-championships", "prova": "Luxio 52/130 di Diamond & Pearl, State Championships: come la prerelease. La sua è 239498 «Luxio - 52/130 (State Championship Promo)», gruppo 1539 League & Championship Cards." },
+      { "da": 0, "a": 239504, "variante": "normal|stamp:state-championships|stamp:staff", "prova": "Luxio 52/130 di Diamond & Pearl, State Championships Staff: come la prerelease. La sua è 239504 «Luxio - 52/130 (State Championships) [Staff]», gruppo 1539 League & Championship Cards (prezzo di mercato 174,0 $)." }
+    ],
+    "dp2-48": [
+      { "da": 0, "a": 164204, "variante": "normal|stamp:pre-release", "semplici": 85597, "prova": "Gabite 48/123 di Mysterious Treasures, prerelease: TCGdex non le dà nessun prodotto e valeva come la carta normale. La sua è 164204 «Gabite - 48/124 (Prerelease)», gruppo 1421 Diamond and Pearl Promos (prezzo di mercato 47,34 $ il 28 dicembre 2026). La carta normale è 85597 «Gabite», gruppo 1368 Mysterious Treasures." },
+      { "da": 0, "a": 164205, "variante": "normal|stamp:pre-release|stamp:staff", "prova": "Gabite 48/123 di Mysterious Treasures, prerelease Staff: come la prerelease. La sua è 164205 «Gabite - 48/123 (Prerelease) [Staff]», gruppo 1421 Diamond and Pearl Promos (prezzo di mercato 214,0 $)." },
+      { "da": 0, "a": 153092, "variante": "normal|stamp:countdown-calendar", "prova": "Gabite 48/123 di Mysterious Treasures, calendario dell'avvento: come la prerelease. La sua è 153092 «Gabite - 48/123», gruppo 2155 Countdown Calendar Promos." }
+    ],
+    "ex16-27": [
+      { "da": 0, "a": 270475, "variante": "normal|stamp:pre-release", "semplici": 84079, "prova": "Cacturne 27/108 di EX Power Keepers, prerelease: TCGdex non le dà nessun prodotto e valeva come la carta normale. La sua è 270475 «Cacturne - 27/108 (Prerelease)», gruppo 2374 Miscellaneous Cards & Products (prezzo di mercato 55,9 $ il 28 dicembre 2026). La carta normale è 84079 «Cacturne», gruppo 1383 EX Power Keepers." }
+    ],
+    "ex13-41": [
+      { "da": 0, "a": 286614, "variante": "normal|stamp:pre-release", "semplici": 85364, "prova": "Exeggutor δ 41/110 di EX Holon Phantoms, prerelease: TCGdex non le dà nessun prodotto e valeva come la carta normale. La sua è 286614 «Exeggutor (Delta Species) - 41/110 (Prerelease)», gruppo 1423 Nintendo Promos (prezzo di mercato 62,14 $ il 28 dicembre 2026). La carta normale è 85364 «Exeggutor (Delta Species)», gruppo 1379 EX Holon Phantoms." }
+    ],
+    "dp6-130": [
+      { "da": 0, "a": 221176, "variante": "normal|stamp:pre-release", "semplici": 84009, "prova": "Buck's Training 130/146 di Legends Awakened, prerelease: TCGdex non le dà nessun prodotto e valeva come la carta normale. La sua è 221176 «Buck's Training - 130/146 (Prerelease)», gruppo 2374 Miscellaneous Cards & Products (prezzo di mercato 23,49 $ il 28 dicembre 2026). La carta normale è 84009 «Buck's Training», gruppo 1417 Legends Awakened." },
+      { "da": 0, "a": 532631, "variante": "normal|stamp:pre-release|stamp:staff", "prova": "Buck's Training 130/146 di Legends Awakened, prerelease Staff: come la prerelease. La sua è 532631 «Buck's Training - 130/146 (Prerelease) [Staff]», gruppo 2374 Miscellaneous Cards & Products (prezzo di mercato 66,63 $)." }
+    ],
+    "base2-60": [
+      { "da": 0, "a": 126209, "variante": "normal|stamp:wotc", "prova": "Pikachu 60/64 di Jungle col timbro W: TCGdex non le dà nessun prodotto e valeva come la carta normale. La sua è 126209 «Pikachu [W Stamped]», gruppo 1418 WoTC Promo (prezzo di mercato 356,0 $ il 28 dicembre 2026)." }
+    ],
+    "base3-50": [
+      { "da": 0, "a": 123631, "variante": "normal|stamp:wotc", "prova": "Kabuto 50/62 di Fossil col timbro W: TCGdex non le dà nessun prodotto e valeva come la carta normale. La sua è 123631 «Kabuto [W Stamped]», gruppo 1418 WoTC Promo (prezzo di mercato 60,43 $ il 28 dicembre 2026)." }
+    ],
+    "base4-63": [
+      { "da": 0, "a": 127206, "variante": "normal|stamp:wotc", "prova": "Wartortle 63/130 di Base Set 2 col timbro W: TCGdex non le dà nessun prodotto e valeva come la carta normale. La sua è 127206 «Wartortle [W Stamped]», gruppo 1418 WoTC Promo (prezzo di mercato 77,57 $ il 28 dicembre 2026)." }
+    ],
+    "base5-19": [
+      { "da": 0, "a": 126208, "variante": "normal|stamp:wotc", "prova": "Dark Arbok 19/82 di Team Rocket col timbro W: TCGdex non le dà nessun prodotto e valeva come la carta normale. La sua è 126208 «Dark Arbok [W Stamped]», gruppo 1418 WoTC Promo (prezzo di mercato 55,23 $ il 28 dicembre 2026)." }
+    ]
+  }
+}

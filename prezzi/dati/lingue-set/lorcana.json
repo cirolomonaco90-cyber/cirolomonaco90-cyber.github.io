@@ -1,0 +1,542 @@
+{
+ "gioco": "lorcana",
+ "data": "2026-12-15",
+ "set": [
+  {
+   "id": 3469,
+   "code": "ch1",
+   "name": "The First Chapter",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "jp"
+   ],
+   "fonte": "https://icv2.com/articles/news/view/55306/disney-lorcana-expands-10-more-countries; https://multiplayer.it/articoli/lorcana-abbiamo-provato-la-prima-espansione-in-italiano.html; https://www.takaratomy.co.jp/products/disneylorcana/product/ (elenco ufficiale) + api1.0/card-search (ricerca ufficiale Takara Tomy) (216 carte DLCS1); https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine)",
+   "sicurezza": "alta",
+   "nota": "Uscito in en/fr/de (ago 2023); italiano NON come set: Ravensburger ha iniziato l'italiano dal 3° set e i set 1-2 restano inglesi. Su Dreamborn solo 15 carte su 62 del campione hanno una stampa italiana (ristampe in prodotti italiani successivi, es. Gateway/mazzi). Giapponese: set completo Takara Tomy (2025). Spagnolo: no.",
+   "lingue_parziali": {
+    "it": "solo alcune carte (ristampe), non il set"
+   }
+  },
+  {
+   "id": 3505,
+   "code": "lor2",
+   "name": "Rise of the Floodborn",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "jp"
+   ],
+   "fonte": "https://icv2.com/articles/news/view/55306/disney-lorcana-expands-10-more-countries; https://multiplayer.it/articoli/lorcana-abbiamo-provato-la-prima-espansione-in-italiano.html; https://www.takaratomy.co.jp/products/disneylorcana/product/ (elenco ufficiale) + api1.0/card-search (ricerca ufficiale Takara Tomy) (216 carte DLCS2); https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine)",
+   "sicurezza": "alta",
+   "nota": "Come il set 1: italiano solo per poche carte ristampate (7 su 75 nel campione Dreamborn). Spagnolo: no, le offerte 'es' di CardTrader non hanno riscontro.",
+   "lingue_parziali": {
+    "it": "solo alcune carte (ristampe), non il set"
+   }
+  },
+  {
+   "id": 3592,
+   "code": "lor3",
+   "name": "Into the Inklands",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "jp"
+   ],
+   "fonte": "https://icv2.com/articles/news/view/55306/disney-lorcana-expands-10-more-countries; https://multiplayer.it/articoli/lorcana-abbiamo-provato-la-prima-espansione-in-italiano.html; https://disneylorcana.com/{it,fr,de}/product/into-the-inklands/ ('Nelle Terre d'Inchiostro'); https://www.takaratomy.co.jp/products/disneylorcana/product/ (elenco ufficiale) + api1.0/card-search (ricerca ufficiale Takara Tomy); https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine)",
+   "sicurezza": "alta",
+   "nota": "Primo set stampato in italiano (feb 2024). Spagnolo: no."
+  },
+  {
+   "id": 3729,
+   "code": "lor4",
+   "name": "Ursula's Return",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "jp"
+   ],
+   "fonte": "https://disneylorcana.com/{it,fr,de}/product/ (pagine in it/fr/de, Il Ritorno di Ursula); https://www.takaratomy.co.jp/products/disneylorcana/product/ (elenco ufficiale) + api1.0/card-search (ricerca ufficiale Takara Tomy) (set DLCS4 completo); https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine) (fr/de/it 100% del campione)",
+   "sicurezza": "alta",
+   "nota": "Spagnolo: no. CardTrader ha offerte 'es' senza riscontro."
+  },
+  {
+   "id": 3777,
+   "code": "lor5",
+   "name": "Shimmering Skies",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "jp"
+   ],
+   "fonte": "https://disneylorcana.com/{it,fr,de}/product/ (pagine in it/fr/de, Cieli Scintillanti); https://www.takaratomy.co.jp/products/disneylorcana/product/ (elenco ufficiale) + api1.0/card-search (ricerca ufficiale Takara Tomy) (set DLCS5 completo); https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine) (fr/de/it 100% del campione)",
+   "sicurezza": "alta",
+   "nota": "Spagnolo: no."
+  },
+  {
+   "id": 3888,
+   "code": "lor6",
+   "name": "Azurite Sea",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "jp"
+   ],
+   "fonte": "https://disneylorcana.com/{it,fr,de}/product/ (pagine in it/fr/de, Mare di Azzurrite); https://www.takaratomy.co.jp/products/disneylorcana/product/ (elenco ufficiale) + api1.0/card-search (ricerca ufficiale Takara Tomy) (set DLCS6 completo); https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine) (fr/de/it 100% del campione)",
+   "sicurezza": "alta",
+   "nota": "Spagnolo: no."
+  },
+  {
+   "id": 4033,
+   "code": "lor7",
+   "name": "Archazia's Island",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "jp"
+   ],
+   "fonte": "https://disneylorcana.com/{it,fr,de}/product/ (pagine in it/fr/de); https://www.takaratomy.co.jp/products/disneylorcana/product/ (elenco ufficiale) + api1.0/card-search (ricerca ufficiale Takara Tomy) (set DLCS7 completo); https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine) (fr/de/it 100% del campione)",
+   "sicurezza": "alta",
+   "nota": "Spagnolo: no."
+  },
+  {
+   "id": 4147,
+   "code": "lor8",
+   "name": "Reign of Jafar",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "jp"
+   ],
+   "fonte": "https://disneylorcana.com/{it,fr,de}/product/ (pagine in it/fr/de); https://www.takaratomy.co.jp/products/disneylorcana/product/ (elenco ufficiale) + api1.0/card-search (ricerca ufficiale Takara Tomy) (set DLCS8 completo); https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine) (fr/de/it 100% del campione)",
+   "sicurezza": "alta",
+   "nota": "Spagnolo: no."
+  },
+  {
+   "id": 4197,
+   "code": "lor9",
+   "name": "Fabled",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "jp"
+   ],
+   "fonte": "https://disneylorcana.com/it/resources/ (note di uscita per lingua su files.disneylorcana.com): Fabled_SetReleaseNotes_EN, Fabuleux_FR, Mythen_DE, Leggende_IT; https://www.takaratomy.co.jp/products/disneylorcana/product/ (elenco ufficiale) + api1.0/card-search (ricerca ufficiale Takara Tomy) (FABLED 物語のおもいで 特別プロモーションパック vol.1-2, carte DLCS9); https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine)",
+   "sicurezza": "alta",
+   "nota": "Giapponese solo parziale: nessun set Fabled in Giappone, 71 carte numerate come set 9 nelle due 'Special Promotion Pack' (dic 2025 / feb 2026).",
+   "lingue_parziali": {
+    "jp": "71 carte (promo pack vol.1-2)"
+   }
+  },
+  {
+   "id": 4198,
+   "code": "lor10",
+   "name": "Whispers in the Well",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "jp"
+   ],
+   "fonte": "https://disneylorcana.com/it/resources/ (note di uscita per lingua su files.disneylorcana.com): Whispers-in-the-Well_ReleaseNotes English/Français/Deutsch/Italiano; https://www.takaratomy.co.jp/products/disneylorcana/product/ (elenco ufficiale) + api1.0/card-search (ricerca ufficiale Takara Tomy) (キュレーターズ・ライブラリー WHISPERS IN THE WELL, 101 carte DLCS10); https://torecamap.co.jp/column/lorcana-ja10cl/",
+   "sicurezza": "alta",
+   "nota": "In Italia il solo Illumineer's Trove è 'disponibile solo in inglese, francese e tedesco', le bustine sono italiane. Giapponese parziale: 101 carte 'Curator's Library' (numero ・JA・10) nelle buste giapponesi da Wilds Unknown (mag 2026). Spagnolo: no (offerte 'es' senza riscontro).",
+   "lingue_parziali": {
+    "jp": "101 carte (Curator's Library)"
+   }
+  },
+  {
+   "id": 4410,
+   "code": "lor11",
+   "name": "Winterspell",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "jp"
+   ],
+   "fonte": "https://disneylorcana.com/it/resources/ (note di uscita per lingua su files.disneylorcana.com): Winterspell_SetReleaseNotes EN/FR/DE; https://disneylorcana.com/{it,fr,de}/product/winterspell/ (carte con nomi italiani, solo il Trove 'solo in inglese, tedesco e francese'); https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine) (it 82/83); https://www.takaratomy.co.jp/products/disneylorcana/product/ (elenco ufficiale) + api1.0/card-search (ricerca ufficiale Takara Tomy) (Curator's Library WINTERSPELL, 110 carte DLCS11)",
+   "sicurezza": "alta",
+   "nota": "Italiano senza note di uscita nell'elenco ufficiale ma carte italiane confermate da Dreamborn e dalla pagina italiana. Giapponese parziale (110 carte).",
+   "lingue_parziali": {
+    "jp": "110 carte (Curator's Library)"
+   }
+  },
+  {
+   "id": 4561,
+   "code": "lor12",
+   "name": "Wilds Unknown",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "jp"
+   ],
+   "fonte": "https://disneylorcana.com/it/resources/ (note di uscita per lingua su files.disneylorcana.com): Lande-Sconosciute_S12_SetReleaseNotes_IT, Contrees-Inconnues_FR, Unbekannte-Wildneis_DE, Wilds-Unknown_EN; https://www.takaratomy.co.jp/products/disneylorcana/product/ (elenco ufficiale) + api1.0/card-search (ricerca ufficiale Takara Tomy) (set DLCS12, 242 carte); https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine)",
+   "sicurezza": "alta",
+   "nota": "Spagnolo: no."
+  },
+  {
+   "id": 4562,
+   "code": "lor13",
+   "name": "Attack of the Vine!",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "jp"
+   ],
+   "fonte": "https://disneylorcana.com/it/resources/ (note di uscita per lingua su files.disneylorcana.com): Attack-of-the-Vine-Set-Release-Notes EN/FR/DE/IT; https://www.takaratomy.co.jp/products/disneylorcana/product/ (elenco ufficiale) + api1.0/card-search (ricerca ufficiale Takara Tomy) (set DLCS13, 245 carte); https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine)",
+   "sicurezza": "alta",
+   "nota": "Spagnolo: no."
+  },
+  {
+   "id": 4698,
+   "code": "lor14",
+   "name": "Hyperia City",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "jp"
+   ],
+   "fonte": "https://disneylorcana.com/it/resources/ (note di uscita per lingua su files.disneylorcana.com): Hyperia-set-notes EN/FR/DE/IT; https://www.takaratomy.co.jp/products/disneylorcana/product/ (elenco ufficiale) + api1.0/card-search (ricerca ufficiale Takara Tomy) (set DLCS14, 242 carte); https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine)",
+   "sicurezza": "alta",
+   "nota": "Spagnolo: no."
+  },
+  {
+   "id": 4811,
+   "code": "lor15",
+   "name": "Into the Inkdark",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "jp"
+   ],
+   "fonte": "https://disneylorcana.com/en/product/into-the-inkdark/ e /fr/ /de/ /it/ ('Nelle Terre Oscure'); https://www.takaratomy.co.jp/products/disneylorcana/product/into-the-inkdark/",
+   "sicurezza": "media",
+   "nota": "Non ancora uscito (5/12 febbraio 2027). Pagine ufficiali in fr/de/it e prodotto giapponese annunciato; le 'bustine da collezione' sono solo in inglese. Da riconfermare all'uscita."
+  },
+  {
+   "id": 3776,
+   "code": "quest1",
+   "name": "Illumineer's Quest: Deep Trouble",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it"
+   ],
+   "fonte": "https://disneylorcana.com/{it,fr,de}/product/deep-trouble/ (it 'Problemi negli Abissi', fr 'Menace des profondeurs', de 'Gefahr aus der Tiefe', con contenuto localizzato)",
+   "sicurezza": "media",
+   "nota": "Prodotto localizzato nelle tre lingue europee secondo le pagine ufficiali; giapponese e spagnolo non trovati."
+  },
+  {
+   "id": 4148,
+   "code": "quest2",
+   "name": "Illumineer's Quest: Palace Heist",
+   "lingue": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "fonte": "https://disneylorcana.com/fr/product/palace-heist/ ; https://disneylorcana.com/de/product/palace-heist/",
+   "sicurezza": "media",
+   "nota": "Italiano incerto: citato come 'Impresa degli Illuminatori: Colpo a Palazzo' nella pagina italiana di Reign of Jafar, ma la pagina prodotto italiana dà 404: non incluso."
+  },
+  {
+   "id": 4699,
+   "code": "quest3",
+   "name": "Illumineer's Quest: The Great Hunny Rescue",
+   "lingue": [
+    "en",
+    "fr",
+    "de"
+   ],
+   "fonte": "https://disneylorcana.com/it/product/attack-of-the-vine/ ('Solo in inglese' per l'Italia); /fr/product/great-hunny-rescue/ ('Équipe Miel à la rescousse'); /de/product/great-hunny-rescue/",
+   "sicurezza": "alta",
+   "nota": "Niente italiano (ufficiale: solo in inglese in Italia)."
+  },
+  {
+   "id": 3472,
+   "code": "promos",
+   "name": "Promos Year 1",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it"
+   ],
+   "fonte": "https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine) (P1: fr/de 7 su 15, it 5 su 15)",
+   "sicurezza": "media",
+   "nota": "Solo alcune promo esistono in fr/de/it, le altre solo in inglese: serve il dettaglio per carta. Giapponese non trovato (nessuna P1 nell'elenco Takara Tomy).",
+   "lingue_parziali": {
+    "fr": "7/15 del campione",
+    "de": "7/15",
+    "it": "5/15"
+   }
+  },
+  {
+   "id": 4490,
+   "code": "p2",
+   "name": "Promos Year 2",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it"
+   ],
+   "fonte": "https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine) (P2: fr 9/9, de 9/9, it 9/10)",
+   "sicurezza": "media",
+   "nota": "Giapponese non trovato."
+  },
+  {
+   "id": 4491,
+   "code": "p3",
+   "name": "Promos Year 3",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it",
+    "jp"
+   ],
+   "fonte": "https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine) (P3: fr 12/12, de 12/12, it 13/13); https://www.takaratomy.co.jp/products/disneylorcana/product/ (elenco ufficiale) + api1.0/card-search (ricerca ufficiale Takara Tomy) (1 carta 027_DLCP3 'Putting it All Together' in giapponese)",
+   "sicurezza": "media",
+   "nota": "Giapponese: una sola promo P3 nell'elenco ufficiale.",
+   "lingue_parziali": {
+    "jp": "1 carta"
+   }
+  },
+  {
+   "id": 4784,
+   "code": "p4",
+   "name": "Promos Year 4",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it"
+   ],
+   "fonte": "https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine) (P4: 3/3 in fr, de, it)",
+   "sicurezza": "media",
+   "nota": "Campione piccolo (3 carte). Giapponese non trovato."
+  },
+  {
+   "id": 4785,
+   "code": "pd1",
+   "name": "Prerelease & Box Promos",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it"
+   ],
+   "fonte": "https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine) (PD1: fr 2/3, de 2/3, it 2/4)",
+   "sicurezza": "media",
+   "nota": "Parziale per carta (es. 19/PD1 Violet Parr solo inglese). Giapponese non trovato."
+  },
+  {
+   "id": 3829,
+   "code": "lcp",
+   "name": "Lorcana Challenge Promos",
+   "lingue": [
+    "en",
+    "fr",
+    "de",
+    "it"
+   ],
+   "fonte": "https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine) (C1: 3/3 in fr, de, it)",
+   "sicurezza": "media",
+   "nota": "Campione piccolo. Giapponese non trovato."
+  },
+  {
+   "id": 4787,
+   "code": "dis",
+   "name": "Discover Promo",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "fonte": "https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine) (DIS: 7/DIS Elsa in francese; 8/DIS Buzz solo inglese)",
+   "sicurezza": "bassa",
+   "nota": "Promo legate a eventi Disney (EPCOT/parchi); francese solo per una carta vista, de/it non trovati.",
+   "lingue_parziali": {
+    "fr": "almeno 1 carta"
+   }
+  },
+  {
+   "id": 4788,
+   "code": "d23",
+   "name": "D23 Expo Promos",
+   "lingue": [
+    "en"
+   ],
+   "fonte": "https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine) (D23: 0 su 3 in fr/de/it)",
+   "sicurezza": "media",
+   "nota": "Evento americano D23: solo inglese nel campione."
+  },
+  {
+   "id": 4694,
+   "code": "cc",
+   "name": "Curator's Collection: Heroines Edition",
+   "lingue": [
+    "en"
+   ],
+   "fonte": "https://dreamborn.ink/<lingua>/cards/... (campo localized[].language, campione di 1.800 pagine) (CC1: nessuna stampa fr/de/it); https://www.disneylorcana.com/en-US/news/2026/06/curators-collection-heroines",
+   "sicurezza": "media",
+   "nota": "Venduto nei parchi e Disney Store (USA/UK)."
+  },
+  {
+   "id": 3581,
+   "code": "err-lorcana",
+   "name": "Errata Cards",
+   "lingue": [
+    "en"
+   ],
+   "fonte": "https://articles.starcitygames.com/lorcana/latest-print-run-of-disney-lorcana-the-first-chapter-includes-erratad-cards/",
+   "sicurezza": "bassa",
+   "nota": "Ristampe corrette di The First Chapter (nov 2023); fonte solo per l'inglese. fr/de/ja (offerte CardTrader) senza riscontro."
+  },
+  {
+   "id": 4942,
+   "code": "p5",
+   "name": "Promos Year 5",
+   "lingue": [
+    "en"
+   ],
+   "fonte": "https://disneylorcana.com/en/news/2026/11/london-challenge-recap/",
+   "sicurezza": "media",
+   "nota": "Mickey Mouse - Brave Little Prince 1/P5, premio dei Challenge di Londra e Tampa. Aggiunto il 16 dicembre 2026 (punto 7)."
+  },
+  {
+   "id": 4857,
+   "code": "cbb",
+   "name": "Curator's Collection: Beauty and the Beast Edition",
+   "lingue": [
+    "en"
+   ],
+   "fonte": "stampa della carta «6/CC2 · EN · 2»; prodotto unico venduto anche a Disneyland Paris",
+   "sicurezza": "alta",
+   "nota": "Aggiunto il 16 dicembre 2026 (punto 7)."
+  }
+ ],
+ "non_trovati": [],
+ "non_trovati_dettaglio": {
+  "4942": "Promos Year 5 (1 carta): nessuna fonte sulle lingue",
+  "4857": "Curator's Collection: Beauty and the Beast Edition: prodotto dei parchi/Disney Store, nessuna fonte sulle lingue stampate (inglese probabile ma non verificato)"
+ },
+ "fonti": [
+  {
+   "url": "https://www.takaratomy.co.jp/products/disneylorcana/common/components/js/env.js + /products/disneylorcana/api1.0/card-search/token.json e /result (POST)",
+   "cosa": "Elenco ufficiale giapponese dei set e di ogni carta (card_file con il codice del set, es. 001_DLCS10_..._JA)",
+   "leggibile_da_programma": true,
+   "robots": "Allow: / (takaratomy.co.jp)"
+  },
+  {
+   "url": "https://www.takaratomy.co.jp/products/disneylorcana/product/",
+   "cosa": "Prodotti giapponesi usciti e annunciati",
+   "leggibile_da_programma": true,
+   "robots": "Allow: /"
+  },
+  {
+   "url": "https://dreamborn.ink/sitemaps/cards-<lingua>.xml + https://dreamborn.ink/<lingua>/cards/<nome>/<titolo>",
+   "cosa": "Per ogni carta tutte le stampe (set/numero) con la lingua stampata vera (localized[].language nel __NUXT_DATA__); fr/de/it affidabili, giapponese fermo al set 3, spagnolo assente",
+   "leggibile_da_programma": true,
+   "robots": "Disallow solo /api/, /settings, /disclaimer; ~3.500 pagine per lingua"
+  },
+  {
+   "url": "https://disneylorcana.com/<it|fr|de>/product/<set>/ e https://disneylorcana.com/<lingua>/resources/",
+   "cosa": "Pagine ufficiali per lingua (frasi 'Disponibile solo in…', 'Solo in inglese') e PDF delle note di uscita per lingua su files.disneylorcana.com",
+   "leggibile_da_programma": true,
+   "robots": "Disallow solo /wp-admin/. Attenzione: le pagine sono tradotte anche per set mai stampati in quella lingua (set 1-2 in italiano)"
+  },
+  {
+   "url": "https://icv2.com/articles/news/view/55306/disney-lorcana-expands-10-more-countries",
+   "cosa": "Annuncio 2023: stampato in en/fr/de, italiano dal terzo set",
+   "leggibile_da_programma": false,
+   "robots": "articolo di notizie"
+  },
+  {
+   "url": "https://multiplayer.it/articoli/lorcana-abbiamo-provato-la-prima-espansione-in-italiano.html",
+   "cosa": "2024: set 1 e 2 restano in inglese, il 3 è il primo italiano",
+   "leggibile_da_programma": false,
+   "robots": "articolo"
+  },
+  {
+   "url": "https://www.collectowny.com/blogs/noticias/que-es-disney-lorcana-guia-para-empezar-en-el-tcg-de-disney-que-arrasa",
+   "cosa": "12/09/2026: nessuna edizione spagnola",
+   "leggibile_da_programma": false,
+   "robots": "articolo"
+  },
+  {
+   "url": "https://www.vidaextra.com/juegos-de-mesa/fans-disney-regocijaos-cartas-lorcana-comenzaran-a-publicarse-espanol-otono",
+   "cosa": "2024: solo Gateway ('Preludio') in spagnolo, il resto in inglese",
+   "leggibile_da_programma": false,
+   "robots": "articolo"
+  },
+  {
+   "url": "https://torecamap.co.jp/column/lorcana-ja10cl/",
+   "cosa": "Curator's Library giapponese (carte dei set 10/11 nelle buste giapponesi)",
+   "leggibile_da_programma": false,
+   "robots": "articolo"
+  },
+  {
+   "url": "https://lorcana.fandom.com/",
+   "cosa": "Wiki dei fan",
+   "leggibile_da_programma": false,
+   "robots": "bloccato (Cloudflare / HTTP 402): non usato"
+  },
+  {
+   "url": "https://wiki.mushureport.com/",
+   "cosa": "Wiki Mushu Report",
+   "leggibile_da_programma": false,
+   "robots": "robots ok ma pagina di verifica Cloudflare (403): non usato"
+  },
+  {
+   "url": "https://cardpeer.com/lorcana/",
+   "cosa": "Database carte per lingua",
+   "leggibile_da_programma": false,
+   "robots": "pagina di verifica (403): non usato"
+  },
+  {
+   "url": "https://lorcanajson.org/",
+   "cosa": "Dati carte",
+   "leggibile_da_programma": false,
+   "robots": "Disallow: /files/ e blocco dei crawler AI: non usato"
+  },
+  {
+   "url": "https://api.lorcast.com/v0/sets",
+   "cosa": "Elenco set con date, solo inglese (nessuna lingua)",
+   "leggibile_da_programma": true,
+   "robots": "utile solo per date e codici"
+  }
+ ],
+ "note": "Spagnolo: nessun set stampato (solo Gateway/Preludio, non nell'elenco). Le offerte CardTrader 'es' (lor2/3/4/10) e 'it' su ch1/lor2 non indicano un set in quella lingua.",
+ "nota_lingue": "lingue = lingue in cui almeno una carta del set è stata stampata ufficialmente; lingue_parziali = solo alcune carte (serve il dettaglio per carta)."
+}

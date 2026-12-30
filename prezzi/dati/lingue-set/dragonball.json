@@ -1,0 +1,4676 @@
+{
+ "gioco": "dragonball",
+ "creato": "2026-12-17",
+ "nota": "Lingue fr/it da fonti di catalogo (cardlist ufficiali Bandai francese e italiana, pagine prodotti). Le offerte CardTrader sono riportate solo come indizio. Prima ricerca del 15 dicembre 2026 (solo inglese e giapponese, campo fonte_precedente); francese e italiano aggiunti il 17 dicembre 2026. Dove solo una parte delle carte del set esiste in una lingua (mpromo in francese e italiano: carte_per_lingua; ex07, ex08 e be25 in francese: solo le carte EX07-, EX08-, EX25-) la tabella prezzi/dati/lingue-set.json ha la sezione \"carte\". Accettati con sicurezza media: mpromo, vpp, ex01, ex02, ex07, ex08, ex11, ex12, be25 (vedi le note).",
+ "set": [
+  {
+   "id": 2629,
+   "code": "bt14",
+   "name": "Cross Spirits",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461014",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 11,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2630,
+   "code": "bt11",
+   "name": "Vermilion Bloodline",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461011",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 19,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2631,
+   "code": "eb1",
+   "name": "Battle Evolution Booster",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461201",
+   "sicurezza": "alta",
+   "nota": "Battle Evolution Booster [EV-01]: categoria nella cardlist francese",
+   "offerte_ct": {
+    "fr": 9,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2632,
+   "code": "bt4",
+   "name": "Colossal Warfare",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461004",
+   "sicurezza": "alta",
+   "nota": "Italiano: la Serie 4 non è nella cardlist italiana (l'italiano parte dalla Serie 5) ; categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 130,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2633,
+   "code": "ex04",
+   "name": "Expansion Set: Unity of Saiyans",
+   "lingue": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461403 ; https://www.dbs-cardgame.com/italy/elenco-carte/?search=true&category=475403",
+   "sicurezza": "alta",
+   "nota": "Nell'«Expansion Set» [GE03] europeo, con EX05 (cardlist francese e italiana)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 7
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "it"
+   ]
+  },
+  {
+   "id": 2634,
+   "code": "bt7",
+   "name": "Assault of the Saiyans",
+   "lingue": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461007 ; https://www.dbs-cardgame.com/italy/elenco-carte/?search=true&category=475007",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese e italiana",
+   "offerte_ct": {
+    "fr": 158,
+    "it": 488
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": 2635,
+   "code": "ex09",
+   "name": "Expansion Set: Saiyan Surge",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461601",
+   "sicurezza": "alta",
+   "nota": "Le carte EX09 sono nella categoria «Expansion Booster 01» della cardlist francese",
+   "offerte_ct": {
+    "fr": 1,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2636,
+   "code": "bt9p",
+   "name": "Universal Onslaught: Pre-Release Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 2637,
+   "code": "ex01",
+   "name": "Expansion Set: Mighty Heroes",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461901",
+   "sicurezza": "media",
+   "nota": "Le 7 carte EX01 sono nella categoria «Promotion Cartes» della cardlist francese: in Europa uscite come promo",
+   "offerte_ct": {
+    "fr": 4,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2638,
+   "code": "ex07",
+   "name": "Magnificent Collection Fusion Hero",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461601",
+   "sicurezza": "media",
+   "nota": "Solo le 11 carte EX07 (nell'«Expansion Booster 01» francese); le 17 ristampe del prodotto americano «Magnificent Collection» non risultano in francese",
+   "offerte_ct": {
+    "fr": 2,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2639,
+   "code": "bt5",
+   "name": "Miraculous Revival",
+   "lingue": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461005 ; https://www.dbs-cardgame.com/italy/elenco-carte/?search=true&category=475005",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese e italiana",
+   "offerte_ct": {
+    "fr": 44,
+    "it": 491
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": 2640,
+   "code": "tb3",
+   "name": "Clash of Fates",
+   "lingue": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461402 ; https://www.dbs-cardgame.com/italy/elenco-carte/?search=true&category=475402",
+   "sicurezza": "alta",
+   "nota": "Theme Booster 03: in Europa venduto come «Premium Pack» [GE02] (77 carte TB3 nella cardlist francese e italiana)",
+   "offerte_ct": {
+    "fr": 10,
+    "it": 93
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": 2641,
+   "code": "bt12",
+   "name": "Vicious Rejuvenation",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461012",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 22,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2642,
+   "code": "bt8",
+   "name": "Malicious Machinations",
+   "lingue": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461008 ; https://www.dbs-cardgame.com/italy/elenco-carte/?search=true&category=475008",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese e italiana",
+   "offerte_ct": {
+    "fr": 51,
+    "it": 285
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": 2643,
+   "code": "tb01",
+   "name": "The Tournament of Power",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461101",
+   "sicurezza": "alta",
+   "nota": "Italiano: la cardlist italiana ha per TB1 solo TB1-008_PR e TB1-076_PR (promo del Vault Power Up): il set non è uscito in italiano ; categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 58,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2644,
+   "code": "bt15",
+   "name": "Saiyan Showdown",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461015",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 14,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2645,
+   "code": "bt9",
+   "name": "Universal Onslaught",
+   "lingue": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461009 ; https://www.dbs-cardgame.com/italy/elenco-carte/?search=true&category=475009",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese e italiana",
+   "offerte_ct": {
+    "fr": 17,
+    "it": 278
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": 2646,
+   "code": "bt10",
+   "name": "Rise of the Unison Warrior",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461010",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 25,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2647,
+   "code": "bt1",
+   "name": "Galactic Battle",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461001",
+   "sicurezza": "alta",
+   "nota": "Italiano: la cardlist italiana ha per la Serie 1 solo 6 carte (5 promo _PR del Vault Power Up + BT1-088): il set non è uscito in italiano ; 2 offerte IT su CardTrader ma il set non è nella cardlist italiana: errori dei venditori o carte singole",
+   "offerte_ct": {
+    "fr": 12,
+    "it": 2
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": 2648,
+   "code": "tb2",
+   "name": "World Martial Arts Tournament",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461102",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 68,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2649,
+   "code": "bt2",
+   "name": "Union Force",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461002",
+   "sicurezza": "alta",
+   "nota": "Italiano: la cardlist italiana ha per la Serie 2 solo BT2-048_PR e BT2-104: il set non è uscito in italiano ; categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 91,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2650,
+   "code": "bt3",
+   "name": "Cross Worlds",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461003",
+   "sicurezza": "alta",
+   "nota": "Italiano: la cardlist italiana ha per la Serie 3 solo BT3-104_PR: il set non è uscito in italiano ; categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 143,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2651,
+   "code": "bt13",
+   "name": "Supreme Rivalry",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461013",
+   "sicurezza": "alta",
+   "nota": "1 offerte IT su CardTrader ma il set non è nella cardlist italiana: errori dei venditori o carte singole",
+   "offerte_ct": {
+    "fr": 26,
+    "it": 1
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": 2652,
+   "code": "sd3",
+   "name": "Starter Deck: The Dark Invasion",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461303",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 2653,
+   "code": "sd1",
+   "name": "Starter Deck: The Awakening",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461301",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 2654,
+   "code": "sd8",
+   "name": "Starter Deck: Rising Broly",
+   "lingue": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461308 ; https://www.dbs-cardgame.com/italy/elenco-carte/?search=true&category=475308",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese e italiana",
+   "offerte_ct": {
+    "fr": 4,
+    "it": 15
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": 2655,
+   "code": "sd5",
+   "name": "Starter Deck: The Crimson Saiyan",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461305",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 1,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2656,
+   "code": "sd10",
+   "name": "Starter Deck: Parasitic Overlord",
+   "lingue": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461310 ; https://www.dbs-cardgame.com/italy/elenco-carte/?search=true&category=475310",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese e italiana",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 5
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "it"
+   ]
+  },
+  {
+   "id": 2657,
+   "code": "sd11",
+   "name": "Starter Deck: Instinct Surpassed",
+   "lingue": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461311 ; https://www.dbs-cardgame.com/italy/elenco-carte/?search=true&category=475009",
+   "sicurezza": "alta",
+   "nota": "Nella cardlist italiana (testo italiano) dentro la categoria Serie 9; non nell'elenco prodotti italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 5
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "it"
+   ]
+  },
+  {
+   "id": 2658,
+   "code": "xd2",
+   "name": "Expert Deck: Android Duality",
+   "lingue": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461502 ; https://www.dbs-cardgame.com/italy/elenco-carte/?search=true&category=475502",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese e italiana",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 1
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "it"
+   ]
+  },
+  {
+   "id": 2659,
+   "code": "sd2",
+   "name": "The Extreme Evolution",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461302",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 2660,
+   "code": "sd7",
+   "name": "Shenron's Advent",
+   "lingue": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461307 ; https://www.dbs-cardgame.com/italy/elenco-carte/?search=true&category=475307",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese e italiana",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 8
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "it"
+   ]
+  },
+  {
+   "id": 2661,
+   "code": "sd15",
+   "name": "Pride of the Saiyans",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461315",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 2670,
+   "code": "sd6",
+   "name": "Starter Deck: Resurrected Fusion",
+   "lingue": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461306 ; https://www.dbs-cardgame.com/italy/elenco-carte/?search=true&category=475306",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese e italiana",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 9
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "it"
+   ]
+  },
+  {
+   "id": 2671,
+   "code": "xd3",
+   "name": "Expert Deck: The Ultimate Life Form",
+   "lingue": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461503 ; https://www.dbs-cardgame.com/italy/elenco-carte/?search=true&category=475009",
+   "sicurezza": "alta",
+   "nota": "Nella cardlist italiana (testo italiano) dentro la categoria Serie 9; non nell'elenco prodotti italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 8
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "it"
+   ]
+  },
+  {
+   "id": 2672,
+   "code": "sd14",
+   "name": "Starter Deck: Saiyan Wonder",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461314",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 2673,
+   "code": "sd4",
+   "name": "Starter Deck: The Guardian of Namekians",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461304",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 2674,
+   "code": "xd1",
+   "name": "Expert Deck: Universe 6 Assailants",
+   "lingue": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461501 ; https://www.dbs-cardgame.com/italy/elenco-carte/?search=true&category=475501",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese e italiana",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 25
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "it"
+   ]
+  },
+  {
+   "id": 2675,
+   "code": "sd9",
+   "name": "Starter Deck: Saiyan Legacy",
+   "lingue": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461309 ; https://www.dbs-cardgame.com/italy/elenco-carte/?search=true&category=475309",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese e italiana",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 1
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "it"
+   ]
+  },
+  {
+   "id": 2676,
+   "code": "sd12",
+   "name": "Starter Deck: Spirit of Potara",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461312",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 2677,
+   "code": "sd13",
+   "name": "Starter Deck: Clan Collusion",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461313",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 2678,
+   "code": "sd16",
+   "name": "Starter Deck: Darkness Reborn",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461316",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 2680,
+   "code": "mpromo",
+   "name": "Masters Promo",
+   "lingue": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461901 ; https://www.dbs-cardgame.com/italy/elenco-carte/?search=true&category=475901",
+   "sicurezza": "media",
+   "nota": "Promo P-: solo una parte esiste in francese (379 dei 411 numeri P- del set CardTrader) e pochissime in italiano (30: P-018, P-036 e P-041 nella cardlist italiana solo come _PR, cioè la ristampa del Vault Power Up Pack, set vpp): la lingua vale per il set ma non per ogni carta; elenco in carte_per_lingua; per blueprint nella tabella (sezione «carte»): le stampe di un premio o di un evento (Championship Final 2019 2nd Place/Finalist, OTAKON 2019, Player's Choice, Silver Foil, \"Not For Sale\", Premium Alt-Art Set) quando nel catalogo c'è un'altra stampa dello stesso numero restano solo in inglese: la cardlist prova il numero, non quella stampa (revisione del 17 dicembre 2026); restano quelle che sono l'unica stampa del numero",
+   "offerte_ct": {
+    "fr": 71,
+    "it": 84
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "carte_per_lingua": {
+    "fr": [
+     "P-001",
+     "P-002",
+     "P-003",
+     "P-009",
+     "P-014",
+     "P-018",
+     "P-020",
+     "P-021",
+     "P-036",
+     "P-038",
+     "P-039",
+     "P-040",
+     "P-041",
+     "P-043",
+     "P-046",
+     "P-047",
+     "P-058",
+     "P-065",
+     "P-067",
+     "P-068",
+     "P-070",
+     "P-073",
+     "P-074",
+     "P-080",
+     "P-088",
+     "P-089",
+     "P-092",
+     "P-098",
+     "P-106",
+     "P-108",
+     "P-109",
+     "P-110",
+     "P-111",
+     "P-123",
+     "P-126",
+     "P-127",
+     "P-128",
+     "P-129",
+     "P-130",
+     "P-131",
+     "P-132",
+     "P-135",
+     "P-136",
+     "P-138",
+     "P-139",
+     "P-140",
+     "P-141",
+     "P-142",
+     "P-148",
+     "P-152",
+     "P-153",
+     "P-157",
+     "P-158",
+     "P-162",
+     "P-163",
+     "P-165",
+     "P-172",
+     "P-177",
+     "P-178",
+     "P-180",
+     "P-181",
+     "P-182",
+     "P-184",
+     "P-185",
+     "P-190",
+     "P-211",
+     "P-212",
+     "P-215",
+     "P-218",
+     "P-219",
+     "P-223",
+     "P-247",
+     "P-259",
+     "P-260",
+     "P-268",
+     "P-269",
+     "P-271",
+     "P-272",
+     "P-274",
+     "P-275",
+     "P-276",
+     "P-280",
+     "P-283",
+     "P-284",
+     "P-285",
+     "P-286",
+     "P-291",
+     "P-293",
+     "P-302",
+     "P-305",
+     "P-307",
+     "P-310",
+     "P-317",
+     "P-323",
+     "P-324",
+     "P-331",
+     "P-337",
+     "P-347",
+     "P-350",
+     "P-352",
+     "P-354",
+     "P-359",
+     "P-361",
+     "P-362",
+     "P-364",
+     "P-365",
+     "P-366",
+     "P-368",
+     "P-369",
+     "P-370",
+     "P-371",
+     "P-372",
+     "P-373",
+     "P-374",
+     "P-375",
+     "P-376",
+     "P-379",
+     "P-401",
+     "P-414",
+     "P-427",
+     "P-436",
+     "P-442",
+     "P-445",
+     "P-446",
+     "P-447",
+     "P-448",
+     "P-449",
+     "P-450",
+     "P-451",
+     "P-452",
+     "P-453",
+     "P-454",
+     "P-455",
+     "P-456",
+     "P-457",
+     "P-458",
+     "P-459",
+     "P-460",
+     "P-461",
+     "P-462",
+     "P-463",
+     "P-464",
+     "P-465",
+     "P-466",
+     "P-467",
+     "P-468",
+     "P-469",
+     "P-470",
+     "P-471",
+     "P-472",
+     "P-473",
+     "P-474",
+     "P-475",
+     "P-476",
+     "P-477",
+     "P-478",
+     "P-479",
+     "P-480",
+     "P-481",
+     "P-482",
+     "P-483",
+     "P-484",
+     "P-485",
+     "P-486",
+     "P-487",
+     "P-488",
+     "P-489",
+     "P-490",
+     "P-491",
+     "P-492",
+     "P-493",
+     "P-494",
+     "P-495",
+     "P-496",
+     "P-497",
+     "P-498",
+     "P-499",
+     "P-500",
+     "P-501",
+     "P-502",
+     "P-503",
+     "P-504",
+     "P-505",
+     "P-506",
+     "P-507",
+     "P-508",
+     "P-509",
+     "P-510",
+     "P-511",
+     "P-512",
+     "P-513",
+     "P-519",
+     "P-520",
+     "P-521",
+     "P-522",
+     "P-523",
+     "P-525",
+     "P-526",
+     "P-527",
+     "P-528",
+     "P-529",
+     "P-530",
+     "P-531",
+     "P-532",
+     "P-533",
+     "P-534",
+     "P-535",
+     "P-536",
+     "P-537",
+     "P-538",
+     "P-539",
+     "P-540",
+     "P-541",
+     "P-542",
+     "P-543",
+     "P-544",
+     "P-545",
+     "P-551",
+     "P-552",
+     "P-554",
+     "P-555",
+     "P-556",
+     "P-557",
+     "P-558",
+     "P-559",
+     "P-560",
+     "P-561",
+     "P-562",
+     "P-563",
+     "P-564",
+     "P-565",
+     "P-566",
+     "P-567",
+     "P-568",
+     "P-569",
+     "P-571",
+     "P-572",
+     "P-573",
+     "P-574",
+     "P-575",
+     "P-576",
+     "P-577",
+     "P-578",
+     "P-579",
+     "P-580",
+     "P-581",
+     "P-582",
+     "P-583",
+     "P-584",
+     "P-585",
+     "P-586",
+     "P-587",
+     "P-593",
+     "P-594",
+     "P-595",
+     "P-596",
+     "P-597",
+     "P-598",
+     "P-599",
+     "P-600",
+     "P-601",
+     "P-602",
+     "P-603",
+     "P-604",
+     "P-605",
+     "P-606",
+     "P-607",
+     "P-608",
+     "P-609",
+     "P-610",
+     "P-611",
+     "P-612",
+     "P-613",
+     "P-614",
+     "P-615",
+     "P-616",
+     "P-617",
+     "P-618",
+     "P-619",
+     "P-620",
+     "P-621",
+     "P-622",
+     "P-625",
+     "P-626",
+     "P-627",
+     "P-628",
+     "P-629",
+     "P-630",
+     "P-631",
+     "P-632",
+     "P-633",
+     "P-634",
+     "P-635",
+     "P-636",
+     "P-637",
+     "P-638",
+     "P-639",
+     "P-640",
+     "P-642",
+     "P-643",
+     "P-644",
+     "P-645",
+     "P-646",
+     "P-647",
+     "P-648",
+     "P-649",
+     "P-651",
+     "P-652",
+     "P-653",
+     "P-654",
+     "P-655",
+     "P-656",
+     "P-657",
+     "P-658",
+     "P-659",
+     "P-660",
+     "P-661",
+     "P-662",
+     "P-663",
+     "P-664",
+     "P-665",
+     "P-666",
+     "P-667",
+     "P-668",
+     "P-669",
+     "P-670",
+     "P-671",
+     "P-672",
+     "P-673",
+     "P-674",
+     "P-675",
+     "P-676",
+     "P-677",
+     "P-678",
+     "P-679",
+     "P-680",
+     "P-681",
+     "P-682",
+     "P-683",
+     "P-684",
+     "P-685",
+     "P-686",
+     "P-687",
+     "P-688",
+     "P-689",
+     "P-690",
+     "P-691",
+     "P-692",
+     "P-693",
+     "P-694",
+     "P-695",
+     "P-696",
+     "P-697",
+     "P-704",
+     "P-710",
+     "P-711",
+     "P-713",
+     "P-714",
+     "P-715",
+     "P-716",
+     "P-723",
+     "P-724",
+     "P-725",
+     "P-726",
+     "P-727",
+     "P-728",
+     "P-729",
+     "P-730",
+     "P-731",
+     "P-732",
+     "P-733",
+     "P-734",
+     "P-735",
+     "P-736",
+     "P-737",
+     "P-738",
+     "P-755",
+     "P-756",
+     "P-763"
+    ],
+    "it": [
+     "P-068",
+     "P-070",
+     "P-073",
+     "P-074",
+     "P-080",
+     "P-088",
+     "P-089",
+     "P-092",
+     "P-106",
+     "P-108",
+     "P-109",
+     "P-110",
+     "P-111",
+     "P-123",
+     "P-126",
+     "P-127",
+     "P-128",
+     "P-129",
+     "P-130",
+     "P-131",
+     "P-132",
+     "P-135",
+     "P-136",
+     "P-138",
+     "P-139",
+     "P-140",
+     "P-141",
+     "P-142",
+     "P-165",
+     "P-172"
+    ]
+   }
+  },
+  {
+   "id": 2681,
+   "code": "ex13",
+   "name": "Expansion Set: Special Anniversary Box 2020",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "Nella cardlist francese solo EX13-02_PR (una promo), nessun prodotto francese: lasciato solo en ; senza fonte per fr/it: assente dalle cardlist e dagli elenchi prodotti francese e italiano ; offerte CardTrader FR 1 / IT 0 (solo indizio, non prova)",
+   "offerte_ct": {
+    "fr": 1,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/us-en/cardlist/?search=true&category=428413 ; https://www.dbs-cardgame.com/ms/"
+  },
+  {
+   "id": 2682,
+   "code": "jdg",
+   "name": "Judge Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: assente dalle cardlist e dagli elenchi prodotti francese e italiano ; offerte CardTrader FR 1 / IT 3 (solo indizio, non prova)",
+   "offerte_ct": {
+    "fr": 1,
+    "it": 3
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 2683,
+   "code": "ex10",
+   "name": "Expansion Set: Namekian Surge",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461601",
+   "sicurezza": "alta",
+   "nota": "Le carte EX10 sono nella categoria «Expansion Booster 01» della cardlist francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 2684,
+   "code": "ex06",
+   "name": "Expansion Set: Special Anniversary Box",
+   "lingue": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461404 ; https://www.dbs-cardgame.com/italy/elenco-carte/?search=true&category=475404",
+   "sicurezza": "alta",
+   "nota": "Nel «Premium Pack 02» [GE04] europeo (cardlist francese 38 carte, italiana 36)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 24
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "it"
+   ]
+  },
+  {
+   "id": 2685,
+   "code": "ex08",
+   "name": "Magnificent Collection Forsaken Warrior",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461601",
+   "sicurezza": "media",
+   "nota": "Solo le 7 carte EX08 (nell'«Expansion Booster 01» francese); le ristampe del prodotto americano «Magnificent Collection» non risultano in francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 2686,
+   "code": "ex05",
+   "name": "Expansion Set: Unity of Destruction",
+   "lingue": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461403 ; https://www.dbs-cardgame.com/italy/elenco-carte/?search=true&category=475403",
+   "sicurezza": "alta",
+   "nota": "Nell'«Expansion Set» [GE03] europeo, con EX04 (cardlist francese e italiana)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 9
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "it"
+   ]
+  },
+  {
+   "id": 2687,
+   "code": "ex02",
+   "name": "Expansion Set: Dark Demon's Villains",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461901",
+   "sicurezza": "media",
+   "nota": "Le 7 carte EX02 sono nella categoria «Promotion Cartes» della cardlist francese: in Europa uscite come promo",
+   "offerte_ct": {
+    "fr": 7,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2688,
+   "code": "ex16",
+   "name": "Expansion Set: Ultimate Deck",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461406",
+   "sicurezza": "alta",
+   "nota": "In Europa «Ultimate Starter Box» (10 carte EX16 nella cardlist francese)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 2689,
+   "code": "ex18",
+   "name": "Expansion Set: Namekian Boost",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/produits/dbs-ge05.php ; https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&free=EX18",
+   "sicurezza": "dubbio",
+   "nota": "Dubbio: come EX17, prodotto GE05 sul sito francese ma nessuna carta EX18 nella cardlist francese; lasciato solo en ; senza fonte per fr/it: assente dalle cardlist e dagli elenchi prodotti francese e italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/us-en/cardlist/?search=true&category=428418 ; https://www.dbs-cardgame.com/ms/"
+  },
+  {
+   "id": 2690,
+   "code": "ex15",
+   "name": "Expansion Set: Battle Enhanced",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "Nella cardlist francese solo EX15-05_PR (promo nella categoria SD23), nessun prodotto francese: lasciato solo en ; senza fonte per fr/it: assente dalle cardlist e dagli elenchi prodotti francese e italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/us-en/cardlist/?search=true&category=428415 ; https://www.dbs-cardgame.com/ms/"
+  },
+  {
+   "id": 2691,
+   "code": "ex14",
+   "name": "Expansion Set: Battle Advanced",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "Nessuna carta EX14 nella cardlist francese o italiana: solo en ; senza fonte per fr/it: assente dalle cardlist e dagli elenchi prodotti francese e italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/us-en/cardlist/?search=true&category=428414 ; https://www.dbs-cardgame.com/ms/"
+  },
+  {
+   "id": 2692,
+   "code": "ex19",
+   "name": "Expansion Set: Special Anniversary Box 2021",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461405",
+   "sicurezza": "alta",
+   "nota": "Special Anniversary Box 2021: 36 carte EX19 nella cardlist francese",
+   "offerte_ct": {
+    "fr": 1,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2693,
+   "code": "ex12",
+   "name": "Expansion Set: Universe 11 Unison",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461901",
+   "sicurezza": "media",
+   "nota": "Le 7 carte EX12 sono nella categoria «Promotion Cartes» della cardlist francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 2694,
+   "code": "ex11",
+   "name": "Expansion Set: Universe 7 Unison",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461901",
+   "sicurezza": "media",
+   "nota": "Le 7 carte EX11 sono nella categoria «Promotion Cartes» della cardlist francese",
+   "offerte_ct": {
+    "fr": 2,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2695,
+   "code": "ex17",
+   "name": "Expansion Set: Saiyan Boost",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/produits/dbs-ge05.php ; https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&free=EX17",
+   "sicurezza": "dubbio",
+   "nota": "Dubbio: il sito francese elenca il prodotto «Expansion Set - Saiyan & Namekian Boost» [GE05] (https://www.dbs-cardgame.com/europe-fr/produits/dbs-ge05.php, 10 carte nuove), ma la cardlist francese non ha nessuna carta EX17 (ricerca &free=EX17 vuota): carte forse in inglese; lasciato solo en ; senza fonte per fr/it: assente dalle cardlist e dagli elenchi prodotti francese e italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/us-en/cardlist/?search=true&category=428417 ; https://www.dbs-cardgame.com/ms/"
+  },
+  {
+   "id": 2696,
+   "code": "ex03",
+   "name": "Expansion Set: Ultimate Box",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461401",
+   "sicurezza": "alta",
+   "nota": "In Europa le 30 carte EX03 sono nel «Gift Box» [GE01] (cardlist francese)",
+   "offerte_ct": {
+    "fr": 12,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2697,
+   "code": "vpp3",
+   "name": "Vault Power Up Pack 2021",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: assente dalle cardlist e dagli elenchi prodotti francese e italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 2698,
+   "code": "vpp2",
+   "name": "Vault Power Up Pack 2020",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: assente dalle cardlist e dagli elenchi prodotti francese e italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 2699,
+   "code": "db3",
+   "name": "Giant Force",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461603",
+   "sicurezza": "alta",
+   "nota": "In Europa «Expansion Booster 03» [DBS-EB03]",
+   "offerte_ct": {
+    "fr": 29,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2700,
+   "code": "vpp",
+   "name": "Vault Power Up Pack",
+   "lingue": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461901 ; https://www.dbs-cardgame.com/italy/elenco-carte/?search=true&category=475901",
+   "sicurezza": "media",
+   "nota": "Le 20 carte del Vault Power Up Pack (BT1-014, TB1-008, P-041...) sono tutte nelle cardlist francese e italiana come versioni _PR (in Italia nelle categorie Serie 1-3 e TB1): stesse carte promo, non sicuro che siano la stessa stampa del prodotto americano",
+   "offerte_ct": {
+    "fr": 3,
+    "it": 16
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": 2701,
+   "code": "bt6",
+   "name": "Destroyer Kings",
+   "lingue": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461006 ; https://www.dbs-cardgame.com/italy/elenco-carte/?search=true&category=475006",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese e italiana",
+   "offerte_ct": {
+    "fr": 50,
+    "it": 633
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": 2703,
+   "code": "r",
+   "name": "Reprints",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: assente dalle cardlist e dagli elenchi prodotti francese e italiano ; offerte CardTrader FR 5 / IT 3 (solo indizio, non prova)",
+   "offerte_ct": {
+    "fr": 5,
+    "it": 3
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 2704,
+   "code": "db2",
+   "name": "Divine Multiverse",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461602",
+   "sicurezza": "alta",
+   "nota": "In Europa «Expansion Booster 02» [DBS-EB02]",
+   "offerte_ct": {
+    "fr": 45,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2705,
+   "code": "db1",
+   "name": "Dragon Brawl",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461601",
+   "sicurezza": "alta",
+   "nota": "In Europa «Expansion Booster 01» [DBS-EB01]",
+   "offerte_ct": {
+    "fr": 76,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 2706,
+   "code": "bt8p",
+   "name": "Malicious Machinations: Pre-Release Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate) ; offerte CardTrader FR 0 / IT 1 (solo indizio, non prova)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 1
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "it"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 2707,
+   "code": "bt7p",
+   "name": "Series 7 Pre-Release Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate) ; offerte CardTrader FR 3 / IT 1 (solo indizio, non prova)",
+   "offerte_ct": {
+    "fr": 3,
+    "it": 1
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 2708,
+   "code": "rp",
+   "name": "Release Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 2738,
+   "code": "bt6p",
+   "name": "Series 6 Pre-Release Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate) ; offerte CardTrader FR 0 / IT 1 (solo indizio, non prova)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 1
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "it"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 2739,
+   "code": "upromo",
+   "name": "Unnumbered Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate) ; offerte CardTrader FR 1 / IT 1 (solo indizio, non prova)",
+   "offerte_ct": {
+    "fr": 1,
+    "it": 1
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 2741,
+   "code": "db1p",
+   "name": "Dragon Brawl Release Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 2742,
+   "code": "wp",
+   "name": "Winner Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 2743,
+   "code": "op",
+   "name": "Oversized Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 2745,
+   "code": "db2p",
+   "name": "Divine Multiverse Release Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 2784,
+   "code": "bt10p",
+   "name": "Rise of the Unison Warrior: Pre-Release Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 2891,
+   "code": "mb01",
+   "name": "Mythic Booster",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: assente dalle cardlist e dagli elenchi prodotti francese e italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 2983,
+   "code": "bt16",
+   "name": "Realm of the Gods",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461016",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 80,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 3035,
+   "code": "csv1",
+   "name": "Collector's Selection Vol.1",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: assente dalle cardlist e dagli elenchi prodotti francese e italiano ; offerte CardTrader FR 0 / IT 1 (solo indizio, non prova)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 1
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "it"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 3048,
+   "code": "ex20",
+   "name": "Ultimate deck 2022",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461407",
+   "sicurezza": "alta",
+   "nota": "Ultimate Deck 2022 [GE06]: 10 carte EX20 nella cardlist francese, prodotto sul sito francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 3049,
+   "code": "bt17",
+   "name": "Ultimate Squad",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461017",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 105,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 3087,
+   "code": "ts01",
+   "name": "History of Son Goku - Theme Selection [TS01]",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/produits/dbs-ts01.php",
+   "sicurezza": "alta",
+   "nota": "Theme Selection [TS01] sul sito francese, con i nomi francesi delle 15 carte nella pagina del prodotto (non nella cardlist)",
+   "offerte_ct": {
+    "fr": 14,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 3088,
+   "code": "ts02",
+   "name": "History of Vegeta - Theme Selection [TS02]",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/produits/dbs-ts02.php",
+   "sicurezza": "alta",
+   "nota": "Theme Selection [TS02] sul sito francese, con i nomi francesi delle 15 carte nella pagina del prodotto (non nella cardlist)",
+   "offerte_ct": {
+    "fr": 5,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 3120,
+   "code": "bt18",
+   "name": "Dawn of the Z-Legends",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461018",
+   "sicurezza": "alta",
+   "nota": "1 offerte IT su CardTrader ma il set non è nella cardlist italiana: errori dei venditori o carte singole",
+   "offerte_ct": {
+    "fr": 47,
+    "it": 1
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": 3132,
+   "code": "sd17",
+   "name": "Starter Deck: Red Rage",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461317",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 3133,
+   "code": "sd18",
+   "name": "Starter Deck: Blue Future",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461318",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 3134,
+   "code": "sd19",
+   "name": "Starter Deck: Green Fusion",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461319",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 3135,
+   "code": "sd20",
+   "name": "Starter Deck: Yellow Transformation",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461320",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 3176,
+   "code": "be21",
+   "name": "Expansion Set: 5th Anniversary",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461408",
+   "sicurezza": "media",
+   "nota": "5th Anniversary Set: 37 carte EX21 nella cardlist francese (su CardTrader numerate 001-036); le ristampe Secret Rare BT3-123, BT6-125, BT11-153 e le «Premium Edition» 123p, 125p, 153p non ci sono: in francese solo le EX21 (tabella, sezione «carte»), e il set non è nell'elenco dei prodotti francesi ; 1 offerte IT su CardTrader ma il set non è nella cardlist italiana: errori dei venditori o carte singole",
+   "offerte_ct": {
+    "fr": 10,
+    "it": 1
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ],
+   "carte_per_lingua": {
+    "fr": [
+     "EX21-01 … EX21-36 (CardTrader 001-036)"
+    ]
+   }
+  },
+  {
+   "id": 3177,
+   "code": "bt19",
+   "name": "Fighter's Ambition",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461019",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 42,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 3231,
+   "code": "event",
+   "name": "Event Pack",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: assente dalle cardlist e dagli elenchi prodotti francese e italiano ; offerte CardTrader FR 1 / IT 0 (solo indizio, non prova)",
+   "offerte_ct": {
+    "fr": 1,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 3263,
+   "code": "sd22",
+   "name": "Starter Deck: Proud Warrior",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461322",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": []
+  },
+  {
+   "id": 3264,
+   "code": "sd21",
+   "name": "Starter Deck: Ultimate Awakened Power",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461321",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 1,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 3265,
+   "code": "bt20",
+   "name": "Power Absorbed",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461020",
+   "sicurezza": "alta",
+   "nota": "2 offerte IT su CardTrader ma il set non è nella cardlist italiana: errori dei venditori o carte singole",
+   "offerte_ct": {
+    "fr": 20,
+    "it": 2
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": 3317,
+   "code": "ex22",
+   "name": "Expansion Set: Ultimate Deck 2023",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461409",
+   "sicurezza": "alta",
+   "nota": "Ultimate Deck 2023 [GE08]: carte EX22 nella cardlist francese con i nomi francesi",
+   "offerte_ct": {
+    "fr": 2,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 3360,
+   "code": "csvol2",
+   "name": "Collector's Selection Vol.2",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: assente dalle cardlist e dagli elenchi prodotti francese e italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 3377,
+   "code": "bt22",
+   "name": "Critical Blow",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461022",
+   "sicurezza": "alta",
+   "nota": "3 offerte IT su CardTrader ma il set non è nella cardlist italiana: errori dei venditori o carte singole",
+   "offerte_ct": {
+    "fr": 20,
+    "it": 3
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": 3378,
+   "code": "be22",
+   "name": "Premium Anniversary Box 2023",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461410",
+   "sicurezza": "alta",
+   "nota": "Premium Anniversary Box 2023 [DBS-BE23]: 53 carte EX23 nella cardlist francese",
+   "offerte_ct": {
+    "fr": 35,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 3386,
+   "code": "bt21",
+   "name": "Wild Resurgence",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461021",
+   "sicurezza": "alta",
+   "nota": "1 offerte IT su CardTrader ma il set non è nella cardlist italiana: errori dei venditori o carte singole",
+   "offerte_ct": {
+    "fr": 18,
+    "it": 1
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": 3480,
+   "code": "sd23",
+   "name": "Starter Deck: Final Radiance",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461323",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 3486,
+   "code": "bt22promo",
+   "name": "Critical Blow Pre-Release Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 3580,
+   "code": "bt23",
+   "name": "Perfect Combination",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461023",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 42,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 3598,
+   "code": "fs01",
+   "name": "Fusion World Starter Deck: Son Goku",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583101 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584101"
+  },
+  {
+   "id": 3599,
+   "code": "fs02",
+   "name": "Fusion World Starter Deck: Vegeta",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583102 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584102"
+  },
+  {
+   "id": 3600,
+   "code": "fs03",
+   "name": "Fusion World Starter Deck: Broly",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583103 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584103"
+  },
+  {
+   "id": 3601,
+   "code": "fs04",
+   "name": "Fusion World Starter Deck: Frieza",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano ; offerte CardTrader FR 0 / IT 1: errori dei venditori",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 1
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp",
+    "it"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583104 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584104"
+  },
+  {
+   "id": 3602,
+   "code": "fb01",
+   "name": "Fusion World: Awakened Pulse",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano ; offerte CardTrader FR 0 / IT 1: errori dei venditori",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 1
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp",
+    "it"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583001 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584001"
+  },
+  {
+   "id": 3613,
+   "code": "bt24",
+   "name": "Beyond Generations",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461024",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 3,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 3620,
+   "code": "f01-p",
+   "name": "Fusion World: Awakened Pulse Pre-Release Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583902 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584901 (lista giapponese senza \"Release Event Pack\")"
+  },
+  {
+   "id": 3678,
+   "code": "fuspromo",
+   "name": "Fusion World Promos",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano ; offerte CardTrader FR 0 / IT 2: errori dei venditori",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 2
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp",
+    "it"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583901 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584901"
+  },
+  {
+   "id": 3736,
+   "code": "bgpromos",
+   "name": "Beyond Generations Pre-Release Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 3749,
+   "code": "fb02",
+   "name": "Fusion World: Blazing Aura",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583002 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584002"
+  },
+  {
+   "id": 3797,
+   "code": "bt25",
+   "name": "Legend of the Dragon Balls",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461025",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 3,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 3823,
+   "code": "fb03",
+   "name": "Fusion World: Raging Roar",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583003 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584003"
+  },
+  {
+   "id": 3836,
+   "code": "fs05",
+   "name": "Fusion World Starter Deck: Bardoc",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583105 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584105"
+  },
+  {
+   "id": 3856,
+   "code": "fb03p",
+   "name": "Fusion World: Raging Roar Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583902 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584901 (lista giapponese senza \"Release Event Pack\")"
+  },
+  {
+   "id": 3879,
+   "code": "jdg-fw",
+   "name": "Judge Promos [Fusion World]",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/events/ (programma giudici fuori dal Giappone); https://gmigames.tcgsync.com/products/goku-black-fb01-037-judge-pack-01-event-judge-fusion-world-promotion-cards-p-6a020932d083d109ca802ebf"
+  },
+  {
+   "id": 3893,
+   "code": "bt26",
+   "name": "Ultimate Advent",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461026",
+   "sicurezza": "alta",
+   "nota": "1 offerte IT su CardTrader ma il set non è nella cardlist italiana: errori dei venditori o carte singole",
+   "offerte_ct": {
+    "fr": 1,
+    "it": 1
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": 3899,
+   "code": "be24",
+   "name": "Premium Anniversary Box 2024",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461411",
+   "sicurezza": "alta",
+   "nota": "Premium 7th Anniversary Box 2024 [DBS-BE24]: 44 carte EX24 nella cardlist francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 3900,
+   "code": "fb04",
+   "name": "Fusion World: Ultra Limit",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano ; offerte CardTrader FR 1 / IT 0: errori dei venditori",
+   "offerte_ct": {
+    "fr": 1,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp",
+    "fr"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583004 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584004"
+  },
+  {
+   "id": 3923,
+   "code": "fs07",
+   "name": "Fusion World Starter Deck: Vegeta (Mini)",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583107 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584107"
+  },
+  {
+   "id": 3924,
+   "code": "fs06",
+   "name": "Fusion World Starter Deck: Son Goku (Mini)",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583106 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584106"
+  },
+  {
+   "id": 3943,
+   "code": "fb02p",
+   "name": "Fusion World: Blazing Aura Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583902 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584901 (lista giapponese senza \"Release Event Pack\")"
+  },
+  {
+   "id": 3944,
+   "code": "fb04p",
+   "name": "Fusion World: Ultra Limit Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583902 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584901 (lista giapponese senza \"Release Event Pack\")"
+  },
+  {
+   "id": 4040,
+   "code": "bt16p",
+   "name": "Realm of the Gods Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 4062,
+   "code": "fb05",
+   "name": "Fusion World: New Adventure",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583005 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584005"
+  },
+  {
+   "id": 4081,
+   "code": "fb05p",
+   "name": "Fusion World: New Adventure Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583902 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584901 (lista giapponese senza \"Release Event Pack\")"
+  },
+  {
+   "id": 4124,
+   "code": "bt-27",
+   "name": "History of Z",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461027",
+   "sicurezza": "alta",
+   "nota": "2 offerte IT su CardTrader ma il set non è nella cardlist italiana: errori dei venditori o carte singole",
+   "offerte_ct": {
+    "fr": 5,
+    "it": 2
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr",
+    "it"
+   ]
+  },
+  {
+   "id": 4164,
+   "code": "fs08",
+   "name": "Fusion World Starter Deck: Vegeta (Mini) Super Saiyan 3",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583108 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584108"
+  },
+  {
+   "id": 4172,
+   "code": "fb06",
+   "name": "Fusion World: Rivals Clash",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583006 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584006"
+  },
+  {
+   "id": 4173,
+   "code": "fb06p",
+   "name": "Fusion World: Rivals Clash Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583903 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584901 (lista giapponese senza \"Release Event Pack\")"
+  },
+  {
+   "id": 4181,
+   "code": "be25",
+   "name": "Premium Anniversary Box 2025",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461412 ; https://www.dbs-cardgame.com/europe-fr/produits/dbs-es25.php",
+   "sicurezza": "media",
+   "nota": "Premium Anniversary Box 2025 [DBS-BE25]: la pagina francese del prodotto dice «Lot de Nouvelles Cartes (FR)» ma «Lot de Cartes Leader Spéciales (EN)», «Carte SCR Prémium (EN)»: parte delle carte del box è solo inglese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 4182,
+   "code": "fb07",
+   "name": "Fusion World: Wish For Shenron",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583007 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584007"
+  },
+  {
+   "id": 4183,
+   "code": "sb01",
+   "name": "Fusion World: Manga Booster 01",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583201 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584201"
+  },
+  {
+   "id": 4184,
+   "code": "fs09",
+   "name": "Fusion World Starter Deck: Ex Shallot",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583109 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584109"
+  },
+  {
+   "id": 4185,
+   "code": "fs10",
+   "name": "Fusion World Starter Deck: Ex Giblet",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583110 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584110"
+  },
+  {
+   "id": 4186,
+   "code": "1st-fs",
+   "name": "Fusion World 1st Anniversary Set",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/products/01_162.html ; https://www.dbs-cardgame.com/fw/jp/products/01_162.html"
+  },
+  {
+   "id": 4239,
+   "code": "sb01p",
+   "name": "Fusion World: Manga Booster 01 Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583905 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584901 (lista giapponese senza \"Release Event Pack\")"
+  },
+  {
+   "id": 4300,
+   "code": "champ",
+   "name": "Tournament & Championship Promos",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate) ; offerte CardTrader FR 2 / IT 4 (solo indizio, non prova)",
+   "offerte_ct": {
+    "fr": 2,
+    "it": 4
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp",
+    "fr",
+    "it"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583901 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584901 ; https://www.dbs-cardgame.com/fw/jp/products/01_77.html"
+  },
+  {
+   "id": 4306,
+   "code": "bt28",
+   "name": "Prismatic Clash",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461028",
+   "sicurezza": "alta",
+   "nota": "4 offerte IT su CardTrader ma il set non è nella cardlist italiana: errori dei venditori o carte singole",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 4
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "it"
+   ]
+  },
+  {
+   "id": 4321,
+   "code": "fwwfspr",
+   "name": "Fusion World: Wish For Shenron Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583903 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584901 (lista giapponese senza \"Release Event Pack\")"
+  },
+  {
+   "id": 4365,
+   "code": "sb02",
+   "name": "Fusion World: Manga Booster 02",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583202 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584202"
+  },
+  {
+   "id": 4411,
+   "code": "sb02p",
+   "name": "Fusion World: Manga Booster 02 Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583905 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584901 (lista giapponese senza \"Release Event Pack\")"
+  },
+  {
+   "id": 4418,
+   "code": "fb08",
+   "name": "Fusion World: Saiyan's Pride",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583008 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584008"
+  },
+  {
+   "id": 4428,
+   "code": "bt25-pre",
+   "name": "Legend of the Dragon Balls Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 4429,
+   "code": "bt28-pre",
+   "name": "Prismatic Clash Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 4430,
+   "code": "fb08p",
+   "name": "Fusion World: Saiyan's Pride Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583903 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584901 (lista giapponese senza \"Release Event Pack\")"
+  },
+  {
+   "id": 4442,
+   "code": "bt29",
+   "name": "Fearsome Rivals",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461029",
+   "sicurezza": "alta",
+   "nota": "1 offerte IT su CardTrader ma il set non è nella cardlist italiana: errori dei venditori o carte singole",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 1
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "it"
+   ]
+  },
+  {
+   "id": 4537,
+   "code": "fs11",
+   "name": "Starter Deck: EX The Phase Of Evolution",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583111 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584111"
+  },
+  {
+   "id": 4538,
+   "code": "fs12",
+   "name": "Starter Deck: EX The Beat Of Ki",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583112 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584112"
+  },
+  {
+   "id": 4539,
+   "code": "fb09",
+   "name": "Fusion World: Dual Evolution",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583009 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584009"
+  },
+  {
+   "id": 4563,
+   "code": "bt30",
+   "name": "Three Glorious Fighters",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461030",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 4,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "id": 4589,
+   "code": "bt30-pre",
+   "name": "Three Glorious Fighters Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 4603,
+   "code": "fb09p",
+   "name": "Fusion World: Dual Evolution Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583903 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584901 (lista giapponese senza \"Release Event Pack\")"
+  },
+  {
+   "id": 4606,
+   "code": "bt26-pre",
+   "name": "Ultimate Advent Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 4623,
+   "code": "fb10",
+   "name": "Fusion World: Cross Force",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583010 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584010"
+  },
+  {
+   "id": 4647,
+   "code": "bt31",
+   "name": "Impact Beyond Dimensions",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461031",
+   "sicurezza": "alta",
+   "nota": "categoria del set nella cardlist ufficiale francese",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ]
+  },
+  {
+   "id": 4649,
+   "code": "st01",
+   "name": "Fusion World: Story Booster 01",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583301 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584301"
+  },
+  {
+   "id": 4658,
+   "code": "csv3",
+   "name": "Collector's Selection Vol.3",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: assente dalle cardlist e dagli elenchi prodotti francese e italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 4662,
+   "code": "bt12p",
+   "name": "Vicious Rejuvenation Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 4764,
+   "code": "bt31-pre",
+   "name": "Impact Beyond Dimensions Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 4801,
+   "code": "fb11",
+   "name": "Fusion World: Brightness of Hope",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583011 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584011"
+  },
+  {
+   "id": 4810,
+   "code": "fb10p",
+   "name": "Fusion World: Cross Force Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583904 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584901 (lista giapponese senza \"Release Event Pack\")"
+  },
+  {
+   "id": 4814,
+   "code": "fb12",
+   "name": "Fusion World: Reach The God",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583012 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584012"
+  },
+  {
+   "id": 4858,
+   "code": "2nd-fs",
+   "name": "Fusion World: 2nd Anniversary Set",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_prima": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano ; offerte CardTrader FR 1 / IT 0: errori dei venditori",
+   "offerte_ct": {
+    "fr": 1,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp",
+    "fr"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/products/01_348.html ; https://www.dbs-cardgame.com/fw/jp/products/01_348.html"
+  },
+  {
+   "id": 4863,
+   "code": "bt32",
+   "name": "Chromatic Ascension",
+   "lingue": [
+    "en",
+    "fr"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/europe-fr/cartes/?search=true&category=461032",
+   "sicurezza": "alta",
+   "nota": "19 offerte IT su CardTrader ma il set non è nella cardlist italiana: errori dei venditori o carte singole",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 19
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "it"
+   ]
+  },
+  {
+   "id": 4879,
+   "code": "bt27pre",
+   "name": "History of Z Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 4880,
+   "code": "bt-29pre",
+   "name": "Fearsome Rivals Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 4895,
+   "code": "bt18pre",
+   "name": "Dawn of the Z-Legends Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 4910,
+   "code": "b13pre",
+   "name": "Supreme Rivalry Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "senza fonte (fr/it)",
+   "sicurezza": "senza fonte",
+   "nota": "senza fonte per fr/it: la cardlist francese e italiana non elencano le versioni timbrate pre-release/promo (le carte base esistono, le stampe speciali non sono documentate)",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/ms/ ; https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game"
+  },
+  {
+   "id": 4911,
+   "code": "fb11pre",
+   "name": "Fusion World: Brightness of Hope Pre-Release",
+   "lingue": [
+    "en"
+   ],
+   "lingue_prima": [
+    "en"
+   ],
+   "fonte": "https://www.dbs-cardgame.com/fw/",
+   "sicurezza": "alta",
+   "nota": "Fusion World: regioni ufficiali solo en, jp, asia-en, asia-tc, asia-th (https://www.dbs-cardgame.com/fw/): mai uscito in francese o italiano",
+   "offerte_ct": {
+    "fr": 0,
+    "it": 0
+   },
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte_precedente": "https://www.dbs-cardgame.com/fw/en/cardlist/?search=true&category%5B0%5D=583904 ; https://www.dbs-cardgame.com/fw/jp/cardlist/?search=true&category%5B0%5D=584901 (lista giapponese senza \"Release Event Pack\")"
+  }
+ ],
+ "non_trovati": [],
+ "fonti": [
+  {
+   "url": "https://www.dbs-cardgame.com/fw/en/cardlist/",
+   "cosa": "Cardlist ufficiale Fusion World inglese: elenco serie (data-val 583xxx) e carte per serie",
+   "leggibile_da_programma": true,
+   "robots": "robots.txt assente (404): nessun divieto"
+  },
+  {
+   "url": "https://www.dbs-cardgame.com/fw/jp/cardlist/",
+   "cosa": "Cardlist ufficiale Fusion World giapponese (data-val 584xxx)",
+   "leggibile_da_programma": true,
+   "robots": "robots.txt assente (404)"
+  },
+  {
+   "url": "https://www.dbs-cardgame.com/fw/en/products/?page=N",
+   "cosa": "Prodotti FW inglesi con data di uscita",
+   "leggibile_da_programma": true,
+   "robots": "robots.txt assente"
+  },
+  {
+   "url": "https://www.dbs-cardgame.com/fw/jp/products/?page=N",
+   "cosa": "Prodotti FW giapponesi con data di uscita",
+   "leggibile_da_programma": true,
+   "robots": "robots.txt assente"
+  },
+  {
+   "url": "https://www.dbs-cardgame.com/us-en/cardlist/",
+   "cosa": "Cardlist ufficiale Masters (categorie 428xxx: BT, SD, XD, EX, DB, TB, promo P-)",
+   "leggibile_da_programma": true,
+   "robots": "robots.txt di www.dbs-cardgame.com assente (404)"
+  },
+  {
+   "url": "https://www.dbs-cardgame.com/ms/",
+   "cosa": "Scelta regione Masters: solo inglese, francese, italiano, Asia inglese; nessun Giappone",
+   "leggibile_da_programma": true,
+   "robots": "robots.txt assente"
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Dragon_Ball_Super_Card_Game",
+   "cosa": "Masters in inglese, francese, italiano; Fusion World in inglese e giapponese",
+   "leggibile_da_programma": true,
+   "robots": "Wikipedia permette la lettura (meglio la sua API)"
+  },
+  {
+   "url": "https://www.dbs-cardgame.com/europe-fr/cartes/",
+   "cosa": "Cardlist ufficiale Masters in francese: 77 categorie (BT1-BT32, TB1-2, TB3 come Premium Pack, EB1, Expansion Booster 01-03 = DB1-3, SD1-SD23, XD1-3, EX in Gift Box/Expansion Set/Premium Pack/anniversari, Promotion Cartes); nomi delle carte in francese; ricerca anche per numero (&free=EX17)",
+   "leggibile_da_programma": true,
+   "robots": "robots.txt di www.dbs-cardgame.com assente (404)"
+  },
+  {
+   "url": "https://www.dbs-cardgame.com/europe-fr/produits/",
+   "cosa": "Prodotti francesi: B01-B32, EB01-03, EV-01, TB01-02, SD01-23, XD01-03, GE01-GE08, BE23-25, TS01-02, PP01-14, SP01-09 (niente Mythic Booster, Collector's Selection, Vault Power Up, Event Pack)",
+   "leggibile_da_programma": true,
+   "robots": "assente"
+  },
+  {
+   "url": "https://www.dbs-cardgame.com/italy/elenco-carte/",
+   "cosa": "Cardlist ufficiale Masters in italiano: BT5-BT9 complete (in Serie 9 anche SD11 e XD3), TB3 (Premium Pack), EX04-05 (Expansion Set), EX06 (Premium Pack 02), SD6-SD10, XD1-2, Carte Promo; Serie 1-3 e TB1 con le sole 11 carte promo _PR",
+   "leggibile_da_programma": true,
+   "robots": "assente"
+  },
+  {
+   "url": "https://www.dbs-cardgame.com/italy/prodotto/",
+   "cosa": "Prodotti italiani: B05-B09, SD06-SD10, GE02-GE04, XD01-XD02 (l'italiano si ferma alla serie 9, 2020)",
+   "leggibile_da_programma": true,
+   "robots": "assente"
+  },
+  {
+   "url": "https://www.dbs-cardgame.com/fw/",
+   "cosa": "Scelta regione Fusion World: en, jp, asia-en, asia-tc, asia-th; niente francese né italiano",
+   "leggibile_da_programma": true,
+   "robots": "robots.txt /fw/ assente (404)"
+  }
+ ],
+ "diverse_dalle_offerte": [
+  [
+   "db1p",
+   [
+    "en"
+   ],
+   []
+  ],
+  [
+   "sd22",
+   [
+    "en"
+   ],
+   []
+  ],
+  [
+   "f01-p",
+   [
+    "en"
+   ],
+   [
+    "en",
+    "jp"
+   ]
+  ],
+  [
+   "bt26",
+   [
+    "en"
+   ],
+   [
+    "en",
+    "jp"
+   ]
+  ],
+  [
+   "fs07",
+   [
+    "en",
+    "jp"
+   ],
+   [
+    "en"
+   ]
+  ],
+  [
+   "fs06",
+   [
+    "en",
+    "jp"
+   ],
+   [
+    "en"
+   ]
+  ],
+  [
+   "fb02p",
+   [
+    "en"
+   ],
+   [
+    "en",
+    "jp"
+   ]
+  ],
+  [
+   "fs08",
+   [
+    "en",
+    "jp"
+   ],
+   [
+    "en"
+   ]
+  ],
+  [
+   "1st-fs",
+   [
+    "en",
+    "jp"
+   ],
+   [
+    "en"
+   ]
+  ],
+  [
+   "sb01p",
+   [
+    "en"
+   ],
+   [
+    "en",
+    "jp"
+   ]
+  ],
+  [
+   "sb02p",
+   [
+    "en"
+   ],
+   [
+    "en",
+    "jp"
+   ]
+  ],
+  [
+   "fb08p",
+   [
+    "en"
+   ],
+   [
+    "en",
+    "jp"
+   ]
+  ],
+  [
+   "fs11",
+   [
+    "en",
+    "jp"
+   ],
+   [
+    "en"
+   ]
+  ],
+  [
+   "fs12",
+   [
+    "en",
+    "jp"
+   ],
+   [
+    "en"
+   ]
+  ],
+  [
+   "fb09p",
+   [
+    "en"
+   ],
+   [
+    "en",
+    "jp"
+   ]
+  ],
+  [
+   "fb12",
+   [
+    "en",
+    "jp"
+   ],
+   [
+    "en"
+   ]
+  ],
+  [
+   "bt27pre",
+   [
+    "en"
+   ],
+   []
+  ],
+  [
+   "bt-29pre",
+   [
+    "en"
+   ],
+   []
+  ],
+  [
+   "fb11pre",
+   [
+    "en"
+   ],
+   [
+    "en",
+    "jp"
+   ]
+  ]
+ ]
+}

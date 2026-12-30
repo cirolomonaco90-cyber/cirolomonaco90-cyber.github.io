@@ -1,0 +1,11 @@
+{
+  "nota": "Cali del listino previsti da un rilascio: nei giorni dal-al (giorno del listino, UTC, compresi) i file elencati si pubblicano anche se hanno meno dell'80% delle righe di ieri. Solo per cali voluti (righe tolte dal catalogo), scritti nello stesso rilascio; letto da prezzi/src/listino-notte.js.",
+  "cali": [
+    {
+      "file": ["topps-it", "topps-de", "topps-fr", "topps-es", "gradate-topps-it", "gradate-topps-de", "gradate-topps-fr", "gradate-topps-es"],
+      "dal": "2026-12-19",
+      "al": "2026-12-21",
+      "motivo": "0.9.267: lingue Topps dal catalogo (TV2, TV3 e JOH1 solo inglese, EU2 set a sé)"
+    }
+  ]
+}

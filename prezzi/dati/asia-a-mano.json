@@ -1,0 +1,31 @@
+{
+  "nota": "Carte asiatiche corrette a mano, dove le regole di asia-prodotti.js non bastano (verifica del 28 dicembre 2026). «prodotti» = id TCGdex giapponese -> correzioni del prodotto Cardmarket: «da» = prodotto che TCGdex dà oggi alla carta (0 = nessuno), «a» = prodotto giusto; le usa cm-prezzi.js e valgono solo finché TCGdex dà ancora «da» (quando lo corregge, il registro lo dice e la riga si può togliere). «nomi» = codice dell'espansione CardTrader nel catalogo asiatico -> numero -> nome della carta sbagliato su CardTrader («da») e giusto («a»); li usano asia.js e asia-vuoti.js. Nomi, espansioni e date letti nel catalogo ufficiale dei prodotti Cardmarket del 28 dicembre 2026.",
+  "prodotti": {
+    "neo4-100": [{ "da": 0, "a": 606892, "prova": "ビルからのメール = «Mail from Bill», espansione 4509 (Neo Destiny giapponese, 113 prodotti nell'ordine delle 113 carte: 606793 Venonat = 001 … 606905 Miracle Energy = 113)." }],
+    "neo4-101": [{ "da": 0, "a": 606893, "prova": "エネルギースタジアム = «Energy Stadium», espansione 4509, stesso ordine." }],
+    "neo4-102": [{ "da": 0, "a": 606894, "prova": "エネルギー増幅器 = «Energy Amplifier», espansione 4509, stesso ordine." }],
+    "neo4-103": [{ "da": 0, "a": 606895, "prova": "反撃の爪 = «Counterattack Claws», espansione 4509, stesso ordine." }],
+    "neo4-104": [{ "da": 0, "a": 606896, "prova": "拡大鏡 = «Magnifier», espansione 4509, stesso ordine." }],
+    "neo4-105": [{ "da": 0, "a": 606897, "prova": "ポケモンパーソナリティテスト = «Pokémon Personality Test», espansione 4509, stesso ordine." }],
+    "neo4-106": [{ "da": 0, "a": 606898, "prova": "ラッキースタジアム = «Lucky Stadium», espansione 4509, stesso ordine (prima prendeva 274758, lo Shining Celebi inglese)." }],
+    "neo4-107": [{ "da": 0, "a": 606899, "prova": "チームロケットの邪悪な行為 = «Team Rocket's Evil Deeds», espansione 4509, stesso ordine (prima prendeva 274759, lo Shining Charizard inglese: 1.389,70 €)." }],
+    "neo4-108": [{ "da": 0, "a": 606900, "prova": "思考ウェーブマシン = «Thought Wave Machine», espansione 4509, stesso ordine." }],
+    "neo4-109": [{ "da": 0, "a": 606901, "prova": "exp。共有 (学習装置) = «EXP. ALL», espansione 4509, stesso ordine (prima prendeva 274761, lo Shining Mewtwo inglese)." }],
+    "neo4-110": [{ "da": 0, "a": 606902, "prova": "壊れた地上ジム = «Broken Ground Gym», espansione 4509, stesso ordine." }],
+    "neo4-111": [{ "da": 0, "a": 606903, "prova": "詐欺師オーク教授の発明 = «Impostor Professor Oak's Invention», espansione 4509, stesso ordine." }],
+    "neo4-112": [{ "da": 0, "a": 606904, "prova": "ラジオタワー = «Radio Tower», espansione 4509, stesso ordine." }],
+    "neo4-113": [{ "da": 0, "a": 606905, "prova": "奇跡のエネルギー = «Miracle Energy», espansione 4509, ultimo prodotto e ultima carta." }],
+    "S8-126": [{ "da": 576204, "a": 576207, "prova": "La 126/100 di Fusion Arts è Power Tablet per CardTrader (nome, foto e numero, quelli che l'app mostra: TCGdex non ha la foto) e per TCGplayer giapponese; TCGdex ha ruotato le quattro carte 126-129 e dà 576204 «Training Court». 576207 = «Power Tablet», stessa espansione 4360." }],
+    "S8-127": [{ "da": 576205, "a": 576204, "prova": "La 127/100 è Training Court per CardTrader e TCGplayer giapponese; TCGdex dà 576205 «Grass Energy». 576204 = «Training Court», espansione 4360." }],
+    "S8-128": [{ "da": 576206, "a": 576205, "prova": "La 128/100 è Grass Energy per CardTrader e TCGplayer giapponese; TCGdex dà 576206 «Fire Energy». 576205 = «Grass Energy», espansione 4360." }],
+    "S8-129": [{ "da": 576207, "a": 576206, "prova": "La 129/100 è Fire Energy per CardTrader e TCGplayer giapponese; TCGdex dà 576207 «Power Tablet». 576206 = «Fire Energy», espansione 4360." }]
+  },
+  "nomi": {
+    "cbs": {
+      "030": { "da": "Barbaracle", "a": "Barboach", "prova": "PCG2-030: Cardmarket 783548 «Barboach [Amnesia | Tackle]», TCGplayer giapponese «Barboach 030/082», TCGdex バルボハ (Barboach) e il nome del file della foto CardTrader dicono Barboach; solo il nome CardTrader dice Barbaracle, un Pokémon arrivato nel 2013 (il set è del 2004)." }
+    },
+    "mf": {
+      "015": { "da": "Lunala", "a": "Cresselia", "prova": "MF-015: TCGdex クレセリア (Cresselia), Cardmarket 908377 «Cresselia [Aurora Gain | Lunar Blast]», TCGplayer giapponese «Cresselia 015/040»; solo CardTrader dice Lunala." }
+    }
+  }
+}

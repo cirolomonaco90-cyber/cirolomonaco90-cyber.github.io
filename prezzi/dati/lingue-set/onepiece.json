@@ -1,0 +1,1556 @@
+{
+ "gioco": "onepiece",
+ "data": "2026-12-15",
+ "set": [
+  {
+   "id": 3324,
+   "code": "promo",
+   "name": "One Piece Promos",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569901 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550901",
+   "sicurezza": "alta",
+   "nota": "Promo P-: categoria \"Promotion card\" su entrambi i siti ufficiali (Promotion Pack, Event Pack, FILM RED...)"
+  },
+  {
+   "id": 3325,
+   "code": "jp",
+   "name": "Judge Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/news/judgeprogram.html",
+   "sicurezza": "alta",
+   "nota": "Judge Pack sul programma giudici del sito inglese; nessuna Judge Pack nella lista promo giapponese: giapponese non dimostrato"
+  },
+  {
+   "id": 3327,
+   "code": "bandai",
+   "name": "Premium Bandai Products",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569801 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550801",
+   "sicurezza": "alta",
+   "nota": "Anniversary Set: il sito inglese elenca \"English Version 1st Anniversary Set\" e \"Japanese 2nd/3rd Anniversary Set\", quello giapponese \"2nd ANNIVERSARY SET\" e \"English 2nd ANNIVERSARY SET\""
+  },
+  {
+   "id": 3328,
+   "code": "st04",
+   "name": "ST-05: Starter Deck Animal Kingdom Pirates",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569004 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550004",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3329,
+   "code": "st03",
+   "name": "ST-03: Starter Deck: The Seven Warlords of the Sea",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569003 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550003",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3330,
+   "code": "st02",
+   "name": "ST-02: Starter Deck: Worst Generation",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569002 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550002",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3331,
+   "code": "st01",
+   "name": "ST-01: Starter Deck: Straw Hat Crew",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569001 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550001",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3332,
+   "code": "op01",
+   "name": "OP-01: Romance Dawn",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569101 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550101",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3333,
+   "code": "stp",
+   "name": "Store Tournaments Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569901",
+   "sicurezza": "media",
+   "nota": "Regional/Pre-Release Tournament/Store Championship: eventi della lista promo inglese (\"Offline Regional Participation Pack\", \"Regional 2024 wave\"); nessun equivalente nella lista giapponese"
+  },
+  {
+   "id": 3334,
+   "code": "st05",
+   "name": "ST-05: Starter Deck ONE PIECE FILM edition",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569005 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550005",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3335,
+   "code": "st06",
+   "name": "ST-06: Starter Deck Absolute Justice",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569006 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550006",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3336,
+   "code": "op02",
+   "name": "OP-02: Paramount War",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569102 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550102",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3337,
+   "code": "op02p",
+   "name": "OP-02: Paramount War Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/events/2023/store_tournament_op02/",
+   "sicurezza": "alta",
+   "nota": "Pacchetti Pre-Release/Release Event coi timbri d'oro delle comuni/non comuni del set: evento dei negozi del sito inglese; nessuna prerelease nella lista promo giapponese"
+  },
+  {
+   "id": 3343,
+   "code": "oppr",
+   "name": "One Piece Products",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/products/index.php",
+   "sicurezza": "alta",
+   "nota": "DON!! di Double Pack Set, Tin Pack Set, Devil Fruits Collection: linee di prodotto del sito inglese, assenti da quello giapponese"
+  },
+  {
+   "id": 3345,
+   "code": "p-errata",
+   "name": "Pre-Errata Cards",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/rules/announcements/st01-04.php",
+   "sicurezza": "media",
+   "nota": "Errori del testo inglese (\"Missing Text Up to\"): annuncio ufficiale sul testo inglese di ST-01..04; le carte giapponesi non hanno quegli errori"
+  },
+  {
+   "id": 3379,
+   "code": "st09",
+   "name": "ST-09: Starter Deck Yamato",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569009 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550009",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3380,
+   "code": "st08",
+   "name": "ST-08: Starter Deck Monkey.D.Luffy",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569008 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550008",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3381,
+   "code": "op03",
+   "name": "OP-03: Pillars of Strength",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569103 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550103",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3382,
+   "code": "st07",
+   "name": "ST-07: Starter Deck Big Mom Pirates",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569007 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550007",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3383,
+   "code": "op04",
+   "name": "OP-04: Kingdoms of Intrigue",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569104 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550104",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3385,
+   "code": "st10",
+   "name": "ST-10: Ultra Deck -The Three Captains",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569010 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550010",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3435,
+   "code": "rpack",
+   "name": "Reprints - Revision Pack",
+   "lingue": null,
+   "fonte": null,
+   "sicurezza": null,
+   "nota": "Revision Pack: nessuna pagina ufficiale trovata (solo negozi). Probabile inglese (ristampe col testo inglese corretto di ST-01..04) ma non dimostrato"
+  },
+  {
+   "id": 3461,
+   "code": "op05",
+   "name": "OP-05: Awakening of the New Era",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569105 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550105",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3462,
+   "code": "op03p",
+   "name": "OP-03: Pillars of Strength Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/events/2023/store_tournament_op03/",
+   "sicurezza": "alta",
+   "nota": "Pacchetti Pre-Release/Release Event coi timbri d'oro delle comuni/non comuni del set: evento dei negozi del sito inglese; nessuna prerelease nella lista promo giapponese"
+  },
+  {
+   "id": 3487,
+   "code": "op04p",
+   "name": "OP-04: Kingdoms of Intrigue Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/events/2023/store_tournament_op04/",
+   "sicurezza": "alta",
+   "nota": "Pacchetti Pre-Release/Release Event coi timbri d'oro delle comuni/non comuni del set: evento dei negozi del sito inglese; nessuna prerelease nella lista promo giapponese"
+  },
+  {
+   "id": 3521,
+   "code": "op06",
+   "name": "OP-06: Wings of the Captain",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569106 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550106",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3584,
+   "code": "st13",
+   "name": "ST-13: Ultra Deck - The Three Brothers",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569013 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550013",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3586,
+   "code": "st12",
+   "name": "ST-12: Starter Deck Zoro & Sanji",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569012 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550012",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3587,
+   "code": "op05p1st",
+   "name": "OP-05: 1st Anniversary Tournament Cards",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/events/2023/1st_anniversary_tournament/",
+   "sicurezza": "alta",
+   "nota": "1st Anniversary Tournament Pack, 75 tipi col timbro d'oro (evento del sito inglese); assente dalla lista promo giapponese"
+  },
+  {
+   "id": 3604,
+   "code": "st11",
+   "name": "ST-11: Starter Deck Uta",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569011 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550011",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3664,
+   "code": "op06p",
+   "name": "OP-06: Wings of the Captain Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/events/2024/store_tournament_op06/",
+   "sicurezza": "alta",
+   "nota": "Pacchetti Pre-Release/Release Event coi timbri d'oro delle comuni/non comuni del set: evento dei negozi del sito inglese; nessuna prerelease nella lista promo giapponese"
+  },
+  {
+   "id": 3728,
+   "code": "eb-01",
+   "name": "EB-01: Memorial Collection",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569201 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550201",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3771,
+   "code": "op07",
+   "name": "OP-07: 500 Years into the Future",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569107 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550107",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3806,
+   "code": "st14",
+   "name": "ST-14: Starter Deck: 3D2Y",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569014 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550014",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3807,
+   "code": "op07p",
+   "name": "OP-07: 500 Years into the Future Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/events/2024/store_tournament_op07/",
+   "sicurezza": "alta",
+   "nota": "Pacchetti Pre-Release/Release Event coi timbri d'oro delle comuni/non comuni del set: evento dei negozi del sito inglese; nessuna prerelease nella lista promo giapponese"
+  },
+  {
+   "id": 3808,
+   "code": "op-wp",
+   "name": "Winner Pack",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569901",
+   "sicurezza": "alta",
+   "nota": "\"Winner Pack 2025/2026 Vol.x\", \"Heroines Battle Winner Pack\" nella lista promo inglese; in Giappone i premi sono \"優勝記念品\" (finiscono in Asian Promos)"
+  },
+  {
+   "id": 3809,
+   "code": "op-tp",
+   "name": "Tournament Pack",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569901",
+   "sicurezza": "alta",
+   "nota": "\"Tournament Pack Vol.1-7\", \"2025/2026 Vol.x\" nella lista promo inglese; in Giappone l'equivalente è la \"スタンダードバトルパック\" (Asian Promos)"
+  },
+  {
+   "id": 3810,
+   "code": "op-pcc",
+   "name": "Premium Card Collection",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569801 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550801",
+   "sicurezza": "alta",
+   "nota": "Premium Card Collection su entrambi i siti (Best Selection, FILM RED, Live Action...)"
+  },
+  {
+   "id": 3818,
+   "code": "jp-promo",
+   "name": "Asian Promos",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://asia-en.onepiece-cardgame.com/cardlist/?search=true&series=556901 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550901",
+   "sicurezza": "alta",
+   "nota": "Standard Battle Pack, Promotion Pack, Flagship Battle: lista promo giapponese e lista promo del sito Asia inglese (\"For Asia\")"
+  },
+  {
+   "id": 3828,
+   "code": "op08",
+   "name": "OP-08: Two Legends",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569108 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550108",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3847,
+   "code": "prb01",
+   "name": "PRB-01: The Best - Premium Booster",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569301 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550301",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3848,
+   "code": "op09",
+   "name": "OP-09: Emperors in the New World",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569109 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550109",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3849,
+   "code": "st15",
+   "name": "ST-15: Starter Deck Edward.Newgate",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569015 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550015",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3850,
+   "code": "st16",
+   "name": "ST-16: Starter Deck Green Uta",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569016 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550016",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3851,
+   "code": "st17",
+   "name": "ST-17: Starter Deck Donquixote Doflamingo",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569017 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550017",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3852,
+   "code": "st18",
+   "name": "ST-18: Starter Deck: Purple Monkey.D.Luffy",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569018 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550018",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3853,
+   "code": "st19",
+   "name": "ST-19: Starter Deck Smoker",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569019 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550019",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3854,
+   "code": "st20",
+   "name": "ST-20: Starter Deck Charlotte Katakuri",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569020 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550020",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 3885,
+   "code": "op08p",
+   "name": "OP-08: Two Legends Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/events/2024/store_tournament_op08/",
+   "sicurezza": "alta",
+   "nota": "Pacchetti Pre-Release/Release Event coi timbri d'oro delle comuni/non comuni del set: evento dei negozi del sito inglese; nessuna prerelease nella lista promo giapponese"
+  },
+  {
+   "id": 3945,
+   "code": "op-chp",
+   "name": "Championships Promo",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569901 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550901",
+   "sicurezza": "alta",
+   "nota": "Championship: \"CS 25-26...\" nella lista inglese, \"チャンピオンシップ...\" in quella giapponese"
+  },
+  {
+   "id": 3996,
+   "code": "op10",
+   "name": "OP-10: Royal Blood",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569110 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550110",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4002,
+   "code": "st21",
+   "name": "ST-21 : Starter Deck EX Gear 5",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569021 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550021",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4123,
+   "code": "eb-02",
+   "name": "EB-02: Anime 25th Collection",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569202 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550202",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4138,
+   "code": "op11",
+   "name": "OP-11: A Fist of Divine Speed",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569111 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550111",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4140,
+   "code": "op10p",
+   "name": "OP-10: Royal Blood Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/events/2025/store_tournament_op10/",
+   "sicurezza": "alta",
+   "nota": "Pacchetti Pre-Release/Release Event coi timbri d'oro delle comuni/non comuni del set: evento dei negozi del sito inglese; nessuna prerelease nella lista promo giapponese"
+  },
+  {
+   "id": 4149,
+   "code": "fr-op",
+   "name": "French Promos",
+   "lingue": [],
+   "lingue_dalle_offerte": [],
+   "fonte": "https://en.onepiece-cardgame.com/topics/010_fr.php ; https://en.onepiece-cardgame.com/rules/announcements/lang_card_rule.php",
+   "sicurezza": "alta",
+   "nota": "Carte in francese (edizione francese dal 7 febbraio 2025): né inglese né giapponese"
+  },
+  {
+   "id": 4171,
+   "code": "op11p",
+   "name": "OP-11: A Fist of Divine Speed Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/events/2025/store_tournament_op11/",
+   "sicurezza": "alta",
+   "nota": "Pacchetti Pre-Release/Release Event coi timbri d'oro delle comuni/non comuni del set: evento dei negozi del sito inglese; nessuna prerelease nella lista promo giapponese"
+  },
+  {
+   "id": 4207,
+   "code": "op09a",
+   "name": "OP-09: Emperors in the New World: 2nd Anniversary Tournament Cards",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/events/2024/2nd_anniversary_tournament/",
+   "sicurezza": "alta",
+   "nota": "2nd Anniversary Tournament Pack, 75 tipi (evento del sito inglese)"
+  },
+  {
+   "id": 4211,
+   "code": "st23",
+   "name": "ST-23: Starter Deck Red Shanks",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569023 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550023",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4212,
+   "code": "st24",
+   "name": "ST-24: Starter Deck Green Jewelry Bonney",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569024 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550024",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4213,
+   "code": "st25",
+   "name": "ST-25: Starter Deck Blue Buggy",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569025 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550025",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4214,
+   "code": "st26",
+   "name": "ST-26: Starter Deck Purple Black Monkey.D.Luffy",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569026 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550026",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4215,
+   "code": "st27",
+   "name": "ST-27 Starter Deck Black Marshall.D.Teach",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569027 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550027",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4216,
+   "code": "st28",
+   "name": "ST-28: Starter Deck Green Yellow Yamato",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569028 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550028",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4218,
+   "code": "st22",
+   "name": "ST-22: Starter Deck EX Ace & Newgate",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569022 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550022",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4240,
+   "code": "op12",
+   "name": "OP-12: Legacy of the Master",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569112 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550112",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4241,
+   "code": "op13",
+   "name": "OP-13: Carrying on his Will",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569113 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550113",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4243,
+   "code": "op-ch",
+   "name": "Chinese Exclusives",
+   "lingue": [],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/rules/announcements/lang_card_rule.php",
+   "sicurezza": "media",
+   "nota": "Carte cinesi semplificate per la Cina continentale (anniversari cinesi, STC-08, eventi mainland): né inglese né giapponese. Nota: il sito giapponese elenca le carte della \"China 2nd ANNIVERSARY SET\" ma non dice la lingua di stampa"
+  },
+  {
+   "id": 4244,
+   "code": "prb02",
+   "name": "PRB-02: The Best 2 - Premium Booster",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569302 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550302",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4298,
+   "code": "op12p",
+   "name": "OP-12: Legacy of the Master Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/events/2025/store_tournament_op12/",
+   "sicurezza": "alta",
+   "nota": "Pacchetti Pre-Release/Release Event coi timbri d'oro delle comuni/non comuni del set: evento dei negozi del sito inglese; nessuna prerelease nella lista promo giapponese"
+  },
+  {
+   "id": 4350,
+   "code": "ld01",
+   "name": "Learn Together Deck Set 01",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/products/decks/ld01.php ; https://en.onepiece-cardgame.com/cardlist/?search=true&series=569801",
+   "sicurezza": "alta",
+   "nota": "Learn Together Deck Set [LD-01]: sito inglese (anche in francese). La \"ファミリーデッキセット\" giapponese è un altro prodotto (ristampe ST01/ST02/ST05, nessuna carta in comune)"
+  },
+  {
+   "id": 4372,
+   "code": "eb-03",
+   "name": "EB-03: Heroines Edition",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569203 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550203",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4412,
+   "code": "op13a",
+   "name": "OP-13: Carrying on his Will | 3rd Anniversary",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/events/2025/store_tournament_op13/",
+   "sicurezza": "alta",
+   "nota": "3rd Anniversary Tournament Pack, 75 tipi di OP-13 col timbro (evento del sito inglese)"
+  },
+  {
+   "id": 4426,
+   "code": "op14",
+   "name": "OP-14: The Azure Sea's Seven",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569114 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550114",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali (in inglese uscito come OP14-EB04 / OP15-EB04)"
+  },
+  {
+   "id": 4444,
+   "code": "op14p",
+   "name": "OP-14: The Azure Sea's Seven Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/events/2026/store-tournament-op14",
+   "sicurezza": "alta",
+   "nota": "Pacchetti Pre-Release/Release Event coi timbri d'oro delle comuni/non comuni del set: evento dei negozi del sito inglese; nessuna prerelease nella lista promo giapponese"
+  },
+  {
+   "id": 4447,
+   "code": "st-29",
+   "name": "ST-29: Starter Deck Egghead",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569029 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550029",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4454,
+   "code": "op15",
+   "name": "OP-15: Adventure on Kami's Island",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569115 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550115",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali (in inglese uscito come OP14-EB04 / OP15-EB04)"
+  },
+  {
+   "id": 4548,
+   "code": "op16",
+   "name": "OP-16: The Time of Battle",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569116 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550116",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4605,
+   "code": "op15p",
+   "name": "OP-15: Adventure on Kami’s Island Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/events/2026/store-tournament-op15/",
+   "sicurezza": "alta",
+   "nota": "Pacchetti Pre-Release/Release Event coi timbri d'oro delle comuni/non comuni del set: evento dei negozi del sito inglese; nessuna prerelease nella lista promo giapponese"
+  },
+  {
+   "id": 4612,
+   "code": "op-magazine",
+   "name": "Magazine Promos",
+   "lingue": [
+    "jp",
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://www.onepiece-cardgame.com/cardlist/?search=true&series=550901 ; https://en.onepiece-cardgame.com/cardlist/?search=true&series=569901",
+   "sicurezza": "media",
+   "nota": "Giapponese certo (Vジャンプ, 最強ジャンプ, 週刊少年ジャンプ nella lista promo giapponese); inglese solo per \"One Piece Card Game x PSA Exclusive Promo Card\" della lista inglese: le \"Shonen Jump Promo\" possono essere giapponesi"
+  },
+  {
+   "id": 4637,
+   "code": "eb05",
+   "name": "EB-05: Heroines Edition Vol.2",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569205 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550205",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4663,
+   "code": "st31",
+   "name": "ST-31: Starter Deck Red - Monkey.D.Luffy",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569031 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550031",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4664,
+   "code": "st32",
+   "name": "ST-32: Starter Deck Green - Roronoa Zoro",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569032 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550032",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4665,
+   "code": "st33",
+   "name": "ST-33: Starter Deck Blue - Kuzan",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569033 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550033",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4666,
+   "code": "st34",
+   "name": "ST-34: Starter Deck Purple - Charlotte Katakuri",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569034 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550034",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4667,
+   "code": "st35",
+   "name": "ST-35: Starter Deck Red/Black - Sabo",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569035 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550035",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4668,
+   "code": "st36",
+   "name": "ST-36: Starter Deck Yellow - Eustass\"Captain\"Kid",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569036 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550036",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4672,
+   "code": "st30",
+   "name": "ST-30: Starter Deck EX Luffy & Ace",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569030 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550030",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4674,
+   "code": "op16p",
+   "name": "OP-16: The Time of Battle Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/events/store-tournament-op16.html",
+   "sicurezza": "alta",
+   "nota": "Pacchetti Pre-Release/Release Event coi timbri d'oro delle comuni/non comuni del set: evento dei negozi del sito inglese; nessuna prerelease nella lista promo giapponese"
+  },
+  {
+   "id": 4701,
+   "code": "demo-one",
+   "name": "Demo Deck",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/topics/getting-started",
+   "sicurezza": "media",
+   "nota": "Demo deck dati dai distributori ai negozi (sito inglese); nessuna fonte per una versione giapponese"
+  },
+  {
+   "id": 4769,
+   "code": "op17",
+   "name": "OP-17: The World's Strongest Warriors",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569117 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550117",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4817,
+   "code": "op18",
+   "name": "OP-18: The Dominance of God",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569118 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550118",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4818,
+   "code": "st37",
+   "name": "ST-37: The Desert Princess and the Pirates",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569037 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550037",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4819,
+   "code": "st38",
+   "name": "ST-38: Baroque Works",
+   "lingue": [
+    "en",
+    "jp"
+   ],
+   "lingue_dalle_offerte": [],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569038 ; https://www.onepiece-cardgame.com/cardlist/?search=true&series=550038",
+   "sicurezza": "alta",
+   "nota": "Set principale nell'elenco carte di entrambi i siti ufficiali"
+  },
+  {
+   "id": 4828,
+   "code": "op17p",
+   "name": "OP-17: The World's Strongest Warriors Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/events/store-tournament-op17.html",
+   "sicurezza": "alta",
+   "nota": "Pacchetti Pre-Release/Release Event coi timbri d'oro delle comuni/non comuni del set: evento dei negozi del sito inglese; nessuna prerelease nella lista promo giapponese"
+  },
+  {
+   "id": 4830,
+   "code": "sd01",
+   "name": "SD-01: Set Sail Deck Set",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/products/sd01.html ; https://en.onepiece-cardgame.com/cardlist/?search=true&series=569801",
+   "sicurezza": "alta",
+   "nota": "Set Sail Deck Set [SD-01]: solo sito inglese"
+  },
+  {
+   "id": 4832,
+   "code": "t-cup",
+   "name": "Treasure Cup",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en",
+    "jp"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=569901 ; https://en.onepiece-cardgame.com/events/2026/store_treasure_cup_march",
+   "sicurezza": "alta",
+   "nota": "Treasure Cup: eventi della lista promo inglese (e Asia inglese \"For Asia\"); assente dalla lista giapponese"
+  },
+  {
+   "id": 4931,
+   "code": "op18p",
+   "name": "OP-18: The Dominance of God Promos",
+   "lingue": [
+    "en"
+   ],
+   "lingue_dalle_offerte": [
+    "en"
+   ],
+   "fonte": "https://en.onepiece-cardgame.com/events/store-tournament-op18.html",
+   "sicurezza": "media",
+   "nota": "Pacchetti Pre-Release/Release Event coi timbri d'oro delle comuni/non comuni del set: evento dei negozi del sito inglese; nessuna prerelease nella lista promo giapponese (la pagina OP-18 parla anche del 4th Anniversary Tournament Pack)"
+  }
+ ],
+ "non_trovati": [],
+ "fonti": [
+  {
+   "url": "https://en.onepiece-cardgame.com/cardlist/?search=true&series=<id>",
+   "cosa": "Elenco carte ufficiale inglese per serie (569xxx: 5690xx ST, 5691xx OP, 5692xx EB, 5693xx PRB, 569901 promo, 569801 altri prodotti); campo 'Information Obtained' per le promo",
+   "leggibile_da_programma": true,
+   "robots": "robots.txt assente (404): nessun divieto; serve search=true; pagine lente (25-60 s), 1 alla volta"
+  },
+  {
+   "url": "https://www.onepiece-cardgame.com/cardlist/?search=true&series=<id>",
+   "cosa": "Elenco carte ufficiale giapponese (550xxx; 550901 promo, 550801 prodotti limitati, 550701 Family Deck Set); campo 入手情報",
+   "leggibile_da_programma": true,
+   "robots": "robots.txt assente (404)"
+  },
+  {
+   "url": "https://asia-en.onepiece-cardgame.com/cardlist/?search=true&series=<id>",
+   "cosa": "Elenco carte inglese per l'Asia (556xxx): promo 'For Asia', Standard Battle Pack",
+   "leggibile_da_programma": true,
+   "robots": "robots.txt assente (404)"
+  },
+  {
+   "url": "https://en.onepiece-cardgame.com/events/",
+   "cosa": "Pagine degli eventi inglesi (Pre-Release/Release Event Pack, anniversari, Treasure Cup) con numero di tipi e timbri",
+   "leggibile_da_programma": true,
+   "robots": "robots.txt assente; indirizzi non regolari (2023/store_tournament_op02/, 2026/store-tournament-op14, store-tournament-op16.html): trovarli dall'indice events/ e list_archive.php"
+  },
+  {
+   "url": "https://en.onepiece-cardgame.com/products/index.php?page=<n>",
+   "cosa": "Elenco prodotti inglesi (Double Pack, Tin Pack, Devil Fruits, LD-01, SD-01)",
+   "leggibile_da_programma": true,
+   "robots": "robots.txt assente"
+  },
+  {
+   "url": "https://en.onepiece-cardgame.com/rules/announcements/lang_card_rule.php",
+   "cosa": "Lingue delle carte e regioni (giapponese, inglese, francese, cinese semplificato, coreano)",
+   "leggibile_da_programma": true,
+   "robots": "robots.txt assente"
+  }
+ ]
+}
